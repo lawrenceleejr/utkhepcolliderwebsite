@@ -52,7 +52,6 @@
 - {name: "Jesse Harris", group: graduate, role: "Graduate student", photo: jesse-harris.jpg}
 
 # --- undergraduate ---
-- {name: "Jordan Ashley", group: undergraduate, role: "Undergraduate", photo: jordan-ashley.jpg}
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", photo: allie-dabney.jpg}
 - {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", photo: jullian-watts.jpg}
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", photo: nathan-whittington.jpg}
@@ -65,6 +64,7 @@
 - {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
 - {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", photo: devlin-jenkins.jpg}
 - {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", photo: dylan-stewart.jpg}
+- {name: "Jordan Ashley", group: alumni, role: "Undergraduate", photo: jordan-ashley.jpg}
 - {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}
 - {name: "Cordney Nash", group: alumni, role: "Undergraduate", now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
 - {name: "Luke Carpenter", group: alumni, role: "Undergraduate, 2024", now: "Math teacher at Jo Byrns High School", photo: luke-carpenter.jpg}

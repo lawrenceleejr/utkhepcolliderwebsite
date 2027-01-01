@@ -1,5 +1,5 @@
 ---
-title: "Tova Holmes is named a Sloan Research Fellow"
+title: "Tova Holmes is a Sloan Fellow"
 date: 2025-02-19
 people: ["Tova Holmes"]
 honors:
@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/tova-holmes-named-a-sloan-research-fellow/"}
 ---
-Sloan fellowships recognize outstanding early-career scientists.
+It's a big deal for early-career scientists, and we're very proud.

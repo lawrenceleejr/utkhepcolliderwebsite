@@ -1,5 +1,5 @@
 ---
-title: "Tova Holmes receives one of the department's first Haslam Family Professorships"
+title: "Tova Holmes is a Haslam Family Professor"
 date: 2025-11-24
 people: ["Tova Holmes"]
 honors:
@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/first-haslam-family-professorships-for-physics/"}
 ---
-The five-year appointment recognizes past success and supports future research and teaching.
+It's one of the first in the department, and it's good for five years.

@@ -1,7 +1,8 @@
 ---
-title: "CMS sets the strongest limits yet on soft, diffuse sprays of new particles"
+title: "New CMS limits on soft, sprawling sprays of particles"
 date: 2026-07-10
 sources:
   - {name: "Read the paper", url: "https://arxiv.org/abs/2607.09621"}
+  - {name: "See the first CMS search", url: "https://arxiv.org/abs/2403.05311"}
 ---
-The search for soft unclustered energy patterns used data scouting, which keeps only the trigger's own reconstruction of each event and so lets in events with much less energy. It builds on the [first CMS search](https://arxiv.org/abs/2403.05311) for this signature in 2024.
+We went looking for the softest, messiest signals around, and these are the tightest limits yet.

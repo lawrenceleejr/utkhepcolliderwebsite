@@ -1,5 +1,5 @@
 ---
-title: "Simons Foundation backs the group's muon collider work"
+title: "The Simons Foundation is backing our muon collider work"
 date: 2025-05-01
 people: ["Tova Holmes"]
 honors:
@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read the announcement", url: "https://www.simonsfoundation.org/2025/05/01/muon-collider-project-and-research-internship-program-awarded-targeted-grants-in-mps/"}
 ---
-Tova Holmes shares the grant with Isobel Ojalvo of Princeton and Karri DiPetrillo of the University of Chicago. It supports students and postdocs working on the detector and the accelerator.
+Tova Holmes is teaming up with friends at Princeton and Chicago, and students and postdocs get to do the fun part.

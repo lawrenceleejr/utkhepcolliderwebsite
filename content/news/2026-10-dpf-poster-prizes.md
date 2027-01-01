@@ -1,5 +1,5 @@
 ---
-title: "Caroline Riggall and Aidan Gardner-O'Kearny win national poster prizes"
+title: "Poster prizes for Caroline Riggall and Aidan Gardner-O'Kearny"
 date: 2026-10-05
 people: ["Caroline Riggall", "Aidan Gardner-O'Kearny"]
 honors:
@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"}
 ---
-Both won for their muon collider research at the 2026 meeting of the American Physical Society's Division of Particles and Fields, held in July at Fermilab.
+Two muon collider posters went to the big APS particle physics meeting, and both came home winners.

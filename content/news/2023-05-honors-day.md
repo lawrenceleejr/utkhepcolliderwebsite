@@ -1,5 +1,5 @@
 ---
-title: "Charles Bell and Taylor Sussmane win top undergraduate honors"
+title: "Charles Bell and Taylor Sussmane won big at Honors Day"
 date: 2023-05-16
 people: ["Charles Bell", "Taylor Sussmane"]
 honors:
@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/honors-day-2023/"}
 ---
-At the department's Honors Day, Charles received the Douglas V. Roseberry Distinguished Upper Class Major Award. Taylor, who helped revive the Women in Physics group, shared the Robert Talley Award for Outstanding Undergraduate Leadership.
+Charles took the Roseberry Award, and Taylor won for leadership after helping bring back Women in Physics.

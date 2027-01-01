@@ -16,7 +16,7 @@ You can make all of these in the GitHub web editor.
 | Change the home page introduction | `content/_index.md` |
 | Change the menu | `config/_default/menus.en.toml` |
 
-Each data file starts with a comment that explains its fields. A photo that is named but missing, or a broken internal link fails the build, so the live site stays as it was.
+Each data file starts with a comment that explains its fields. A missing photo file or a broken internal link fails the build, so the live site stays as it was.
 
 To add a research page, copy an existing one. Set `program` to one of the headings in `content/research/_index.md`, and use the new file's name as the `area` of its papers.
 
@@ -28,7 +28,7 @@ Each story in `content/news/` is a short Markdown file. The settings at the top 
 - `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page.
 - `feature: true` puts the story among the five at the top of the home page. Add `lead: true` to give it the large spot until a newer story is marked `lead`.
 
-`archetypes/news.md` explains every setting. Keep stories about what students and postdocs did.
+`archetypes/news.md` explains every setting. Write one short, casual sentence under the headline, and let the links carry the details. Keep the news about what students and postdocs did.
 
 ## Preview on your computer
 

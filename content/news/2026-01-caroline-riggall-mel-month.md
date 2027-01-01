@@ -1,5 +1,5 @@
 ---
-title: "Caroline Riggall wins a scholarship to the US Particle Accelerator School"
+title: "Caroline Riggall won a scholarship to accelerator school"
 date: 2026-01-15
 people: ["Caroline Riggall"]
 honors:
@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "About the school", url: "https://uspas.fnal.gov/"}
 ---
-Caroline won the Mel Month Scholarship. The school teaches graduate-level courses on how particle accelerators work and how to design them.
+Yes, there is a school for particle accelerators, and Caroline got the Mel Month Scholarship to go.

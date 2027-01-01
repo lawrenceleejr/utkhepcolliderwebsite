@@ -1,5 +1,5 @@
 ---
-title: "Rithika Ganesan wins best poster at the US Muon Collider meeting"
+title: "Rithika Ganesan won best poster at the US Muon Collider meeting"
 date: 2025-08-20
 people: ["Rithika Ganesan", "Caroline Riggall"]
 honors:
@@ -9,4 +9,4 @@ feature: true
 sources:
   - {name: "See the meeting program", url: "https://indico.uchicago.edu/event/479/contributions/"}
 ---
-Rithika's poster covered beam matching for a channel that cools muons of both charges at once. Caroline Riggall earned an honorable mention. The meeting was held in Chicago in August.
+Caroline Riggall picked up an honorable mention too, so it was a good week in Chicago.

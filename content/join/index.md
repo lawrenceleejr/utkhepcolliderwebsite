@@ -13,7 +13,7 @@ If you're looking for a year or two of research between your bachelor's degree a
 
 ## Graduate students
 
-Apply through the [Department of Physics and Astronomy](https://physics.utk.edu/), and contact us to ask about openings. Some students are based in Knoxville and others spend time at CERN. We also have lists of [suggested courses](/resources/suggested-courses/) and [fellowships](/resources/funding-resources/).
+Apply through the [Department of Physics and Astronomy](https://physics.utk.edu/), and contact us to ask about openings. The group has people based at UTK, CERN, Fermilab, and Oak Ridge National Laboratory. We also have lists of [suggested courses](/resources/suggested-courses/) and [fellowships](/resources/funding-resources/).
 
 ## Postdocs
 

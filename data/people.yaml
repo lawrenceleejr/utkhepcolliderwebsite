@@ -34,7 +34,6 @@
 - {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
 - {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
 - {name: "Emery Nibigira", group: postdoc, role: "Postdoc", email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
-- {name: "Daisy Kalra", group: postdoc, role: "Postdoc", email: dkalra@vols.utk.edu, photo: daisy-kalra.jpg}
 - {name: "John Dervan", group: postdoc, role: "Postdoc", email: jdervan@utk.edu, photo: john-dervan.jpg}
 
 # --- graduate ---
@@ -57,6 +56,7 @@
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", email: nwhitti1@vols.utk.edu, photo: nathan-whittington.jpg}
 
 # --- alumni ---
+- {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}
 - {name: "Daniel Ally", group: alumni, role: "Graduate student, 2026", photo: daniel-ally.jpg}
 - {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", now: "Post-bac at Princeton", photo: micah-hillman.jpg}
 - {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}

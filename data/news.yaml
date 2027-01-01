@@ -1,0 +1,52 @@
+# News shown on the home page (latest 6) and /news/. Add items anywhere; they are sorted by date.
+# `text` is Markdown. Dates are YYYY-MM-DD; only the month and year are shown.
+- date: 2026-12-05
+  text: "The [μCATALYST 2026 report](https://arxiv.org/abs/2612.08521) is out. Nine students spent the summer at five national labs working on the accelerator for a muon collider."
+- date: 2026-10-09
+  text: "A [report from the AI4MuC workshop](https://arxiv.org/abs/2610.14303), chaired by Tova, lays out how AI could speed up muon collider R&D."
+- date: 2026-07-10
+  text: "CMS posts a [search for soft unclustered energy patterns](https://arxiv.org/abs/2607.09621) using data scouting, with the strongest limits yet on this signature."
+- date: 2026-01-01
+  text: "Tova and Larry begin a year as [Fermilab LPC Distinguished Researchers](https://lpc.fnal.gov/fellows/2026.shtml)."
+- date: 2025-05-05
+  text: "Seven current and past members of the group win awards at the department's [Honors Day](https://physics.utk.edu/honors-day-2025/)."
+- date: 2025-05-01
+  text: "Tova is awarded a [Simons Foundation Targeted Grant](https://www.simonsfoundation.org/2025/05/01/muon-collider-project-and-research-internship-program-awarded-targeted-grants-in-mps/) for muon collider work."
+- date: 2025-02-19
+  text: "Tova is named a [Sloan Research Fellow](https://physics.utk.edu/tova-holmes-named-a-sloan-research-fellow/)."
+- date: 2025-02-12
+  text: "Larry is named a [Cottrell Scholar](https://physics.utk.edu/larry-lee-named-a-cottrell-scholar/)."
+- date: 2024-11-26
+  text: "The group hosts the [annual CPAD workshop at UTK](https://physics.utk.edu/the-particle-detectorists/), jointly with Oak Ridge National Laboratory."
+- date: 2024-06-27
+  text: "Charles wins an [NSF Graduate Research Fellowship](https://physics.utk.edu/four-ut-physics-students-win-doe-scgsr-support/)."
+- date: 2024-05-16
+  text: "Seven awards for members of the group at the department's [Honors Day](https://physics.utk.edu/honors-day-2024-2/)."
+- date: 2024-04-03
+  text: "The group's muon collider work is featured in a [*Science* cover story](https://physics.utk.edu/the-art-of-muon-collisions/), with a cover designed at UTK."
+- date: 2024-03-01
+  text: "Tova is named a [Cottrell Scholar](https://physics.utk.edu/cottrell-scholar-award-for-tova-holmes/)."
+- date: 2023-04-28
+  text: "Larry is awarded an [NSF CAREER Award](https://physics.utk.edu/challenging-the-standard-model-lawrence-lee-wins-nsf-career-award/)."
+- date: 2023-02-03
+  text: "Tova and Jesse's [paper on triggers for exotic signatures](https://arxiv.org/abs/2211.05720) is published in JHEP."
+- date: 2022-06-07
+  text: "Tova is awarded a [DOE Early Career Award](https://physics.utk.edu/finding-hidden-physics/)."
+- date: 2022-06-07
+  text: "[Search for rare Higgs boson decays](https://arxiv.org/abs/2206.03525), the subject of Himal's thesis, is posted as a preprint."
+- date: 2022-06-01
+  text: "The LHC starts colliding proton beams for Run 3. See the live [luminosity](https://op-webtools.web.cern.ch/vistar/vistars.php?usr=LHCLUMINOSITY) and [CMS status](https://op-webtools.web.cern.ch/vistar/vistars.php?usr=LHCCMS) displays."
+- date: 2021-10-27
+  text: "CMS records its first collisions at injection energy, the first stable beams since the shutdown in 2018."
+- date: 2021-08-27
+  text: "Our luminosity detector is featured at CERN and in the department."
+- date: 2021-08-02
+  text: "[Lawrence Lee](https://cern.ch/larry) joins the faculty and the UTK CMS group."
+- date: 2021-05-21
+  text: "CERN features the Pixel Luminosity Telescope on [Instagram](https://www.instagram.com/p/CPJBTilIXpO/) and [Facebook](https://www.facebook.com/cern/posts/3995596710527644)."
+- date: 2020-11-19
+  text: "A new [write-up](https://news.uchicago.edu/story/search-lifetime-supersymmetric-particles-cern) covers the displaced leptons search."
+- date: 2020-10-06
+  text: "Tova's ATLAS [search for displaced leptons](https://cds.cern.ch/record/2740685/files/ATLAS-CONF-2020-051.pdf) is public."
+- date: 2020-08-01
+  text: "[Tova Holmes](https://cern.ch/tova) joins the faculty and the UTK CMS group."

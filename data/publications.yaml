@@ -1,0 +1,31 @@
+# Selected papers, newest first. The first five appear on the home page.
+# area:    research pages the paper is listed on (file names in content/research/, or "detectors")
+# journal: leave out for a preprint
+# arxiv:   arXiv number; if there is none, give `inspire` (the INSPIRE record number) instead
+- {title: "Search for soft unclustered energy patterns in proton-proton collisions at 13 TeV using data scouting", authors: "CMS Collaboration", year: 2026, arxiv: "2607.09621", area: [unconventional-signatures]}
+- {title: "A charge-agnostic design for 6D muon ionization cooling", authors: "C. Riggall, R. Ganesan, L. Lee, T. Holmes, et al.", journal: "JACoW COOL2025", year: 2026, inspire: 3159704, area: [accelerator-physics]}
+- {title: "Higgs boson spookiness: Probing quantum nonlocality with spacetime-resolved H → τ⁺τ⁻ decays", authors: "L. Lee, J. Lawless, C. Riggall", year: 2026, arxiv: "2603.28868", area: [collider-phenomenology]}
+- {title: "Strategy and performance of the CMS long-lived particle trigger program in proton-proton collisions at 13.6 TeV", authors: "CMS Collaboration", journal: "Phys. Rept. 1205", year: 2026, arxiv: "2601.17544", area: [long-lived-particles, tracking-and-trigger, detectors]}
+- {title: "Rare and experimentally challenging supersymmetry signatures", authors: "L. Jeanty, L. Lee", journal: "Ann. Rev. Nucl. Part. Sci. 76", year: 2026, arxiv: "2601.06358", area: [unconventional-signatures]}
+- {title: "μCATALYST 2026 report: Summer accelerator physics traineeship for muon collider challenges", authors: "R. Alharthy et al.", year: 2026, arxiv: "2612.08521", area: [accelerator-physics]}
+- {title: "AI acceleration of muon collider R&D: A report from the AI4MuC workshop", authors: "J. S. Berg et al.", year: 2026, arxiv: "2610.14303", area: [muon-collider]}
+- {title: "Beam loss modeling and mitigation due to intra-beam stripping", authors: "S. Kakkar, V. Morozov, L. Lee, et al.", journal: "JACoW NAPAC2025", year: 2026, inspire: 3119390, area: [accelerator-physics]}
+- {title: "ANUBIS detector and its sensitivity to neutral long-lived particles", authors: "ANUBIS Collaboration", journal: "Phys. Rev. D 114, 092003", year: 2026, arxiv: "2510.26932", area: [long-lived-particles]}
+- {title: "Event rates at a 10 TeV muon collider and implications for detector design: Trigger, data acquisition, and luminosity", authors: "T. Holmes, L. Lee", year: 2025, arxiv: "2508.06239", area: [muon-collider]}
+- {title: "The Muon Collider", authors: "C. Accettura et al. (International Muon Collider Collaboration)", year: 2025, arxiv: "2504.21417", area: [muon-collider]}
+- {title: "MAIA: A new detector concept for a 10 TeV muon collider", authors: "C. Bell et al.", year: 2025, arxiv: "2502.00181", area: [muon-collider]}
+- {title: "A general search for supersymmetric particles in scenarios with compressed mass spectra using proton-proton collisions at 13 TeV", authors: "CMS Collaboration", journal: "Phys. Rev. D 112, 112023", year: 2025, arxiv: "2508.13900", area: [unconventional-signatures]}
+- {title: "Experimental impact of jet fragmentation reference frames at particle colliders", authors: "L. Lee, C. Bell, J. Lawless, C. Nash, E. Nibigira", journal: "Phys. Lett. B 866, 139561", year: 2025, arxiv: "2308.10951", area: [collider-phenomenology]}
+- {title: "Search for heavy long-lived charged particles with large ionization energy loss in proton-proton collisions at 13 TeV", authors: "CMS Collaboration", journal: "JHEP 04 (2025) 109", year: 2025, arxiv: "2410.09164", area: [long-lived-particles]}
+- {title: "Angular analysis of the B⁰ → K*(892)⁰μ⁺μ⁻ decay in proton-proton collisions at 13 TeV", authors: "CMS Collaboration", journal: "Phys. Lett. B 864, 139406", year: 2025, arxiv: "2411.11820", area: [rare-higgs-decays]}
+- {title: "Search for soft unclustered energy patterns in proton-proton collisions at 13 TeV", authors: "CMS Collaboration", journal: "Phys. Rev. Lett. 133, 191902", year: 2024, arxiv: "2403.05311", area: [unconventional-signatures]}
+- {title: "Interim report for the International Muon Collider Collaboration (IMCC)", authors: "C. Accettura et al.", journal: "CERN Yellow Rep. Monogr. 2/2024", year: 2024, arxiv: "2407.12450", area: [muon-collider]}
+- {title: "Muon Collider Forum report", authors: "K. M. Black et al.", journal: "JINST 19, T02015", year: 2024, arxiv: "2209.01318", area: [muon-collider]}
+- {title: "Towards a muon collider", authors: "C. Accettura et al.", journal: "Eur. Phys. J. C 83, 864", year: 2023, arxiv: "2303.08533", area: [muon-collider]}
+- {title: "Optimizing trigger-level track reconstruction for sensitivity to exotic signatures", authors: "K. F. Di Petrillo, J. N. Farr, C. Guo, T. R. Holmes, J. Nelson, K. Pachal", journal: "JHEP 02 (2023) 034", year: 2023, arxiv: "2211.05720", area: [tracking-and-trigger, detectors]}
+- {title: "Search for Higgs boson decays into Z and J/ψ and for Higgs and Z boson decays into J/ψ or Υ pairs", authors: "CMS Collaboration", journal: "Phys. Lett. B 842", year: 2023, arxiv: "2206.03525", area: [rare-higgs-decays]}
+- {title: "The Pixel Luminosity Telescope: A detector for luminosity measurement at CMS using silicon pixel sensors", authors: "CMS BRIL Collaboration", journal: "Eur. Phys. J. C 83, 673", year: 2023, arxiv: "2206.08870", area: [silicon-detectors, detectors]}
+- {title: "Solving combinatorial problems at particle colliders using machine learning", authors: "A. Badea, W. J. Fawcett, J. Huth, T. J. Khoo, R. Poggi, L. Lee", journal: "Phys. Rev. D 106, 016001", year: 2022, arxiv: "2201.02205", area: [collider-phenomenology, unconventional-signatures]}
+- {title: "Strategies for beam-induced background reduction at muon colliders", authors: "D. Ally, L. Carpenter, T. Holmes, L. Lee, P. Wagenknecht", journal: "Snowmass 2021", year: 2022, arxiv: "2203.06773", area: [muon-collider]}
+- {title: "Search for displaced leptons in 13 TeV proton-proton collisions with the ATLAS detector", authors: "ATLAS Collaboration", journal: "Phys. Rev. Lett. 127, 051802", year: 2021, arxiv: "2011.07812", area: [long-lived-particles]}
+- {title: "Collider searches for long-lived particles beyond the Standard Model", authors: "L. Lee, C. Ohm, A. Soffer, T.-T. Yu", journal: "Prog. Part. Nucl. Phys. 106", year: 2019, arxiv: "1810.12602", area: [long-lived-particles]}

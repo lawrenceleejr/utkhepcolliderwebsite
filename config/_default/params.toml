@@ -1,0 +1,43 @@
+# Full list of options: https://blowfish.page/docs/configuration/#theme-parameters
+colorScheme = "utk" # assets/css/schemes/utk.css
+defaultAppearance = "light"
+autoSwitchAppearance = true
+enableSearch = true
+enableCodeCopy = true
+enableStyledScrollbar = false
+disableImageZoom = true
+highlightCurrentMenuArea = true
+defaultSocialImage = "img/muon-collider-render.jpg"
+
+[header]
+  layout = "basic"
+
+[footer]
+  showMenu = true
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true
+  showScrollToTop = false
+
+[homepage]
+  layout = "custom" # layouts/partials/home/custom.html
+
+[article]
+  showDate = false
+  showAuthor = false
+  showReadingTime = false
+  showWordCount = false
+  showPagination = false
+  showHeadingAnchors = true
+  showTableOfContents = false
+  showBreadcrumbs = true
+  externalLinkForceNewTab = false
+
+[list]
+  showBreadcrumbs = false
+  showSummary = true
+  orderByWeight = true
+  groupByYear = false
+
+[sitemap]
+  excludedKinds = ["taxonomy", "term"]

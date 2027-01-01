@@ -1,0 +1,16 @@
+<div class="faculty">
+  {{ range where site.Data.people "group" "faculty" }}
+    <div class="person">
+      {{ partial "portrait.html" (dict "person" . "size" 640) }}
+      <div>
+        <h3 class="name">{{ .name }}</h3>
+        <p class="small muted">{{ .role }}</p>
+        <p class="blurb">{{ .blurb }}</p>
+        <div class="person-links">
+          <a class="text-link" href="mailto:{{ .email }}">{{ .email }}</a>
+          {{ range .links }}<a class="text-link" href="{{ .url }}">{{ .name }}</a>{{ end }}
+        </div>
+      </div>
+    </div>
+  {{ end }}
+</div>

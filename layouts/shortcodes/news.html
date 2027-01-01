@@ -1,0 +1,13 @@
+{{- /* {{< news >}}: every item in data/news.yaml, newest first, by year. */ -}}
+<div class="not-prose">
+{{- $year := "" -}}{{- $batch := slice -}}
+{{- range sort site.Data.news "date" "desc" -}}
+  {{- $y := (time.AsTime .date).Format "2006" -}}
+  {{- if and (ne $y $year) $batch -}}
+    <h2 class="section-title num">{{ $year }}</h2>{{ partial "news-items.html" (dict "items" $batch "format" "January") }}
+    {{- $batch = slice -}}
+  {{- end -}}
+  {{- $year = $y -}}{{- $batch = $batch | append . -}}
+{{- end -}}
+<h2 class="section-title num">{{ $year }}</h2>{{ partial "news-items.html" (dict "items" $batch "format" "January") }}
+</div>

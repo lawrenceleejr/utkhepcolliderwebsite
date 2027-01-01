@@ -1,0 +1,5 @@
+{{- /* {{< datafigure name="rings-to-scale" title="..." alt="..." >}}Caption{{< /datafigure >}}: drawn by figures/make_figures.py */ -}}
+{{- $name := .Get "name" -}}
+{{- with resources.Get (printf "figures/%s.svg" $name) -}}
+<figure class="datafigure"><p class="fig-title">{{ $.Get "title" }}</p><div role="img" aria-label="{{ $.Get "alt" }}">{{ .Content | safeHTML }}</div><figcaption>{{ $.Inner | strings.TrimSpace | markdownify }} <a href="{{ printf "figures/%s.pdf" $name | relURL }}">PDF</a></figcaption></figure>
+{{- else -}}{{- errorf "datafigure shortcode: no figure named %q (%s)" $name .Position -}}{{- end -}}

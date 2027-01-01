@@ -1,0 +1,19 @@
+baseURL = "https://lawrenceleejr.github.io/utkhepcolliderwebsite/"
+theme = "blowfish"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+summaryLength = 0
+timeZone = "America/New_York"
+
+[pagination]
+  pagerSize = 100
+
+[imaging]
+  anchor = "Smart"
+  quality = 82
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"] # JSON feeds the site search
+
+[taxonomies]
+  # none: navigation is by section

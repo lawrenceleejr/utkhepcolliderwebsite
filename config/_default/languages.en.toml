@@ -1,0 +1,12 @@
+locale = "en-us"
+label = "English"
+weight = 1
+title = "UTK Collider Physics"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "January 2, 2006"
+  description = "The collider physics group at the University of Tennessee, Knoxville: CMS at the Large Hadron Collider, and the detectors and accelerators of a future muon collider."
+  copyright = "[Department of Physics and Astronomy](https://physics.utk.edu/), University of Tennessee, Knoxville"

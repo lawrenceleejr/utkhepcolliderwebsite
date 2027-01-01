@@ -1,0 +1,3 @@
+{{- /* {{< calendar id="...@group.calendar.google.com" >}} */ -}}
+{{- $q := querify "src" (.Get "id") "mode" "month" "ctz" "America/New_York" "showTitle" "0" "showPrint" "0" -}}
+<iframe class="calendar" src="https://calendar.google.com/calendar/embed?{{ $q | safeURL }}" title="Group calendar" loading="lazy"></iframe>

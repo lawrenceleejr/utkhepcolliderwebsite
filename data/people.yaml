@@ -1,0 +1,75 @@
+# Everyone on /people/, in display order.
+# group: faculty, postdoc, graduate, undergraduate, or alumni
+# photo: a file in assets/img/people/ (square works best)
+# When someone leaves: change group to alumni, drop the email, and add `now`.
+
+- name: "Tova Holmes"
+  group: faculty
+  role: "Haslam Associate Professor"
+  email: tholmes@utk.edu
+  photo: tova-holmes.jpg
+  blurb: "Searches for new particles with unconventional signatures, hardware-based tracking for CMS, and muon collider detectors."
+  links:
+    - {name: "Website", url: "https://tovaholmes.com"}
+    - {name: "INSPIRE", url: "https://inspirehep.net/authors/1067690"}
+- name: "Lawrence Lee"
+  group: faculty
+  role: "Associate Professor"
+  email: llee@utk.edu
+  photo: lawrence-lee.jpg
+  blurb: "Searches for supersymmetry and long-lived particles, CMS tracker electronics, and accelerator physics for a muon collider."
+  links:
+    - {name: "Website", url: "https://cern.ch/larry"}
+    - {name: "INSPIRE", url: "https://inspirehep.net/authors/1071846"}
+- name: "Stefan Spanier"
+  group: faculty
+  role: "Professor"
+  email: sspanier@utk.edu
+  photo: stefan-spanier.jpg
+  blurb: "Rare Higgs decays, silicon pixel detectors, and the measurement of luminosity at CMS."
+  links:
+    - {name: "INSPIRE", url: "https://inspirehep.net/authors/987951"}
+
+# --- postdoc ---
+- {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
+- {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
+- {name: "Emery Nibigira", group: postdoc, role: "Postdoc", email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
+- {name: "Daisy Kalra", group: postdoc, role: "Postdoc", email: dkalra@vols.utk.edu, photo: daisy-kalra.jpg}
+- {name: "John Dervan", group: postdoc, role: "Postdoc", email: jdervan@utk.edu, photo: john-dervan.jpg}
+
+# --- graduate ---
+- {name: "Daniel Ally", group: graduate, role: "Graduate student", email: dally@vols.utk.edu, photo: daniel-ally.jpg}
+- {name: "Brandi Skipworth", group: graduate, role: "Graduate student", email: bskipwo1@vols.utk.edu, photo: brandi-skipworth.jpg}
+- {name: "Adam Vendrasco", group: graduate, role: "Graduate student", email: avendras@vols.utk.edu, photo: adam-vendrasco.jpg}
+- {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", email: wkarunar@vols.utk.edu, photo: nimmitha-karunarathna.jpg}
+- {name: "Johnny Lawless", group: graduate, role: "Graduate student", email: jlawles4@vols.utk.edu, photo: johnny-lawless.jpg}
+- {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", email: aabdelh4@vols.utk.edu, photo: alaa-adel-abdelhamid.jpg}
+- {name: "Rithika Ganesan", group: graduate, role: "Graduate student", email: rganesan@vols.utk.edu, photo: rithika-ganesan.jpg}
+- {name: "Caroline Riggall", group: graduate, role: "Graduate student", email: criggall@vols.utk.edu, photo: caroline-riggall.jpg}
+- {name: "Colby Thompson", group: graduate, role: "Graduate student", email: cthom183@vols.utk.edu, photo: colby-thompson.jpg}
+- {name: "Shivam", group: graduate, role: "Graduate student", email: sshivam@vols.utk.edu, photo: shivam.jpg}
+- {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", email: agardn42@vols.utk.edu, photo: aidan-gardner-okearny.jpg}
+- {name: "Jesse Harris", group: graduate, role: "Graduate student", email: jharr218@vols.utk.edu, photo: jesse-harris.jpg}
+
+# --- undergraduate ---
+- {name: "Jordan Ashley", group: undergraduate, role: "Undergraduate", email: jashley6@vols.utk.edu, photo: jordan-ashley.jpg}
+- {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", email: adabney3@vols.utk.edu, photo: allie-dabney.jpg}
+- {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", email: jwatts35@vols.utk.edu, photo: jullian-watts.jpg}
+- {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", email: nwhitti1@vols.utk.edu, photo: nathan-whittington.jpg}
+
+# --- alumni ---
+- {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", now: "Post-bac at Princeton", photo: micah-hillman.jpg}
+- {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
+- {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", photo: devlin-jenkins.jpg}
+- {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", photo: dylan-stewart.jpg}
+- {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}
+- {name: "Cordney Nash", group: alumni, role: "Undergraduate", now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
+- {name: "Luke Carpenter", group: alumni, role: "Undergraduate, 2024", now: "Math teacher at Jo Byrns High School", photo: luke-carpenter.jpg}
+- {name: "Lacey Dishman", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at Boston University", photo: lacey-dishman.jpg}
+- {name: "Taylor Sussmane", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at University of Wisconsin, Madison", photo: taylor-sussmane.jpg}
+- {name: "Alexander Tuna", group: alumni, role: "Postdoc, 2024", now: "Computational data scientist and researcher at UCSD", photo: alexander-tuna.jpg}
+- {name: "Charles Bell", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at University of Michigan", photo: charles-bell.jpg}
+- {name: "Wesley Thompson", group: alumni, role: "Undergraduate, 2023", now: "Graduate student at University of New Mexico", photo: wesley-thompson.jpg}
+- {name: "Jesse Farr", group: alumni, role: "Undergraduate, 2022", now: "Graduate student at Yale University", photo: jesse-farr.jpg}
+- {name: "Philipp Wagenknecht", group: alumni, role: "Master's student, 2022", now: "Technician at Brown University", photo: philipp-wagenknecht.jpg}
+- {name: "Himal Acharya", group: alumni, role: "Graduate student, 2021", now: "Postdoc at University of Kentucky", photo: himal-acharya.jpg}

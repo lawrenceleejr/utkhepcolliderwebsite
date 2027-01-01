@@ -1,0 +1,41 @@
+[[main]]
+  name = "Research"
+  pageRef = "research"
+  weight = 10
+[[main]]
+  name = "People"
+  pageRef = "people"
+  weight = 20
+[[main]]
+  name = "Publications"
+  pageRef = "publications"
+  weight = 30
+[[main]]
+  name = "News"
+  pageRef = "news"
+  weight = 40
+[[main]]
+  name = "Outreach"
+  pageRef = "outreach"
+  weight = 50
+[[main]]
+  name = "Resources"
+  pageRef = "resources"
+  weight = 60
+[[main]]
+  name = "Join"
+  pageRef = "join"
+  weight = 70
+
+[[footer]]
+  name = "Calendar"
+  pageRef = "events"
+  weight = 10
+[[footer]]
+  name = "CMS Experiment"
+  url = "https://cms.cern/"
+  weight = 20
+[[footer]]
+  name = "US Muon Collider Collaboration"
+  url = "https://www.muoncollider.us/"
+  weight = 30

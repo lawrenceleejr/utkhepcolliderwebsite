@@ -251,3 +251,4 @@ figure.photo.narrow { max-width: 30rem; }
   .honors td.num { width: 2.75rem; }
   .story { padding-block: 0.75rem; }
 }
+.honors .alum { font-weight: 400; }

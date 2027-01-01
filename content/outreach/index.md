@@ -8,7 +8,7 @@ showBreadcrumbs: false
 {{< photo src="img/colliderscope.jpg" alt="A person's face lit by glowing green oscilloscope lines projected across it." narrow=true >}}
 {{< /photo >}}
 
-[ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It's been played at music festivals, at projection art festivals, and live from the CERN Control Centre. [Email Larry](mailto:llee@utk.edu) if you'd like a show at your venue.
+[ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It's been played at music festivals, at projection art festivals, and live from the CERN Control Centre. In March 2026, Larry played the Luck Reunion festival at Willie Nelson's ranch in Texas, with Particle Kid and Daniel Lanois. [Email Larry](mailto:llee@utk.edu) if you'd like a show at your venue.
 
 ## Cosmic Rayn
 

@@ -3,7 +3,7 @@
 {{ $rows := slice }}
 {{ range $page := (where site.RegularPages "Section" "news").ByDate.Reverse }}
   {{ range $page.Params.honors }}
-    {{ if eq (in $faculty .who) $.faculty }}{{ $rows = $rows | append (dict "year" ($page.Date.Format "2006") "who" .who "prize" .prize "url" $page.RelPermalink) }}{{ end }}
+    {{ if eq (in $faculty .who) $.faculty }}{{ $rows = $rows | append (dict "year" ($page.Date.Format "2006") "who" .who "alum" .alum "prize" .prize "url" $page.RelPermalink) }}{{ end }}
   {{ end }}
 {{ end }}
 {{ if gt .limit 0 }}{{ $rows = first .limit $rows }}{{ end }}
@@ -12,7 +12,7 @@
   <tbody>
     {{ $year := "" }}
     {{ range $rows }}
-      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ .who }}</td><td><a class="quiet-link" href="{{ .url }}">{{ .prize }}</a></td></tr>
+      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ .who }}{{ if .alum }} <span class="muted alum">(alum)</span>{{ end }}</td><td><a class="quiet-link" href="{{ .url }}">{{ .prize }}</a></td></tr>
       {{ $year = .year }}
     {{ end }}
   </tbody>

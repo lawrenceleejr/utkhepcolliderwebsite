@@ -9,4 +9,4 @@ honors:
 sources:
   - {name: "See the awardees", url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"}
 ---
-Alaa Adel Abdelhamid, Caroline Riggall, and Adam Vendrasco were all picked this fall to work at Fermilab.
+Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall (Lee Group), and Adam Vendrasco (Lee Group) were all picked this fall to work at Fermilab.

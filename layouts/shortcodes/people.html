@@ -12,6 +12,7 @@
     <div>
     <p class="name">{{ .name }}</p>
     <p class="small muted">{{ .role }}</p>
+    {{- with .advisors }}<p class="small">{{ delimit . ", " " and " }} {{ cond (gt (len .) 1) "Groups" "Group" }}</p>{{ end }}
     {{- with .now }}<p class="small">{{ . }}</p>{{ end }}
     {{- with .email }}<p class="small"><a class="quiet-link" href="mailto:{{ . }}">{{ replace . "@" "@<wbr>" | safeHTML }}</a></p>{{ end }}
     {{ partial "person-honors.html" .name }}

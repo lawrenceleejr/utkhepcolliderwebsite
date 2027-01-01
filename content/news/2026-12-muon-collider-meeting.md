@@ -20,15 +20,15 @@ This was the third annual meeting of the US Muon Collider Collaboration, held De
 
 ## Parallel talks
 
-- Caroline Riggall: [H-FOFO optics for 6D ionization cooling](https://indico.muoncollider.us/event/66/contributions/632/)
-- John Dervan: [BIB Simulation and MDI](https://indico.muoncollider.us/event/66/contributions/703/)
+- Caroline Riggall (Lee Group): [H-FOFO optics for 6D ionization cooling](https://indico.muoncollider.us/event/66/contributions/632/)
+- John Dervan (Holmes and Lee Groups): [BIB Simulation and MDI](https://indico.muoncollider.us/event/66/contributions/703/)
 
 ## Posters
 
-- Olivia Clark: [Modeling distributed power-coupling schemes of RF cavities for a muon collider](https://indico.muoncollider.us/event/66/contributions/537/)
-- John Dervan: [Toward a unified BIB simulation framework in Geant4 via the FLUKA.CERN interface](https://indico.muoncollider.us/event/66/contributions/681/)
-- Caroline Riggall: [Toward an Optimized Initial 6D Cooling Section: Updates on the Helical FOFO Snake (HFOFO) Lattice Design](https://indico.muoncollider.us/event/66/contributions/593/)
-- Jullian Watts: [Calorimeter Validation in MAIA](https://indico.muoncollider.us/event/66/contributions/538/)
+- Olivia Clark (Lee Group): [Modeling distributed power-coupling schemes of RF cavities for a muon collider](https://indico.muoncollider.us/event/66/contributions/537/)
+- John Dervan (Holmes and Lee Groups): [Toward a unified BIB simulation framework in Geant4 via the FLUKA.CERN interface](https://indico.muoncollider.us/event/66/contributions/681/)
+- Caroline Riggall (Lee Group): [Toward an Optimized Initial 6D Cooling Section: Updates on the Helical FOFO Snake (HFOFO) Lattice Design](https://indico.muoncollider.us/event/66/contributions/593/)
+- Jullian Watts (Holmes Group): [Calorimeter Validation in MAIA](https://indico.muoncollider.us/event/66/contributions/538/)
 
 ## Discussions and chairs
 

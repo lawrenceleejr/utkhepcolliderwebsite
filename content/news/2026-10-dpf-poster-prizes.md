@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"}
 ---
-Both had muon collider posters at the DPF meeting at Fermilab in July.
+Caroline (Lee Group) and Aidan (Holmes Group) both had muon collider posters at the DPF meeting at Fermilab in July.

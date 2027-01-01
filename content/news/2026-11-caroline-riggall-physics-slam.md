@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "About the Physics Slam", url: "https://events.fnal.gov/events/event/physics-slam/"}
 ---
-Each speaker gets three minutes, and the audience helps pick the winner.
+Caroline (Lee Group) and the other speakers each got three minutes, and the audience helped pick the winner.

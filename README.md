@@ -28,6 +28,8 @@ Each story in `content/news/` is a short Markdown file. The settings at the top 
 - `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page. Add `alum: true` if the person had already left the group when they won.
 - `feature: true` puts the story among the five at the top of the home page. Add `lead: true` to give it the large spot until a newer story is marked `lead`.
 
+After a student's or postdoc's name, say whose group they are in: (Lee Group), (Holmes Group), or (Holmes and Lee Groups). The `advisors` setting in `data/people.yaml` puts the same thing on the People page.
+
 For a longer story, put `<!--more-->` after the first sentence and write the rest below it. The News page shows only the first sentence.
 
 `archetypes/news.md` explains every setting. Write one short, casual sentence under the headline. Put a real fact in it, such as a number, a place, or what the work is about, and skip generic praise. Keep the news about what students and postdocs did.

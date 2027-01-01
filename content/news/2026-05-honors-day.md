@@ -1,5 +1,5 @@
 ---
-title: "Dylan Stewart was honored at Honors Day"
+title: "Dylan Stewart got an award at Honors Day"
 date: 2026-05-07
 people: ["Dylan Stewart"]
 honors:
@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"}
 ---
-A nice way to wrap up the spring semester.
+Dylan was one of the undergraduates recognized at the department ceremony on May 4.

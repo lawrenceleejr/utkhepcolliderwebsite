@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "About the school", url: "https://uspas.fnal.gov/"}
 ---
-Yes, there is a school for particle accelerators, and Caroline got the Mel Month Scholarship to go.
+It's the Mel Month Scholarship, and the school is the US Particle Accelerator School.

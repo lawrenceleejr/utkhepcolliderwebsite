@@ -1,13 +1,14 @@
 ---
 title: "Accelerator physics"
-summary: "Cooling muon beams before they decay, and keeping high-power proton beams from losing particles."
+summary: "Muon cooling for a future collider, and beam loss in high-power proton accelerators."
 faculty: ["Lawrence Lee", "Tova Holmes"]
 program: "Toward a muon collider"
 weight: 70
 ---
-A muon collider has to make a cloud of muons, squeeze it into a narrow beam, accelerate it, and collide it, all before the muons decay. We work on two parts of that problem with colleagues at Fermilab and Oak Ridge National Laboratory.
+To run a muon collider, you have to make muons, squeeze them into a narrow beam, and accelerate them before they decay. We work on parts of this with people at Fermilab, Brookhaven, and Oak Ridge.
 
-- **Muon cooling.** In ionization cooling, muons lose momentum in an absorber and regain it only along the beam direction, so the beam shrinks. Conventional designs need a separate channel for each charge. With Fermilab and Brookhaven colleagues, we are developing a [charge-agnostic design](https://inspirehep.net/literature/3159704) that cools both at once.
-- **High-power proton beams.** A muon collider starts with an intense proton source. At Oak Ridge's Spallation Neutron Source, we model [intra-beam stripping](https://inspirehep.net/literature/3119390), a mechanism that causes beam loss and limits power, using normalizing flows trained on beam simulations.
+Squeezing the beam is called cooling. The muons pass through an absorber and lose momentum in every direction, and then RF cavities give it back only along the beam. Conventional designs need separate channels for positive and negative muons. We're working on [one that cools both](https://inspirehep.net/literature/3159704) in the same channel.
 
-Students can enter the field through [μCATALYST](https://arxiv.org/abs/2612.08521), a summer traineeship of the US Muon Collider Collaboration. In 2026 it placed nine students at five national laboratories; Lawrence Lee was its lead organizer.
+A muon collider also needs a very intense proton beam to make the muons. At Oak Ridge's Spallation Neutron Source, we model [intra-beam stripping](https://inspirehep.net/literature/3119390), which causes beam loss and limits the beam power. We do this with normalizing flows trained on beam simulations.
+
+Students can get into accelerator physics through [μCATALYST](https://arxiv.org/abs/2612.08521), a summer program of the US Muon Collider Collaboration. In 2026 it sent nine students to five national labs, and Caroline Riggall and Olivia Clark from our group were two of them. Lawrence Lee was the lead organizer.

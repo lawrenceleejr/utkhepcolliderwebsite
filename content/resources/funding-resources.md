@@ -5,20 +5,20 @@ weight: 40
 ---
 ## Long-term fellowships
 
-Most long-term student fellowships are for US citizens only, and most pay significantly more than the baseline UTK graduate stipend. These are particularly relevant to our field. Check each program's site for current eligibility and deadlines.
+Note: most long-term student grants are for US citizens only. Most provide a significant boost in salary compared to the baseline UTK graduate student salary. Check each program's site for current rules and deadlines. Some fellowships that are particularly relevant to this field are:
 
-- **[NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp):** three years. Apply in your last year of undergrad or your first year of graduate school.
-- **[DOE Computational Science Graduate Fellowship](https://www.krellinst.org/csgf/):** four years, for students who use high performance computing to solve problems. Open to seniors and first-year graduate students.
-- **[Hertz Fellowship](https://www.hertzfoundation.org/):** five years. Open to seniors and first-year graduate students.
-- **[DOD NDSEG](https://ndseg.sysplus.com/):** three years. Open to seniors and to first-, second-, and third-year graduate students.
+- [NSF GRFP](https://www.nsf.gov/funding/initiatives/grfp) funds students for three years. Students can apply in their last year of undergrad or in their first year of graduate school.
+- [DOE Computational Science Graduate Fellowship](https://www.krellinst.org/csgf/) funds students who use high performance computing to solve problems. Open to undergraduate seniors and first-year graduate students. Provides four years of support.
+- [Hertz Fellowship](https://www.hertzfoundation.org/) funds students for five years, and is available to undergraduate seniors and first-year graduate students.
+- [DOD NDSEG](https://ndseg.sysplus.com/) funds students for three years, and is available to undergraduate seniors, as well as first-, second-, and third-year graduate students.
 
 The University of Arizona keeps [a much longer list](https://physics.arizona.edu/graduate-studies/scholarships-and-awards).
 
 ## Short-term funding
 
-- **[DOE SCGSR](https://science.osti.gov/wdts/scgsr)** pays for 3 to 12 months at a national lab. It's a good fit for work at Oak Ridge or Fermilab.
-- **[UTK Student/Faculty Research Awards](https://gradschool.utk.edu/faculty-staff/studentfaculty-research-awards/)** provide up to $5,000 for graduate research. They can pay for travel, but not for salary or computers.
-- **Professional development and travel awards** from the [UTK Graduate Student Senate](https://gss.utk.edu/) support conference travel and training, including online courses.
+- [DOE SCGSR](https://science.osti.gov/wdts/scgsr) funds students to spend 3-12 months working at a national lab. Particularly relevant for any work at Oak Ridge or Fermilab.
+- [UTK Student/Faculty Research Awards](https://gradschool.utk.edu/faculty-staff/studentfaculty-research-awards/) provide up to $5,000 for graduate research. They can pay for travel, but not for salary or computers.
+- Professional development and travel awards from the [UTK Graduate Student Senate](https://gss.utk.edu/) support conference travel and training, including online courses.
 
 ## More lists
 

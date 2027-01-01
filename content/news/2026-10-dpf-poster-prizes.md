@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"}
 ---
-Two muon collider posters went to the big APS particle physics meeting, and both came home winners.
+Both had muon collider posters at the DPF meeting at Fermilab in July.

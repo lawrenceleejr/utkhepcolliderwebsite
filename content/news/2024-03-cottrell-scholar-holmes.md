@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/cottrell-scholar-award-for-tova-holmes/"}
 ---
-It's an award for being great at both research and teaching, which sounds about right.
+Cottrell Scholars are picked for both research and teaching.

@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/the-art-of-muon-collisions/"}
 ---
-Charles Bell and Larry Lee used a video game engine to draw a muon collision, and it ended up on newsstands.
+Charles Bell and Larry Lee made the image for the March 29 issue with a video game engine.

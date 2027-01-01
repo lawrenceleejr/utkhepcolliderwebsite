@@ -9,11 +9,13 @@
   {{- range $people }}
   <div>
     {{ partial "portrait.html" (dict "person" . "size" 400) }}
+    <div>
     <p class="name">{{ .name }}</p>
     <p class="small muted">{{ .role }}</p>
     {{- with .now }}<p class="small">{{ . }}</p>{{ end }}
     {{- with .email }}<p class="small"><a class="quiet-link" href="mailto:{{ . }}">{{ replace . "@" "@<wbr>" | safeHTML }}</a></p>{{ end }}
     {{ partial "person-honors.html" .name }}
+    </div>
   </div>
   {{- end }}
 </div>

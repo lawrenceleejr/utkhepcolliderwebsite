@@ -13,6 +13,7 @@
     <h1>{{ .Params.headline }}</h1>
     <div class="lead">{{ .Content }}</div>
   </div>
+  {{ with .Params.hero_caption }}<p class="hero-caption">{{ . }}</p>{{ end }}
 </section>
 
 <section class="home-section features" aria-label="Top news">
@@ -72,5 +73,5 @@
 
 <section class="home-section join-strip">
   <h2 class="section-title">Work with us</h2>
-  <p>We take on undergraduates, graduate students, and postdocs. <a class="text-link" href="{{ relref . "/join" }}">See how to join the group</a>.</p>
+  <p>We take undergraduates, grad students, and postdocs. <a class="text-link" href="{{ relref . "/join" }}">See how to join the group</a>.</p>
 </section>

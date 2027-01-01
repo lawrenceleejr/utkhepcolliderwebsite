@@ -7,7 +7,7 @@ enableCodeCopy = true
 enableStyledScrollbar = false
 disableImageZoom = true
 highlightCurrentMenuArea = true
-defaultSocialImage = "img/muon-collider-render.jpg"
+defaultSocialImage = "img/maia-photon-shower.jpg"
 
 [header]
   layout = "basic"

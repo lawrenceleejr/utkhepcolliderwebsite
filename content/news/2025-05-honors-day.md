@@ -1,5 +1,5 @@
 ---
-title: "Brandi Skipworth and Caroline Riggall cleaned up at Honors Day"
+title: "Seven (!) awards for the group at Honors Day"
 date: 2025-05-05
 people: ["Brandi Skipworth", "Caroline Riggall"]
 honors:
@@ -9,4 +9,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/honors-day-2025/"}
 ---
-Brandi won the Fowler-Marion Award, Caroline won for teaching, and the group took home seven honors in all.
+Brandi Skipworth won the Fowler-Marion Award, and Caroline Riggall was named an Outstanding Graduate Teaching Assistant.

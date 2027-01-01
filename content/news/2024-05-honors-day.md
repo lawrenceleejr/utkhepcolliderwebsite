@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/honors-day-2024-2/"}
 ---
-The group took home seven awards at Honors Day, and the grad students voted Larry Lee their favorite research advisor.
+The group won seven (!) awards at Honors Day, and the grad students picked Larry Lee as Research Advisor of the Year.

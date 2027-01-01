@@ -1,5 +1,5 @@
 ---
-title: "Emery Nibigira is a Fermilab Distinguished Researcher"
+title: "Emery Nibigira is an LPC Distinguished Researcher for 2025"
 date: 2025-01-01
 people: ["Emery Nibigira"]
 honors:
@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read Emery's profile", url: "https://lpc.fnal.gov/fellows/2025/Emery_Nibigira.shtml"}
 ---
-Emery gets 2025 to chase long-lived particles and test shiny new tracker modules.
+Emery will be working on long-lived particle searches and testing modules for the Outer Tracker.

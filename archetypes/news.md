@@ -7,8 +7,9 @@ people: ["Full Name"]
 honors:
   - {who: "Full Name", prize: "Name of Prize"}
 # true: show among the five top stories on the home page (newest first)
-# lead: give it the large spot, until a newer story is marked lead
 feature: true
+# Uncomment to give it the large spot until a newer story is marked lead
+# lead: true
 # Optional photo in assets/img/ to use instead of portraits:
 # image: "img/my-photo.jpg"
 # image_alt: "What the photo shows"

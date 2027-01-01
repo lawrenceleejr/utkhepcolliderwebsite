@@ -26,7 +26,7 @@ Each story in `content/news/` is a short Markdown file. The settings at the top 
 
 - `people` adds portraits. Use names exactly as they appear in `data/people.yaml`.
 - `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page.
-- `feature: true` puts the story among the five at the top of the home page. `feature: lead` gives it the large spot, until a newer story is marked `lead`.
+- `feature: true` puts the story among the five at the top of the home page. Add `lead: true` to give it the large spot until a newer story is marked `lead`.
 
 `archetypes/news.md` explains every setting. Keep stories about what students and postdocs did.
 

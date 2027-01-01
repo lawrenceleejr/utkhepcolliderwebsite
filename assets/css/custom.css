@@ -185,6 +185,8 @@ h1, h2, h3, h4, header nav, .main-menu, footer, .toc, .label, #search-wrapper { 
 @media (min-width: 720px) { .news-body:has(.faces) { grid-template-columns: 20rem 1fr; } }
 @media (max-width: 719.98px) { .news-body { gap: 1rem; margin-top: 1.25rem; } }
 .news-single h1 { max-width: 24ch; }
+.news-more { margin-top: 2.5rem; }
+.story-text p + p { margin-top: 0.35rem; }
 .join-strip p { margin: 0.5rem 0 0; font-size: var(--t-lead); line-height: 1.45; }
 .join-strip .section-title { margin: 0; }
 

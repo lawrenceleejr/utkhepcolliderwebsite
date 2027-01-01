@@ -13,6 +13,7 @@
     <h1>{{ .Params.headline }}</h1>
     <div class="lead">{{ .Content }}</div>
   </div>
+  {{ with .Params.hero_caption }}<p class="hero-caption">{{ . }}</p>{{ end }}
 </section>
 
 <section class="home-section features" aria-label="Top news">

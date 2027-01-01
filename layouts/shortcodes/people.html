@@ -1,0 +1,20 @@
+{{- /* {{< people "current" >}}: everyone in data/people.yaml with that group. */ -}}
+{{- $group := .Get 0 -}}
+{{- if eq $group "faculty" -}}
+  {{- partial "faculty.html" .Page -}}
+{{- else -}}
+{{- $people := where hugo.Data.people "group" $group -}}
+{{- if not $people }}{{ errorf "people shortcode: nobody in group %q (%s)" $group .Position }}{{ end -}}
+<div class="people not-prose">
+  {{- range $people }}
+  <div>
+    {{ partial "portrait.html" (dict "person" . "size" 400) }}
+    <p class="name">{{ .name }}</p>
+    <p class="small muted">{{ .role }}</p>
+    {{- with .now }}<p class="small">{{ . }}</p>{{ end }}
+    {{- with .email }}<p class="small"><a class="quiet-link" href="mailto:{{ . }}">{{ replace . "@" "@<wbr>" | safeHTML }}</a></p>{{ end }}
+    {{ partial "person-honors.html" .name }}
+  </div>
+  {{- end }}
+</div>
+{{- end -}}

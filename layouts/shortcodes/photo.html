@@ -1,0 +1,7 @@
+{{- /* {{< photo src="img/x.jpg" alt="..." narrow=true >}}Caption{{< /photo >}} */ -}}
+{{- $src := .Get "src" -}}
+{{- with resources.Get $src -}}
+  {{- $w := math.Min 1400 .Width | int -}}
+  {{- $img := .Resize (printf "%dx webp q82" $w) -}}
+<figure class="photo{{ if $.Get "narrow" }} narrow{{ end }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" loading="lazy">{{ with $.Inner }}<figcaption>{{ . | strings.TrimSpace | markdownify }}</figcaption>{{ end }}</figure>
+{{- else -}}{{- errorf "photo shortcode: no image at assets/%s (%s)" $src .Position -}}{{- end -}}

@@ -1,0 +1,18 @@
+{{/* Research programs, grouped by their `program` front matter in the order set in content/research/_index.md. */}}
+{{ $research := site.GetPage "/research" }}
+{{ range $group := $research.Params.groups }}
+  {{ $pages := where $research.RegularPages.ByWeight "Params.program" $group }}
+  {{ if not $pages }}{{ errorf "research group %q in content/research/_index.md has no pages" $group }}{{ end }}
+  <div class="program-group">
+    <h3>{{ $group }}</h3>
+    <div class="program-list">
+      {{ range $pages }}
+        <div>
+          <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+          <p>{{ .Params.summary }}</p>
+          <p class="label">{{ delimit .Params.faculty ", " }}</p>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

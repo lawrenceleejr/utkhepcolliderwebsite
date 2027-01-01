@@ -1,0 +1,9 @@
+<ul class="pubs plain-list">
+  {{ range . }}
+    <li>
+      <span class="title">{{ .title }}</span><br>
+      <span class="refs num">{{ strings.TrimSuffix "." .authors }}. {{ with .journal }}{{ . }}{{ else }}Preprint{{ end }}, {{ .year }}.
+        {{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">arXiv:{{ . }}</a>{{ else }}<a href="https://inspirehep.net/literature/{{ .inspire }}">INSPIRE</a>{{ end }}</span>
+    </li>
+  {{ end }}
+</ul>

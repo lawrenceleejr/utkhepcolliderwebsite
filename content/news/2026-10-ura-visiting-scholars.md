@@ -1,0 +1,12 @@
+---
+title: "Three of our grad students are URA Visiting Scholars"
+date: 2026-10-06
+people: ["Alaa Adel Abdelhamid", "Caroline Riggall", "Adam Vendrasco"]
+honors:
+  - {who: "Alaa Adel Abdelhamid", prize: "URA Visiting Scholar award"}
+  - {who: "Caroline Riggall", prize: "URA Visiting Scholar award"}
+  - {who: "Adam Vendrasco", prize: "URA Visiting Scholar award"}
+sources:
+  - {name: "See the awardees", url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"}
+---
+Alaa, Caroline, and Adam all get support to do their thing at Fermilab.

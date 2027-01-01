@@ -20,10 +20,8 @@
       {{ end }}
     </div>
     <aside id="honors">
-      <h2 class="aside-title">Student and postdoc honors</h2>
-      {{ partial "honor-roll.html" (dict "faculty" false "limit" 0) }}
-      <h2 class="aside-title">Faculty honors</h2>
-      {{ partial "honor-roll.html" (dict "faculty" true "limit" 0) }}
+      <h2 class="aside-title">Honors</h2>
+      {{ partial "honor-roll.html" (dict "limit" 0) }}
     </aside>
   </div>
 {{ end }}

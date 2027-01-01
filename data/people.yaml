@@ -38,7 +38,6 @@
 - {name: "John Dervan", group: postdoc, role: "Postdoc", email: jdervan@utk.edu, photo: john-dervan.jpg}
 
 # --- graduate ---
-- {name: "Daniel Ally", group: graduate, role: "Graduate student", email: dally@vols.utk.edu, photo: daniel-ally.jpg}
 - {name: "Brandi Skipworth", group: graduate, role: "Graduate student", email: bskipwo1@vols.utk.edu, photo: brandi-skipworth.jpg}
 - {name: "Adam Vendrasco", group: graduate, role: "Graduate student", email: avendras@vols.utk.edu, photo: adam-vendrasco.jpg}
 - {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", email: wkarunar@vols.utk.edu, photo: nimmitha-karunarathna.jpg}
@@ -58,6 +57,7 @@
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", email: nwhitti1@vols.utk.edu, photo: nathan-whittington.jpg}
 
 # --- alumni ---
+- {name: "Daniel Ally", group: alumni, role: "Graduate student, 2026", photo: daniel-ally.jpg}
 - {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", now: "Post-bac at Princeton", photo: micah-hillman.jpg}
 - {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
 - {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", photo: devlin-jenkins.jpg}

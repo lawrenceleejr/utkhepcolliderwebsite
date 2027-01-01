@@ -1,6 +1,0 @@
-<ul class="news plain-list">
-  {{ range .items }}
-    {{ $d := time.AsTime .date }}
-    <li><time class="num" datetime="{{ $d.Format "2006-01-02" }}">{{ $d.Format $.format }}</time><div>{{ .text | markdownify }}</div></li>
-  {{ end }}
-</ul>

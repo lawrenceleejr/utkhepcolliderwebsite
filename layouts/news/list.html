@@ -1,0 +1,29 @@
+{{ define "main" }}
+  <h1 class="mt-5">{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose dark:prose-invert max-w-full mt-4">{{ . }}</div>{{ end }}
+  <div class="news-layout">
+    <div>
+      {{ range .RegularPages.GroupByDate "2006" }}
+        <section>
+          <h2 class="section-title num">{{ .Key }}</h2>
+          {{ range .Pages }}
+            <article class="story">
+              {{ partial "story-image.html" (dict "page" . "size" 320) }}
+              <div>
+                <h3><a class="quiet-link" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h3>
+                <p class="label small muted"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
+                <div class="story-text">{{ .Content }}</div>
+              </div>
+            </article>
+          {{ end }}
+        </section>
+      {{ end }}
+    </div>
+    <aside id="honors">
+      <h2 class="aside-title">Student and postdoc honors</h2>
+      {{ partial "honor-roll.html" (dict "faculty" false "limit" 0) }}
+      <h2 class="aside-title">Faculty honors</h2>
+      {{ partial "honor-roll.html" (dict "faculty" true "limit" 0) }}
+    </aside>
+  </div>
+{{ end }}

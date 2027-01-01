@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <article class="news-single">
+    {{ partial "breadcrumbs.html" . }}
+    <h1>{{ .Title | markdownify }}</h1>
+    <p class="label small muted mt-2"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
+    <div class="news-body">
+      {{ partial "story-image.html" (dict "page" . "size" 720 "eager" true) }}
+      <div class="prose dark:prose-invert">
+        {{ .Content }}
+        {{ with .Params.sources }}<p>{{ range $i, $s := . }}{{ if $i }}<br>{{ end }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</p>{{ end }}
+      </div>
+    </div>
+    {{ with first 4 (where .CurrentSection.RegularPages.ByDate.Reverse "RelPermalink" "ne" .RelPermalink) }}
+      <section class="related"><h2>More news</h2>{{ partial "headlines.html" . }}</section>
+    {{ end }}
+  </article>
+{{ end }}

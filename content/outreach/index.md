@@ -14,6 +14,10 @@ showBreadcrumbs: false
 
 [Cosmic Rayn](https://cosmicrayn.utk.edu) is an exhibit we built with Prof. David Matthews and Interior Architecture students at UTK. You walk into a room full of mist, and every time a cosmic ray passes through you see a flash and hear a sound.
 
+## Particle physics alumni reunion
+
+[σμμ](https://hepalumni.muoncollider.us) was a reunion for people who have left particle physics for industry. It was held at Stanford on December 13, 2026, the first night of the [US Muon Collider Collaboration meeting](https://indico.muoncollider.us/event/66/), with a cocktail hour, a talk by Michael Peskin on the physics case for a 10 TeV muon collider, and a research fair. Lawrence Lee was one of the organizers. There are [photos from the week](https://photos.app.goo.gl/Gqres2vHwk2REbSU7).
+
 ## Detector renderings
 
 We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/).

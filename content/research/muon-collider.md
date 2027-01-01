@@ -19,4 +19,4 @@ With collaborators, we designed [MAIA](https://arxiv.org/abs/2502.00181), a dete
 A simulated event in a muon collider detector.
 {{< /photo >}}
 
-Tova Holmes is Vice Chair of the [US Muon Collider Collaboration](https://www.muoncollider.us/). Our muon collider work and some of our students are supported by a [Simons Foundation grant](https://www.simonsfoundation.org/2025/05/01/muon-collider-project-and-research-internship-program-awarded-targeted-grants-in-mps/).
+Tova Holmes is Vice Chair of the [US Muon Collider Collaboration](https://www.muoncollider.us/). Lawrence Lee co-chaired its [2026 meeting](https://indico.muoncollider.us/event/66/) at Stanford. Our muon collider work and some of our students are supported by a [Simons Foundation grant](https://www.simonsfoundation.org/2025/05/01/muon-collider-project-and-research-internship-program-awarded-targeted-grants-in-mps/).

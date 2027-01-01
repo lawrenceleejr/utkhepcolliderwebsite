@@ -7,12 +7,16 @@
   {{ else }}{{ errorf "%s: no image at assets/%s" $p.File.Path . }}{{ end }}
 {{ else }}
   {{ with $p.Params.people }}
-    <div class="faces faces-{{ len . }}">
-      {{ range $name := . }}
-        {{ with index (where hugo.Data.people "name" $name) 0 }}
-          {{ partial "portrait.html" (dict "person" . "size" $size "loading" $loading) }}
-        {{ else }}{{ errorf "%s: %q is not in data/people.yaml" $p.File.Path $name }}{{ end }}
-      {{ end }}
-    </div>
+    {{ $shown := slice }}
+    {{ range $name := . }}
+      {{ with index (where hugo.Data.people "name" $name) 0 }}
+        {{ if .photo }}{{ $shown = $shown | append . }}{{ end }}
+      {{ else }}{{ errorf "%s: %q is not in data/people.yaml" $p.File.Path $name }}{{ end }}
+    {{ end }}
+    {{ with $shown }}
+      <div class="faces faces-{{ len . }}">
+        {{ range . }}{{ partial "portrait.html" (dict "person" . "size" $size "loading" $loading) }}{{ end }}
+      </div>
+    {{ end }}
   {{ end }}
 {{ end }}

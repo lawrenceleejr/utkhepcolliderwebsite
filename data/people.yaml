@@ -1,6 +1,6 @@
 # Everyone on /people/, in display order.
 # group: faculty, postdoc, graduate, undergraduate, or alumni
-# photo: a file in assets/img/people/ (square works best)
+# photo: a file in assets/img/people/ (square works best); leave it out to show initials instead
 # focus: optional, which part of an off-center photo to keep when it is cropped narrow ("24% 50%" is left of center)
 # When someone leaves: change group to alumni, drop the email, and add `now`.
 
@@ -55,6 +55,7 @@
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", email: adabney3@vols.utk.edu, photo: allie-dabney.jpg}
 - {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", email: jwatts35@vols.utk.edu, photo: jullian-watts.jpg}
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", email: nwhitti1@vols.utk.edu, photo: nathan-whittington.jpg}
+- {name: "Olivia Clark", group: undergraduate, role: "Undergraduate"}
 
 # --- alumni ---
 - {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}

@@ -9,14 +9,14 @@ You can make all of these in the GitHub web editor.
 | To | Edit |
 |---|---|
 | Add a news story | a new file in `content/news/`; copy a recent one |
-| Add or change a person | `data/people.yaml`, with a square photo in `assets/img/people/` |
+| Add or change a person | `data/people.yaml`, with a square photo in `assets/img/people/` (optional) |
 | Add a paper | `data/publications.yaml` |
 | Change a research page | `content/research/<name>.md` |
 | Change a resource page | `content/resources/<name>.md` |
 | Change the home page introduction | `content/_index.md` |
 | Change the menu | `config/_default/menus.en.toml` |
 
-Each data file starts with a comment that explains its fields. A missing photo or a broken internal link fails the build, so the live site stays as it was.
+Each data file starts with a comment that explains its fields. A photo that is named but missing, or a broken internal link fails the build, so the live site stays as it was.
 
 To add a research page, copy an existing one. Set `program` to one of the headings in `content/research/_index.md`, and use the new file's name as the `area` of its papers.
 

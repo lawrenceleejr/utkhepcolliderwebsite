@@ -1,9 +1,14 @@
 {{/* Square portrait from assets/img/people/. Context: dict "person" {...} "size" px, "loading" optional. */}}
-{{ $file := printf "img/people/%s" .person.photo }}
+{{ with .person.photo }}
+{{ $file := printf "img/people/%s" . }}
 {{ with resources.Get $file }}
   {{ $side := math.Min $.size (math.Min .Width .Height) | int }}
   {{ $img := .Fill (printf "%dx%d webp Center q82" $side $side) }}
   <img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $side }}" height="{{ $side }}" alt="Portrait of {{ $.person.name }}" loading="{{ $.loading | default "lazy" }}"{{ with $.person.focus }} style="object-position: {{ . | safeCSS }}"{{ end }}>
 {{ else }}
-  {{ errorf "%s: no photo at assets/%s" .person.name $file }}
+  {{ errorf "%s: no photo at assets/%s" $.person.name $file }}
+{{ end }}
+{{ else }}
+  {{ $initials := "" }}{{ range split .person.name " " }}{{ $initials = print $initials (substr . 0 1) }}{{ end }}
+  <div class="no-photo" aria-hidden="true">{{ $initials }}</div>
 {{ end }}

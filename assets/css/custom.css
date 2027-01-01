@@ -133,6 +133,9 @@ h1, h2, h3, h4, header nav, .main-menu, footer, .toc, .label, #search-wrapper { 
 .pubs .title { font-weight: 600; }
 .pubs .refs { font-size: var(--t-small); color: var(--muted); }
 
+.no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-500)); background: rgb(var(--color-neutral-100)); }
+.dark .no-photo { color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-800)); }
+
 /* Stories: portraits first */
 .faces { display: grid; gap: 2px; }
 .faces-2 { grid-template-columns: 1fr 1fr; }

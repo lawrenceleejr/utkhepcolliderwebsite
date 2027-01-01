@@ -10,4 +10,4 @@ sources:
   - {name: "Read the CMS announcement", url: "https://cms.cern/news/2026-cms-breakthrough-prize-phd-awards"}
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/cms-breakthrough-and-doe-scgsr-awards-for-ut-physics/"}
 ---
-More than 80 people applied, nine won, and Johnny gets a research stay at CERN out of it.
+Nine PhD students won out of more than 80 who applied, and the prize is a research stay at CERN.

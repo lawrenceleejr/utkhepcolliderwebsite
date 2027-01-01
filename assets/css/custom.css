@@ -235,7 +235,8 @@ figure.photo.narrow { max-width: 30rem; }
   #main-content .prose, .story-text p, .faculty .blurb, .program-list p, .honors, .news-layout .honors, .news a, .pubs li { font-size: 1rem; }
   #main-content .prose h2 { margin-top: 2rem; }
   #main-content .hero h1 { font-size: 2rem; }
-  .hero-inner { padding-block: 2rem 3rem; min-height: 0; }
+  .hero-caption { position: static; background: none; padding: 0 1.5rem 0.75rem; }
+  .hero-inner { padding-block: 2rem 1rem; min-height: 0; }
   .hero .lead { margin-top: 0.75rem; }
   .home-section { padding-top: 2.25rem; }
   .two-up { gap: 2.25rem; }

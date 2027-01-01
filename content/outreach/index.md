@@ -1,32 +1,30 @@
 ---
 title: "Outreach"
-description: "Music, exhibits, podcasts, and renderings that bring particle physics to people who weren't looking for it."
+description: "ColliderScope, Cosmic Rayn, and other outreach from the UTK collider physics group."
 showBreadcrumbs: false
 ---
-Much of our outreach puts particle physics in front of people who would never think to look for it: in music venues, galleries, and public spaces.
-
 ## ColliderScope
 
 {{< photo src="img/colliderscope.jpg" alt="A person's face lit by glowing green oscilloscope lines projected across it." narrow=true >}}
 {{< /photo >}}
 
-[ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It has been performed at international music festivals, at projection art festivals, and live from the CERN Control Centre. Get in touch with [Lawrence Lee](mailto:llee@utk.edu) about a performance at a local venue.
+[ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It's been played at music festivals, at projection art festivals, and live from the CERN Control Centre. [Email Larry](mailto:llee@utk.edu) if you'd like a show at your venue.
 
 ## Cosmic Rayn
 
-[Cosmic Rayn](https://cosmicrayn.utk.edu) is an immersive exhibit built with Prof. David Matthews and students in Interior Architecture at the UTK College of Architecture and Design. Visitors step into a mist-filled chamber where cosmic rays leave visible trails, rendered in real time as flashes, sound, and motion.
+[Cosmic Rayn](https://cosmicrayn.utk.edu) is an exhibit we built with Prof. David Matthews and Interior Architecture students at UTK. You walk into a room full of mist, and every time a cosmic ray passes through you see a flash and hear a sound.
 
 ## Detector renderings
 
-We build physically accurate 3D renderings of collider experiments in Blender and Unreal Engine. Renderings by Lawrence Lee and undergraduate Charles Bell illustrated the muon collider cover story of [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/).
+We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/).
 
 ## In Particular
 
-[In Particular](https://inparticular.web.cern.ch/) is a podcast about life and discovery at the energy frontier, created and hosted by Tova Holmes and produced by Lawrence Lee in 2015 and 2016. It was featured by CERN, iTunes, and [*The Guardian*](https://www.theguardian.com/science/life-and-physics/2015/jun/09/in-particular-hopes-and-dreams).
+[In Particular](https://inparticular.web.cern.ch/) is a podcast about particle physics that Tova Holmes hosted and Lawrence Lee produced in 2015 and 2016. Here's what [*The Guardian*](https://www.theguardian.com/science/life-and-physics/2015/jun/09/in-particular-hopes-and-dreams) wrote about it.
 
 ## DOCENT
 
-[DOCENT](https://github.com/lawrenceleejr/DOCENT) is open-source software that helps a scientific community keep a shared record of its outreach and turn it into grant-ready reports.
+[DOCENT](https://github.com/lawrenceleejr/DOCENT) is open-source software for keeping track of a group's outreach so that it's easy to report in grant applications.
 
 ## In the press
 

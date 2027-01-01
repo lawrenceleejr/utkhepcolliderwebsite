@@ -39,8 +39,8 @@ Whether you need a visa, and which one, depends on your work, your stay, and you
 
 The department can cover certain expenses. UT uses Concur, and there are two main options.
 
-- **UT travel card.** This is usually the better option, because nothing is charged to your own account. Ask the main office to start the process. It includes online training that takes an afternoon, and the card arrives about two weeks later.
-- **Reimbursement.** You can pay for most of the trip yourself, and the department can refund expenses that are for research travel. Ask the front office for details.
+- Get a UT travel card. This is usually the better option, because nothing is charged to your own account. Ask the main office to start the process. It includes online training that takes an afternoon, and the card arrives about two weeks later.
+- Get reimbursed. You can pay for most of the trip yourself, and the department can refund expenses that are for research travel. Ask the front office for details.
 
 ### 5. Housing
 
@@ -60,4 +60,4 @@ If you aren't already a CERN and CMS user, you need to become one before you lea
 
 Start with the CMS Secretariat. They're at CERN, they're extremely helpful, and they can answer 99% of questions. Next, ask a fellow student who has been to CERN. Our group Slack has a channel for Geneva, and someone may have been in the same situation. Finally, ask a PI, who can at least tell you whom to ask.
 
-Safe travels, and enjoy it! You're headed to the largest particle collider on Earth.
+Safe travels, and don't forget to enjoy the experience! After all, you're headed to the largest particle collider on Earth, which is truly amazing. Best of luck at CERN!

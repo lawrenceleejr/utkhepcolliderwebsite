@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "Searches with CMS, tracking detectors and triggers, and the detectors and accelerators of a future muon collider."
+description: "What the UTK collider physics group works on: CMS, detector upgrades, and a future muon collider."
 # Order of the headings on the home page and here. Each research page names its heading in `program`.
 groups:
   - "New physics at the LHC"
@@ -8,4 +8,4 @@ groups:
   - "Toward a muon collider"
   - "Ideas for colliders"
 ---
-The group works on today's energy frontier, the Large Hadron Collider, and on the machine we would like to see after it. Some of us are based in Knoxville and others at CERN in Geneva.
+Most of our work is on CMS, one of the experiments at the Large Hadron Collider. We also work on the detectors and accelerators for a muon collider. Some of us are in Knoxville and some are at CERN in Geneva.

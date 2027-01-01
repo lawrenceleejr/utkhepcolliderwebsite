@@ -9,4 +9,4 @@ honors:
 sources:
   - {name: "See the awardees", url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"}
 ---
-Alaa, Caroline, and Adam all get support to do their thing at Fermilab.
+Alaa Adel Abdelhamid, Caroline Riggall, and Adam Vendrasco were all picked this fall to work at Fermilab.

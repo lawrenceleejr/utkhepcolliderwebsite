@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/finding-hidden-physics/"}
 ---
-Five years of support for one of our favorite people.
+It's five years of funding from the Department of Energy.

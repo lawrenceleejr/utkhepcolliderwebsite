@@ -1,5 +1,5 @@
 ---
-title: "First place for Jullian Watts"
+title: "Jullian Watts won first place at the undergraduate research symposium"
 date: 2026-05-12
 people: ["Jullian Watts"]
 honors:
@@ -9,4 +9,4 @@ sources:
   - {name: "See the winners", url: "https://artsci.utk.edu/arts-sciences-undergraduate-research-symposium-asures-2026/"}
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/excellence-across-the-board/"}
 ---
-Jullian's muon collider electrons won over the judges at the Arts and Sciences undergraduate research symposium.
+Jullian's project was on electron reconstruction for a 10 TeV muon collider.

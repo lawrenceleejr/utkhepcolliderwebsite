@@ -1,8 +1,8 @@
 ---
-title: "Larry Lee is here"
+title: "Larry Lee joined the group!"
 date: 2021-08-02
 people: ["Lawrence Lee"]
 sources:
   - {name: "Visit Larry's website", url: "https://cern.ch/larry"}
 ---
-Larry just moved down from Harvard, so come say hi.
+Larry comes to us from Harvard.

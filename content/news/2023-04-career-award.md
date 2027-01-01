@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/challenging-the-standard-model-lawrence-lee-wins-nsf-career-award/"}
 ---
-That's five years of looking for new physics in strange places.
+It's a five-year grant for searches with CMS.

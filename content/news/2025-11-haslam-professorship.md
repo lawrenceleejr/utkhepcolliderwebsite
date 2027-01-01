@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/first-haslam-family-professorships-for-physics/"}
 ---
-It's one of the first in the department, and it's good for five years.
+It's a five-year appointment and one of the first in the department.

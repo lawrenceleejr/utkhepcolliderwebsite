@@ -1,5 +1,5 @@
 ---
-title: "Tova Holmes and Larry Lee are Fermilab Distinguished Researchers"
+title: "Tova Holmes and Larry Lee are LPC Distinguished Researchers this year"
 date: 2026-01-01
 people: ["Tova Holmes", "Lawrence Lee"]
 honors:
@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "See the 2026 cohort", url: "https://lpc.fnal.gov/fellows/2026.shtml"}
 ---
-They're spending most of the year at Fermilab, so look for them there.
+They'll be at Fermilab most of the year, along with Daisy Kalra and Adam Vendrasco.

@@ -1,8 +1,8 @@
 ---
 title: "Resources"
-description: "Guides and links for students starting out in collider physics at UTK."
+description: "Guides and links for students in the UTK collider physics group."
 ---
-Guides we've written for students in the group, and links we keep coming back to.
+Useful links, and guides we've written for students in the group.
 
 ## Quick links
 

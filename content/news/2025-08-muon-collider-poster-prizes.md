@@ -9,4 +9,4 @@ feature: true
 sources:
   - {name: "See the meeting program", url: "https://indico.uchicago.edu/event/479/contributions/"}
 ---
-Caroline Riggall picked up an honorable mention too, so it was a good week in Chicago.
+Rithika's poster was about beam matching for muon cooling, and Caroline Riggall got an honorable mention.

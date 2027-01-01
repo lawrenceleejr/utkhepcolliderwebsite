@@ -4,7 +4,7 @@ date: 2026-10-01
 people: ["Johnny Lawless"]
 honors:
   - {who: "Johnny Lawless", prize: "CMS Breakthrough Prize PhD Award"}
-feature: true
+feature: lead
 sources:
   - {name: "Read the CMS announcement", url: "https://cms.cern/news/2026-cms-breakthrough-prize-phd-awards"}
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/cms-breakthrough-and-doe-scgsr-awards-for-ut-physics/"}

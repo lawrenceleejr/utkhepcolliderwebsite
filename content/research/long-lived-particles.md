@@ -7,8 +7,8 @@ weight: 10
 ---
 Most LHC searches assume a new particle decays where it was made. Many theories predict particles that don't. They can cross part or all of the CMS detector first, and leave signatures that standard reconstruction was never designed to see: tracks that start in the wrong place, tracks that stop, or heavy charged particles that move slowly and ionize heavily.
 
-{{< datafigure name="where-llps-decay" title="A particle's lifetime decides which part of CMS sees it decay" alt="Line chart of the share of particles decaying in each region of CMS against average decay distance. Below 1 centimeter most decay inside the beam pipe. Between about 3 centimeters and 1.5 meters most decay in the tracker. The calorimeters and magnet peak near 2.5 meters at about 40 percent, and the muon system near 5.5 meters at about 20 percent. Beyond about 10 meters most leave the detector." >}}
-Exponential decay for particles traveling straight out from the collision with momentum equal to their mass (βγ = 1). Region boundaries are approximate CMS radii: 2.2 cm, 1.2 m, 4.0 m, and 7.4 m.
+{{< datafigure name="where-llps-decay" title="A particle’s lifetime decides which part of CMS sees it decay" alt="Line chart of the share of particles decaying in each region of CMS against average decay distance. Below 1 centimeter most decay inside the beam pipe. Between about 3 centimeters and 1.5 meters most decay in the tracker. The calorimeters and magnet peak near 2.5 meters at about 40 percent, and the muon system near 5.5 meters at about 20 percent. Beyond about 10 meters most leave the detector." >}}
+Exponential decay for particles traveling straight out from the collision with momentum equal to their mass (βγ = 1). Region boundaries are approximate CMS radii: 2.2 cm, 1.2 m, 4.0 m, and 7.4 m.
 {{< /datafigure >}}
 
 Finding these particles means building new reconstruction techniques and knowing the detector in detail. Our work includes:

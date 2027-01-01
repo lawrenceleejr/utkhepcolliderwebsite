@@ -6,7 +6,8 @@ people: ["Full Name"]
 # One line per prize, for the honor roll. Delete if there is none.
 honors:
   - {who: "Full Name", prize: "Name of Prize"}
-# true: show on the home page with a large portrait (the newest five are shown)
+# true: show among the five top stories on the home page (newest first)
+# lead: give it the large spot, until a newer story is marked lead
 feature: true
 # Optional photo in assets/img/ to use instead of portraits:
 # image: "img/my-photo.jpg"

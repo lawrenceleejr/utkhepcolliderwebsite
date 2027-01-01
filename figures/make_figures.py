@@ -39,6 +39,7 @@ def save(fig, name):
     svg = re.sub(r'(<svg[^>]*?) width="[^"]*"', r"\1", svg, count=1)
     svg = re.sub(r'(<svg[^>]*?) height="[^"]*"', r"\1", svg, count=1)
     svg = re.sub(r"font: ([\d.]+)px [^;\"]*", r"font-size: \1px", svg)
+    svg = re.sub(r"font-family: [^;\"]*;? ?", "", svg)
     svg = svg.replace("#000000", "currentColor")
     # Matplotlib leaves black text unstyled, which SVG paints black.
     svg = svg.replace("<svg ", '<svg fill="currentColor" aria-hidden="true" ', 1)
@@ -56,9 +57,9 @@ def where_llps_decay():
     labels = {  # text position, alignment, and where a leader line points, if any
         "beam pipe": (1.1e-3, 0.86, "left", None),
         "tracker": (0.3, 0.98, "center", None),
-        "calorimeters\nand magnet": (4.9, 0.83, "center", ((4.0, 0.74), (2.5, 0.435))),
+        "calorimeters\nand magnet": (4.2, 0.85, "center", ((3.6, 0.76), (2.5, 0.435))),
         "muon system": (26, 0.27, "left", ((23, 0.265), (8, 0.22))),
-        "leaves\nthe detector": (40, 0.66, "left", None),
+        "leaves\nthe detector": (45, 0.66, "left", None),
     }
     ctau = np.logspace(-3, 3, 400)
     fig, ax = plt.subplots(figsize=(4.9, 3.1))

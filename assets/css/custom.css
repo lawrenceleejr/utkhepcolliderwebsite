@@ -175,6 +175,13 @@ h1, h2, h3, h4, header nav, .main-menu, footer, .toc, .label, #search-wrapper { 
 .people img, .faculty img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin: 0; background: rgb(var(--color-neutral-200)); }
 .people .name { font-family: var(--sans); font-weight: 650; line-height: 1.25; margin: 0.75rem 0 0.15rem; font-size: 1.0625rem; }
 .people .small { margin: 0; overflow-wrap: anywhere; }
+.article-content:has(.people) { max-width: none; }
+div:has(> .article-content .people) { max-width: none; width: 100%; }
+.person-honors { font-family: var(--sans); font-size: var(--t-small); line-height: 1.35; margin: 0.5rem 0 0; }
+.person-honors li { margin: 0.3rem 0 0; padding: 0; }
+.person-honors a { color: var(--link); text-decoration: none; }
+.person-honors a:hover { text-decoration: underline; }
+.news-single, .research-single { padding-top: 1.25rem; }
 .faculty { display: grid; gap: 2.5rem 2rem; margin-top: 1.5rem; }
 @media (min-width: 640px) { .faculty { grid-template-columns: repeat(3, 1fr); } }
 .faculty .person { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1.25rem; align-content: start; }
@@ -189,7 +196,7 @@ h1, h2, h3, h4, header nav, .main-menu, footer, .toc, .label, #search-wrapper { 
 .prose figure.photo, .prose figure.datafigure { margin: 2.25rem 0; }
 .prose figure.photo img { margin: 0; width: 100%; height: auto; }
 figure.photo.narrow { max-width: 30rem; }
-.datafigure svg { display: block; width: 100%; max-width: 38rem; height: auto; }
+.datafigure svg { overflow: visible; display: block; width: 100%; max-width: 38rem; height: auto; }
 .datafigure svg text { font-family: var(--serif); }
 .datafigure .fig-title { font-family: var(--sans); font-weight: 650; font-size: 1.125rem; line-height: 1.35; max-width: 34rem; margin: 0 0 1rem; }
 .prose figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); max-width: 62ch; margin-top: 0.75rem; }

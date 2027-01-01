@@ -25,8 +25,8 @@ To add a research page, copy an existing one. Set `program` to one of the headin
 Each story in `content/news/` is a short Markdown file. The settings at the top do the work:
 
 - `people` adds portraits. Use names exactly as they appear in `data/people.yaml`.
-- `honors` adds each prize to the honor roll on the home page and the News page.
-- `feature: true` puts the story at the top of the home page. The newest five are shown, and the newest of all gets the large spot.
+- `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page.
+- `feature: true` puts the story among the five at the top of the home page. `feature: lead` gives it the large spot, until a newer story is marked `lead`.
 
 `archetypes/news.md` explains every setting. Keep stories about what students and postdocs did.
 

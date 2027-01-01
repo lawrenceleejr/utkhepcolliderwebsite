@@ -4,7 +4,7 @@
     <h1>{{ .Title }}</h1>
     <p class="label small muted mt-2">{{ delimit .Params.faculty ", " " and " }}</p>
     <div class="prose dark:prose-invert max-w-full mt-6">{{ .Content }}</div>
-    {{ with where site.Data.publications "area" "intersect" (slice .File.ContentBaseName) }}
+    {{ with where hugo.Data.publications "area" "intersect" (slice .File.ContentBaseName) }}
       <section class="related"><h2>Papers</h2>{{ partial "pub-items.html" . }}</section>
     {{ end }}
     <nav class="next-programs" aria-label="Other research">

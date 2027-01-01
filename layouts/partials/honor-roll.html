@@ -1,5 +1,5 @@
 {{/* Table of prizes from the `honors` front matter of news stories. Context: dict "faculty" bool "limit" n (0 = all) */}}
-{{ $faculty := slice }}{{ range where site.Data.people "group" "faculty" }}{{ $faculty = $faculty | append .name }}{{ end }}
+{{ $faculty := slice }}{{ range where hugo.Data.people "group" "faculty" }}{{ $faculty = $faculty | append .name }}{{ end }}
 {{ $rows := slice }}
 {{ range $page := (where site.RegularPages "Section" "news").ByDate.Reverse }}
   {{ range $page.Params.honors }}

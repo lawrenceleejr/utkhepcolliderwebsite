@@ -1,5 +1,5 @@
 {{- /* {{< publications "muon-collider" >}}: papers in data/publications.yaml tagged with that research page. */ -}}
 {{- $area := .Get 0 -}}
-{{- $pubs := where site.Data.publications "area" "intersect" (slice $area) -}}
+{{- $pubs := where hugo.Data.publications "area" "intersect" (slice $area) -}}
 {{- if not $pubs }}{{ errorf "publications shortcode: no papers in area %q (%s)" $area .Position }}{{ end -}}
 <div class="not-prose">{{ partial "pub-items.html" $pubs }}</div>

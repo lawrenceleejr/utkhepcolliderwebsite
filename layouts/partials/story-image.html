@@ -9,7 +9,7 @@
   {{ with $p.Params.people }}
     <div class="faces faces-{{ len . }}">
       {{ range $name := . }}
-        {{ with index (where site.Data.people "name" $name) 0 }}
+        {{ with index (where hugo.Data.people "name" $name) 0 }}
           {{ partial "portrait.html" (dict "person" . "size" $size "loading" $loading) }}
         {{ else }}{{ errorf "%s: %q is not in data/people.yaml" $p.File.Path $name }}{{ end }}
       {{ end }}

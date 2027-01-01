@@ -3,7 +3,7 @@
 {{- if eq $group "faculty" -}}
   {{- partial "faculty.html" .Page -}}
 {{- else -}}
-{{- $people := where site.Data.people "group" $group -}}
+{{- $people := where hugo.Data.people "group" $group -}}
 {{- if not $people }}{{ errorf "people shortcode: nobody in group %q (%s)" $group .Position }}{{ end -}}
 <div class="people not-prose">
   {{- range $people }}

@@ -1,5 +1,5 @@
 <div class="faculty">
-  {{ range where site.Data.people "group" "faculty" }}
+  {{ range where hugo.Data.people "group" "faculty" }}
     <div class="person">
       {{ partial "portrait.html" (dict "person" . "size" 640) }}
       <div>

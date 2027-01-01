@@ -53,7 +53,7 @@
       <h2 class="section-title">Recent papers</h2>
       <a class="text-link label small" href="{{ relref . "/publications" }}">All papers</a>
     </div>
-    {{ partial "pub-items.html" (first 5 site.Data.publications) }}
+    {{ partial "pub-items.html" (first 5 hugo.Data.publications) }}
   </section>
   <section>
     <div class="section-head">
@@ -62,7 +62,7 @@
     </div>
     <table class="honors">
       <thead class="sr-only"><tr><th>Person</th><th>Next position</th></tr></thead>
-      <tbody>{{ range first 12 (where (where site.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ .name }}</td><td>{{ .now }}</td></tr>{{ end }}</tbody>
+      <tbody>{{ range first 12 (where (where hugo.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ .name }}</td><td>{{ .now }}</td></tr>{{ end }}</tbody>
     </table>
   </section>
 </div>

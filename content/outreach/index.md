@@ -10,6 +10,10 @@ showBreadcrumbs: false
 
 [ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It's been played at music festivals, at projection art festivals, and live from the CERN Control Centre. In March 2026, Larry played the Luck Reunion festival at Willie Nelson's ranch in Texas, with Particle Kid and Daniel Lanois. [Email Larry](mailto:llee@utk.edu) if you'd like a show at your venue.
 
+{{< photo src="img/luck-reunion.jpg" alt="A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony." >}}
+The view from the stage at Luck Reunion, March 2026.
+{{< /photo >}}
+
 ## Cosmic Rayn
 
 [Cosmic Rayn](https://cosmicrayn.utk.edu) is an exhibit we built with Prof. David Matthews and Interior Architecture students at UTK. You walk into a room full of mist, and every time a cosmic ray passes through you see a flash and hear a sound.

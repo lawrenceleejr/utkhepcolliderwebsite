@@ -2,8 +2,8 @@
 title: "Larry Lee played Willie Nelson's ranch"
 date: 2026-03-19
 people: ["Lawrence Lee"]
-image: img/colliderscope.jpg
-image_alt: "A person's face lit by glowing green oscilloscope lines projected across it."
+image: img/luck-reunion.jpg
+image_alt: "A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony."
 sources:
   - {name: "About ColliderScope", url: "https://colliderscope.web.cern.ch/"}
 ---

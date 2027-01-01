@@ -5,7 +5,6 @@ people: ["Caroline Riggall", "Aidan Gardner-O'Kearny"]
 honors:
   - {who: "Caroline Riggall", prize: "Poster prize, APS Division of Particles and Fields meeting"}
   - {who: "Aidan Gardner-O'Kearny", prize: "Poster prize, APS Division of Particles and Fields meeting"}
-feature: true
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"}
 ---

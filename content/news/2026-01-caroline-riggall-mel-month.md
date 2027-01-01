@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "About the school", url: "https://uspas.fnal.gov/"}
 ---
-The Mel Month Scholarship covered full tuition and housing for a two-week course.
+Caroline won the Mel Month Scholarship. The school teaches graduate-level courses on how particle accelerators work and how to design them.

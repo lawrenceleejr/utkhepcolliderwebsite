@@ -1,6 +1,7 @@
 # Everyone on /people/, in display order.
 # group: faculty, postdoc, graduate, undergraduate, or alumni
 # photo: a file in assets/img/people/ (square works best)
+# focus: optional, which part of an off-center photo to keep when it is cropped narrow ("24% 50%" is left of center)
 # When someone leaves: change group to alumni, drop the email, and add `now`.
 
 - name: "Tova Holmes"
@@ -43,7 +44,7 @@
 - {name: "Johnny Lawless", group: graduate, role: "Graduate student", email: jlawles4@vols.utk.edu, photo: johnny-lawless.jpg}
 - {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", email: aabdelh4@vols.utk.edu, photo: alaa-adel-abdelhamid.jpg}
 - {name: "Rithika Ganesan", group: graduate, role: "Graduate student", email: rganesan@vols.utk.edu, photo: rithika-ganesan.jpg}
-- {name: "Caroline Riggall", group: graduate, role: "Graduate student", email: criggall@vols.utk.edu, photo: caroline-riggall.jpg}
+- {name: "Caroline Riggall", group: graduate, role: "Graduate student", email: criggall@vols.utk.edu, photo: caroline-riggall.jpg, focus: "24% 50%"}
 - {name: "Colby Thompson", group: graduate, role: "Graduate student", email: cthom183@vols.utk.edu, photo: colby-thompson.jpg}
 - {name: "Shivam", group: graduate, role: "Graduate student", email: sshivam@vols.utk.edu, photo: shivam.jpg}
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", email: agardn42@vols.utk.edu, photo: aidan-gardner-okearny.jpg}

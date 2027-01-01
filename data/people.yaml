@@ -56,7 +56,7 @@
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", photo: allie-dabney.jpg}
 - {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", photo: jullian-watts.jpg}
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", photo: nathan-whittington.jpg}
-- {name: "Olivia Clark", group: undergraduate, role: "Undergraduate"}
+- {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", photo: olivia-clark.jpg}
 
 # --- alumni ---
 - {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}

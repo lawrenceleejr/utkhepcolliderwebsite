@@ -1,7 +1,7 @@
 ---
 title: "Resources"
 banner: "img/banners/resources.jpg"
-description: "Guides and links for students in the UTK collider physics group."
+description: "Guides and links for students in the UTK High Energy Colliders group."
 ---
 Useful links, and guides we've written for students in the group.
 

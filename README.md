@@ -1,6 +1,6 @@
-# UTK Collider Physics website
+# UTK High Energy Colliders website
 
-The site for the collider physics group at the University of Tennessee, Knoxville. It is built with [Hugo](https://gohugo.io/) and the [Blowfish](https://blowfish.page/) theme, and GitHub Actions publishes it to GitHub Pages whenever `main` changes.
+The site for the High Energy Colliders group at the University of Tennessee, Knoxville. It is built with [Hugo](https://gohugo.io/) and the [Blowfish](https://blowfish.page/) theme, and GitHub Actions publishes it to GitHub Pages whenever `main` changes.
 
 ## Common edits
 

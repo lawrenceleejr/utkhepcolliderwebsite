@@ -1,7 +1,7 @@
 ---
 title: "Join the group"
 banner: "img/banners/join.jpg"
-description: "How to start working with the UTK collider physics group."
+description: "How to start working with the UTK High Energy Colliders group."
 showBreadcrumbs: false
 ---
 If you're interested in joining the group, reach out to one of the faculty: [Tova Holmes](mailto:tholmes@utk.edu), [Lawrence Lee](mailto:llee@utk.edu), or [Stefan Spanier](mailto:sspanier@utk.edu). It helps if you say which [research](/research/) you're interested in.

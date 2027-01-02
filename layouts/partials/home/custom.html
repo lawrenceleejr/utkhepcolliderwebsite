@@ -2,8 +2,10 @@
 {{ $news := sort hugo.Data.news "date" "desc" }}
 {{/* The newest item marked `lead: true` gets the large spot, then the newest others. */}}
 {{ $top := where $news "feature" true }}
-{{ $lead := first 1 (where $top "lead" true) }}
-{{ $features := first 5 (append (complement $lead $top) $lead) }}
+{{ $features := first 1 (where $top "lead" true) }}
+{{ range where $top "lead" "ne" true }}{{ if lt (len $features) 5 }}{{ $features = $features | append . }}{{ end }}{{ end }}
+{{ $shown := slice }}{{ range $features }}{{ $shown = $shown | append .text }}{{ end }}
+{{ $rest := slice }}{{ range $news }}{{ if not (in $shown .text) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
 <section class="hero">
   {{ with resources.Get .Params.hero }}
     {{ $s := .Resize "960x webp q78" }}{{ $m := .Resize "1600x webp q78" }}{{ $l := .Resize "2400x webp q76" }}
@@ -39,7 +41,7 @@
       <h2 class="section-title">More news</h2>
       <a class="text-link label small" href="{{ relref . "/news" }}">All news</a>
     </div>
-    {{ partial "headlines.html" (first 8 (complement $features $news)) }}
+    {{ partial "headlines.html" (first 8 $rest) }}
   </section>
 </div>
 

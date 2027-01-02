@@ -66,7 +66,7 @@
     </div>
     <table class="honors">
       <thead class="sr-only"><tr><th>Person</th><th>Next position</th></tr></thead>
-      <tbody>{{ range first 12 (where (where hugo.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ partial "smart.html" .name }}</td><td>{{ partial "smart.html" .now }}</td></tr>{{ end }}</tbody>
+      <tbody>{{ range first 14 (where (where hugo.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ partial "smart.html" .name }}</td><td>{{ partial "smart.html" .now }}</td></tr>{{ end }}</tbody>
     </table>
   </section>
 </div>

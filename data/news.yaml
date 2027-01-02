@@ -11,6 +11,10 @@
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
 # The five newest items are the ones with pictures at the top of the home page.
 
+- date: "2027-01-02"
+  text: "Sara Fiorendi (Holmes Group) off to a staff position at Harvard, working on ATLAS"
+  people: ["Sara Fiorendi"]
+
 - date: "2027-01-01"
   text: "Adam Vendrasco (Lee Group) named 2027 Narain Graduate Scholar"
   url: "https://lpc.fnal.gov/programs/graduate-scholars/2027/Adam_Vendrasco.shtml"
@@ -105,6 +109,10 @@
   text: "Micah Hillman (Holmes and Lee Groups) off to a Princeton postbacc"
   people: ["Micah Hillman"]
 
+- date: "2026-07-15"
+  text: "Huge congrats to Dr. Nimmitha Karunarathna (Spanier Group), who defended his dissertation and is now a postdoc in the group! 🎉🥳🎊"
+  people: ["Nimmitha Karunarathna"]
+
 - date: "2026-07-10"
   text: "New CMS search for soft unclustered energy patterns (SUEPs) from the Holmes Group"
   url: "https://arxiv.org/abs/2607.09621"
@@ -139,6 +147,10 @@
   people: ["Dylan Stewart"]
   honors:
     - {who: "Dylan Stewart", prize: "James W. McConnell Award for Academic Excellence"}
+
+- date: "2026-04-15"
+  text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"
+  people: ["Jesse Harris"]
 
 - date: "2026-03-30"
   text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry"
@@ -342,7 +354,7 @@
   url: "https://engineering.tamu.edu/news/2024/05/texas-am-hosts-promising-young-scientists-ahead-of-prestigious-nobel-laureate-meetings.html"
   people: ["Emery Nibigira"]
   honors:
-    - {who: "Emery Nibigira", prize: "Lindau Nobel Laureate Meeting participant"}
+    - {who: "Emery Nibigira", prize: "Selected US Representative, Lindau Nobel Laureate Meeting"}
     - {who: "Emery Nibigira", prize: "URA Visiting Scholar award"}
 
 - date: "2024-04-03"

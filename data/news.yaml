@@ -122,6 +122,11 @@
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
 
+- date: "2026-06-30"
+  year_only: true
+  text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"
+  people: ["Jesse Harris"]
+
 - date: "2026-06-29"
   text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
   url: "https://cms.cern/news/end-run-3"

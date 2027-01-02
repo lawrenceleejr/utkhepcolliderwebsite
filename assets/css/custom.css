@@ -134,7 +134,7 @@ body > header::after { bottom: calc(100% - 3rem); height: calc(var(--past) + 3re
 #search-results li a:not(:hover, :focus) { background: rgba(var(--color-neutral), 0.07); }
 #search-wrapper { background: rgba(var(--color-neutral-900), 0.5); box-shadow: 0 0 0 var(--past) rgba(var(--color-neutral-900), 0.5); -webkit-backdrop-filter: none; backdrop-filter: none; }
 .scene { position: absolute; inset: 0; overflow: clip; }
-.scene-move { position: absolute; inset: -12px; translate: calc(var(--mx, 0) * -20px) calc(var(--my, 0) * -14px); transition: translate 500ms ease-out; }
+.scene-move { position: absolute; inset: -12px; }
 .scene img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; margin: 0; }
 .scene .soft-side { -webkit-mask-image: linear-gradient(90deg, #000 25%, transparent 60%); mask-image: linear-gradient(90deg, #000 25%, transparent 60%); }
 .scene .soft-all { opacity: 0; }

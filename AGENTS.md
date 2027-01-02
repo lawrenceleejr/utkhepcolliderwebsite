@@ -86,7 +86,7 @@ Good examples:
 ## Look and feel
 
 - Dark, warm, and professional, with Tennessee orange as the accent. No plain gray or white backgrounds.
-- A little depth: frosted glass over pictures or moving content, and backgrounds that drift and soften as you scroll. Keep the glass fairly clear, and don't put it over plain black, where it only looks gray.
+- A little depth: frosted glass over pictures or moving content, and backgrounds that drift and soften as you scroll, but do not follow the mouse. Keep the glass fairly clear, and don't put it over plain black, where it only looks gray.
 - Animations are subtle and quick, and off for people who prefer reduced motion.
 - Check everything on a phone. Photos and type should not look huge there, and the page must not scroll behind an open menu. iPhones show the page behind the clock, so anything fixed to the top of the screen has to run on past it.
 - Charts and plots follow Edward Tufte: show the data, label it directly, and leave out decoration.

@@ -147,6 +147,14 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 
 .no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-700)); }
 
+#site-menu { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem; border: 0; overflow-y: auto; color: inherit; background: rgba(var(--color-neutral-900), 0.98); }
+#site-menu nav { display: grid; gap: 0.5rem; width: fit-content; margin: 0 auto; }
+#site-menu nav a { padding: 0.35rem 0.75rem; font-size: 1.5rem; font-weight: 650; line-height: 1.5; }
+#site-menu nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+#site-menu .menu-close { position: absolute; top: 0.5rem; right: 1rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; }
+#search-button-mobile, #menu-button { min-width: 1.75rem; min-height: 2.75rem; }
+.search-status { margin: 0; padding: 0.5rem 0.75rem; font-size: var(--t-small); color: var(--muted); }
+.search-status:empty { display: none; }
 .main-menu .logo { height: 3.5rem; width: auto; max-width: none; max-height: none; margin-right: 0.5rem; }
 /* The full site name always shows. It wraps to two lines where space is short, and the menu button stays until the whole menu fits. */
 @media (max-width: 399.98px), (min-width: 1024px) and (max-width: 1139.98px) { .main-menu > a.truncate { white-space: normal; line-height: 1.2; text-wrap: balance; } }

@@ -7,7 +7,7 @@
 {{- if not $people }}{{ errorf "people shortcode: nobody in group %q (%s)" $group .Position }}{{ end -}}
 <div class="people not-prose">
   {{- range $people }}
-  <div>
+  <div id="{{ anchorize .name }}">
     {{ partial "portrait.html" (dict "person" . "size" 400) }}
     <div>
     <p class="name">{{ .name }}</p>

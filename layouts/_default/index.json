@@ -1,0 +1,33 @@
+{{- /* What the site search looks through: pages, plus an entry for every news item, person, research topic, and paper. */ -}}
+{{- $index := slice -}}
+{{- /* These pages are lists, and what they list has its own entries below. */ -}}
+{{- $lists := slice "/news" "/people" "/research" "/publications" -}}
+{{- range where site.Pages "Kind" "in" (slice "page" "section" "home") -}}
+  {{- if not .Params.excludeFromSearch -}}
+    {{- $index = $index | append (dict "title" .Title "section" .FirstSection.Title "summary" (.Description | default (.Summary | plainify | htmlUnescape | truncate 160)) "content" (cond (in $lists .Path) "" .Plain) "permalink" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- $people := (site.GetPage "/people").RelPermalink -}}
+{{- range hugo.Data.people -}}
+  {{- $prizes := slice -}}
+  {{- $name := .name -}}
+  {{- range hugo.Data.news }}{{ range where (default slice .honors) "who" $name }}{{ $prizes = $prizes | append .prize }}{{ end }}{{ end -}}
+  {{- $group := "" }}{{ with .advisors }}{{ $group = printf ", %s %s" (delimit . ", " " and ") (cond (gt (len .) 1) "Groups" "Group") }}{{ end -}}
+  {{- $index = $index | append (dict "title" .name "section" "People" "summary" (print .role $group) "content" (delimit (slice (cond (eq .name "Lawrence Lee") "Larry Lee" "") .blurb .now (delimit $prizes " ")) " ") "permalink" (print $people "#" (anchorize .name))) -}}
+{{- end -}}
+{{- $research := site.GetPage "/research" -}}
+{{- range $research.Params.groups }}{{ $g := .name }}{{ range .topics -}}
+  {{- $index = $index | append (dict "title" .title "section" "Research" "summary" .text "content" (print $g " " (delimit .faculty " ")) "permalink" $research.RelPermalink) -}}
+{{- end }}{{ end -}}
+{{- $news := site.GetPage "/news" -}}
+{{- range sort hugo.Data.news "date" "desc" -}}
+  {{- $words := slice -}}
+  {{- range .people }}{{ $words = $words | append . }}{{ end -}}
+  {{- range .honors }}{{ $words = $words | append .who .prize }}{{ end -}}
+  {{- $index = $index | append (dict "title" (.text | markdownify | plainify | htmlUnescape) "section" "News" "date" ((time.AsTime .date).Format (cond (.year_only | default false) "2006" "January 2006")) "summary" "" "content" (delimit $words " ") "permalink" (.url | default $news.RelPermalink)) -}}
+{{- end -}}
+{{- range hugo.Data.publications -}}
+  {{- $url := printf "https://inspirehep.net/literature/%v" .inspire }}{{ with .arxiv }}{{ $url = printf "https://arxiv.org/abs/%s" . }}{{ end -}}
+  {{- $index = $index | append (dict "title" .title "section" "Publications" "date" (string .year) "summary" .authors "content" (print .journal " " (delimit .area " ")) "permalink" $url) -}}
+{{- end -}}
+{{- $index | jsonify -}}

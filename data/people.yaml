@@ -40,7 +40,7 @@
 - {name: "John (JP) Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg, focus: "25% 50%"}
 
 # --- graduate ---
-- {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg}
+- {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg, focus: "100% 50%"}
 - {name: "Adam Vendrasco", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: adam-vendrasco.jpg}
 - {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
 - {name: "Johnny Lawless", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: johnny-lawless.jpg}

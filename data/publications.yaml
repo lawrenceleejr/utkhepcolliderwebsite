@@ -3,13 +3,13 @@
 # journal: leave out for a preprint
 # arxiv:   arXiv number; if there is none, give `inspire` (the INSPIRE record number) instead
 - {title: "Search for soft unclustered energy patterns in proton-proton collisions at 13 TeV using data scouting", authors: "CMS Collaboration", year: 2026, arxiv: "2607.09621", area: [unconventional-signatures]}
-- {title: "A charge-agnostic design for 6D muon ionization cooling", authors: "C. Riggall, R. Ganesan, L. Lee, T. Holmes, et al.", journal: "JACoW COOL2025", year: 2026, inspire: 3159704, area: [accelerator-physics]}
+- {title: "A charge-agnostic design for 6D muon ionization cooling", authors: "C. Riggall, D. Neuffer, D. Stratakis, K. Yonehara, L. Lee, M. Palmer, R. Ganesan, T. Holmes", journal: "JACoW COOL2025", year: 2026, inspire: 3159704, area: [accelerator-physics]}
 - {title: "Higgs boson spookiness: Probing quantum nonlocality with spacetime-resolved H → τ⁺τ⁻ decays", authors: "L. Lee, J. Lawless, C. Riggall", year: 2026, arxiv: "2603.28868", area: [collider-phenomenology]}
 - {title: "Strategy and performance of the CMS long-lived particle trigger program in proton-proton collisions at 13.6 TeV", authors: "CMS Collaboration", journal: "Phys. Rept. 1205", year: 2026, arxiv: "2601.17544", area: [long-lived-particles, detectors]}
 - {title: "Rare and experimentally challenging supersymmetry signatures", authors: "L. Jeanty, L. Lee", journal: "Ann. Rev. Nucl. Part. Sci. 76", year: 2026, arxiv: "2601.06358", area: [unconventional-signatures]}
 - {title: "μCATALYST 2026 report: Summer accelerator physics traineeship for muon collider challenges", authors: "R. Alharthy et al.", year: 2026, arxiv: "2612.08521", area: [accelerator-physics]}
 - {title: "AI acceleration of muon collider R&D: A report from the AI4MuC workshop", authors: "J. S. Berg et al.", year: 2026, arxiv: "2610.14303", area: [muon-collider]}
-- {title: "Beam loss modeling and mitigation due to intra-beam stripping", authors: "S. Kakkar, V. Morozov, L. Lee, et al.", journal: "JACoW NAPAC2025", year: 2026, inspire: 3119390, area: [accelerator-physics]}
+- {title: "Beam loss modeling and mitigation due to intra-beam stripping", authors: "S. Kakkar, A. Zhukov, A. Hoover, L. Lee, N. Evans, V. Morozov", journal: "JACoW NAPAC2025", year: 2026, inspire: 3119390, area: [accelerator-physics]}
 - {title: "ANUBIS detector and its sensitivity to neutral long-lived particles", authors: "ANUBIS Collaboration", journal: "Phys. Rev. D 114, 092003", year: 2026, arxiv: "2510.26932", area: [long-lived-particles]}
 - {title: "Event rates at a 10 TeV muon collider and implications for detector design: Trigger, data acquisition, and luminosity", authors: "T. Holmes, L. Lee", year: 2025, arxiv: "2508.06239", area: [muon-collider]}
 - {title: "The Muon Collider", authors: "C. Accettura et al. (International Muon Collider Collaboration)", year: 2025, arxiv: "2504.21417", area: [muon-collider]}

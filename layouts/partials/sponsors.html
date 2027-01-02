@@ -1,0 +1,12 @@
+{{/* Sponsor logos from data/supporters.yaml. Each gets about the same area, so wide and square logos carry the same weight. */}}
+<ul class="sponsors plain-list">
+  {{ range hugo.Data.supporters }}
+    {{ $s := . }}
+    {{ with resources.Get (printf "img/sponsors/%s" .logo) }}
+      {{ $ratio := div (float .Width) .Height }}
+      {{ $w := math.Min 176 (math.Sqrt (mul 7000 $ratio)) | math.Round | int }}
+      {{ $img := .Resize (printf "%dx webp q90 Lanczos" (math.Min .Width (mul $w 2) | int)) }}
+      <li><a href="{{ $s.url }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $w }}" height="{{ div $w $ratio | math.Round | int }}" alt="{{ $s.name }}" loading="lazy">{{ with $s.label }}<span class="label">{{ . }}</span>{{ end }}</a></li>
+    {{ else }}{{ errorf "data/supporters.yaml: no image at assets/img/sponsors/%s" $s.logo }}{{ end }}
+  {{ end }}
+</ul>

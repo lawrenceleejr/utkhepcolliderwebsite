@@ -12,6 +12,7 @@ You can make all of these in the GitHub web editor.
 | Add or change a person | `data/people.yaml`, with a square photo in `assets/img/people/` (optional) |
 | Add a paper | `data/publications.yaml` |
 | Change the research topics | `content/research/_index.md` |
+| Add or remove a sponsor | `data/supporters.yaml`, with a logo in `assets/img/sponsors/` |
 | Change a resource page | `content/resources/<name>.md` |
 | Change the home page introduction | `content/_index.md` |
 | Change the picture at the top of a page | `banner` at the top of the page's file, with the image in `assets/img/banners/` |

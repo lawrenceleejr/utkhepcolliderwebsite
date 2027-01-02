@@ -129,7 +129,7 @@ h1, h2, h3, h4, header nav, .main-menu, footer, .toc, .label, #search-wrapper { 
 /* ---------- News and publications ---------- */
 .news li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1rem; padding-block: 0.5rem; }
 .news time { font-family: var(--sans); font-size: var(--t-small); line-height: 1.7; color: var(--muted); }
-.news a, .pubs .refs a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.pubs .refs a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .pubs li { padding-block: 0.6rem; max-width: 72ch; line-height: 1.45; }
 .pubs .title { font-weight: 600; }
 .pubs .refs { font-size: var(--t-small); color: var(--muted); }

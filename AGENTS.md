@@ -39,13 +39,13 @@ Good examples:
 >
 > USMCC2026 meeting co-chaired by Larry: 9 members attended, 3 plenaries, 2 parallel talks, 4 posters
 >
-> Huge congrats to Dr. Daniel Ally (Holmes Group), who defended his dissertation! 🎉🥳🎊
+> Huge congrats to Dr. Daniel Ally, who defended his dissertation! 🎉🥳🎊
 
 ## Names
 
 - In news items, Tova Holmes and Lawrence Lee are just "Tova" and "Larry". Everyone else gets a full name.
 - On the People page and in the honors list, use full names: "Tova Holmes" and "Lawrence Lee".
-- After a student's or postdoc's name in the news, say whose group they are in: (Lee Group), (Holmes Group), (Spanier Group), or (Holmes and Lee Groups). If several people share a group, say it once: "(both Lee Group)". If it is the whole group, just say "Lee Group".
+- In the news, don't say whose group each person is in. The People page shows that. If the whole group did it, you can say "from the Lee Group".
 - If you aren't sure whose group someone is in, ask. Don't guess.
 - Mark people who had already left when they won something as alumni.
 - Don't guess pronouns.

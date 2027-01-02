@@ -142,11 +142,11 @@
     - {who: "Jullian Watts", prize: "First place, Arts & Sciences Undergraduate Research Symposium"}
 
 - date: "2026-05-07"
-  text: "Honors Day award for Dylan Stewart (Holmes and Lee Groups)"
+  text: "Honors Day award for alum Dylan Stewart (Holmes and Lee Groups)"
   url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"
   people: ["Dylan Stewart"]
   honors:
-    - {who: "Dylan Stewart", prize: "James W. McConnell Award for Academic Excellence"}
+    - {who: "Dylan Stewart", alum: true, prize: "James W. McConnell Award for Academic Excellence"}
 
 - date: "2026-04-15"
   text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"

@@ -90,7 +90,7 @@ Good examples:
 - Animations are subtle and quick, and off for people who prefer reduced motion.
 - Check everything on a phone. Photos and type should not look huge there, and the page must not scroll behind an open menu. iPhones show the page behind the clock, so anything fixed to the top of the screen has to run on past it.
 - Charts and plots follow Edward Tufte: show the data, label it directly, and leave out decoration.
-- Logo grids: even columns, labels on a shared line, and sizes balanced by eye. Use the wide version of the department's logo.
+- Logo grids: center aligned, with even columns, labels on a shared line, and sizes balanced by eye. Use the wide version of the department's logo.
 
 ## Working on the site
 

@@ -6,9 +6,8 @@
 #       transparent background and no empty margin. The site works out a size that looks even with the others.
 # label: optional, a line under the logo
 # scale: optional. Above 1, like 1.3, makes a logo with thin or small lettering bigger; below 1 makes a heavy one smaller
-# center: optional. true centers a narrow logo over the wider ones in its column
 - {name: "US Department of Energy", url: "https://www.energy.gov/science/office-science", logo: doe.png}
-- {name: "US National Science Foundation", url: "https://www.nsf.gov/", logo: nsf.png, center: true}
+- {name: "US National Science Foundation", url: "https://www.nsf.gov/", logo: nsf.png}
 - {name: "Simons Foundation", url: "https://www.simonsfoundation.org/", logo: simons.png, scale: 0.9}
 - {name: "Research Corporation for Science Advancement", url: "https://rescorp.org/", logo: rcsa.png, scale: 1.15}
 - {name: "The Kavli Foundation", url: "https://www.kavlifoundation.org/", logo: kavli.png, scale: 1.1}

@@ -5,4 +5,4 @@ people: ["Himal Acharya"]
 sources:
   - {name: "Read the paper", url: "https://arxiv.org/abs/2206.03525"}
 ---
-It's a search for Higgs and Z bosons decaying to pairs of heavy mesons.
+Himal (Spanier Group) searched for Higgs and Z bosons decaying to pairs of heavy mesons.

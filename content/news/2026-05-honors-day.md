@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"}
 ---
-Dylan was one of the undergraduates recognized at the department ceremony on May 4.
+Dylan (Holmes and Lee Groups) was one of the undergraduates recognized at the department ceremony on May 4.

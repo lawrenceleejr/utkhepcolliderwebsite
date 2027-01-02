@@ -1,6 +1,6 @@
-# Every news item, in any order (the site sorts by date). Each one is a single casual line.
+# Every news item, in any order (the site sorts by date). Each one is a short headline.
 # date:    when it happened, as YYYY-MM-DD. Only the month and year are shown.
-# text:    the whole item. After a student's or postdoc's name, say whose group they are in.
+# text:    the headline: a short fragment with no period at the end. After a student's or postdoc's name, say whose group they are in.
 # url:     optional. An outside page about it. Check https://physics.utk.edu for a department story first.
 # people:  optional. Adds their portraits. Names exactly as in data/people.yaml.
 # honors:  optional. One line per prize, for the honors list and the People page. Add `alum: true` if they had
@@ -10,42 +10,42 @@
 # The five newest items are the ones with pictures at the top of the home page.
 
 - date: "2027-01-01"
-  text: "Adam Vendrasco (Lee Group) is a 2027 Narain Graduate Scholar at Fermilab's LHC Physics Center."
+  text: "Adam Vendrasco (Lee Group) named 2027 Narain Graduate Scholar"
   url: "https://lpc.fnal.gov/programs/graduate-scholars/2027/Adam_Vendrasco.shtml"
   people: ["Adam Vendrasco"]
   honors:
     - {who: "Adam Vendrasco", prize: "Meenakshi Narain Graduate Scholar, Fermilab LPC"}
 
 - date: "2026-12-16"
-  text: "USMCC2026 meeting, co-chaired by Larry Lee. 9 members attended, with 3 plenaries, 2 parallel talks, and 4 posters."
+  text: "USMCC2026 meeting co-chaired by Larry Lee: 9 members, 3 plenaries, 2 parallel talks, 4 posters"
   url: "https://indico.muoncollider.us/event/66/"
   people: ["Lawrence Lee", "Caroline Riggall", "John Dervan"]
 
 - date: "2026-12-05"
-  text: "Caroline Riggall and Olivia Clark (both Lee Group) spent the summer at Fermilab and Berkeley Lab with the first μCATALYST program."
+  text: "Summer with μCATALYST for Caroline Riggall and Olivia Clark (both Lee Group)"
   url: "https://arxiv.org/abs/2612.08521"
   people: ["Caroline Riggall", "Olivia Clark"]
 
 - date: "2026-12-13"
-  text: "We helped throw a reunion at Stanford for people who left particle physics for industry."
+  text: "Particle physics alumni reunion at Stanford"
   url: "https://hepalumni.muoncollider.us"
   people: ["Lawrence Lee"]
   image: "img/alumni-reunion-talk.jpg"
   image_alt: "A speaker in front of a large screen and rows of people at long tables."
 
 - date: "2026-11-01"
-  text: "Daisy Kalra (Holmes and Lee Groups) left us for a job in Fermilab's accelerator division."
+  text: "Daisy Kalra (Holmes and Lee Groups) off to Fermilab's accelerator division"
   people: ["Daisy Kalra"]
 
 - date: "2026-11-19"
-  text: "Caroline Riggall (Lee Group) won the Fermilab Physics Slam with a three-minute talk!"
+  text: "Caroline Riggall (Lee Group) wins the Fermilab Physics Slam!"
   url: "https://events.fnal.gov/events/event/physics-slam/"
   people: ["Caroline Riggall"]
   honors:
     - {who: "Caroline Riggall", prize: "Winner, Fermilab Physics Slam"}
 
 - date: "2026-10-06"
-  text: "Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall (Lee Group), and Adam Vendrasco (Lee Group) are all going to be URA Visiting Scholars at Fermilab."
+  text: "URA Visiting Scholar awards for Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall, and Adam Vendrasco (both Lee Group)"
   url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"
   people: ["Alaa Adel Abdelhamid", "Caroline Riggall", "Adam Vendrasco"]
   honors:
@@ -54,14 +54,14 @@
     - {who: "Adam Vendrasco", year: 2027, prize: "URA Visiting Scholar award"}
 
 - date: "2026-10-01"
-  text: "Johnny Lawless (Lee Group) won one of the first CMS Breakthrough Prize PhD Awards and gets a research stay at CERN."
+  text: "CMS Breakthrough Prize PhD Award for Johnny Lawless (Lee Group)"
   url: "https://cms.cern/news/2026-cms-breakthrough-prize-phd-awards"
   people: ["Johnny Lawless"]
   honors:
     - {who: "Johnny Lawless", year: 2027, prize: "CMS Breakthrough Prize PhD Award"}
 
 - date: "2026-10-05"
-  text: "Caroline Riggall (Lee Group) and Aidan Gardner-O'Kearny (Holmes Group) won poster prizes at the DPF meeting at Fermilab."
+  text: "DPF poster prizes for Caroline Riggall (Lee Group) and Aidan Gardner-O'Kearny (Holmes Group)"
   url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"
   people: ["Caroline Riggall", "Aidan Gardner-O'Kearny"]
   honors:
@@ -69,7 +69,7 @@
     - {who: "Aidan Gardner-O'Kearny", prize: "Poster prize, APS Division of Particles and Fields meeting"}
 
 - date: "2026-10-27"
-  text: "Colby Thompson (Lee Group) won a DOE graduate research award to work at Oak Ridge, and our alum Jesse Farr (Holmes Group) won one too!"
+  text: "DOE SCGSR awards for Colby Thompson (Lee Group) and alum Jesse Farr (Holmes Group)"
   url: "https://physics.utk.edu/cms-breakthrough-and-doe-scgsr-awards-for-ut-physics/"
   people: ["Colby Thompson"]
   honors:
@@ -77,55 +77,55 @@
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 
 - date: "2026-10-09"
-  text: "Tova Holmes chaired a workshop on using AI to design muon colliders, and the report is out."
+  text: "Report out from Tova Holmes's workshop on AI for muon collider design"
   url: "https://arxiv.org/abs/2610.14303"
   people: ["Tova Holmes"]
 
 - date: "2026-09-09"
-  text: "Allie Dabney (Lee Group) spent the summer at Brookhaven looking into dark sector searches for the Future Circular Collider."
+  text: "Summer at Brookhaven for Allie Dabney (Lee Group)"
   url: "https://physics.utk.edu/a-suli-summer-for-physics-undergraduates/"
   people: ["Allie Dabney"]
 
 - date: "2026-08-15"
-  text: "Micah Hillman (Holmes and Lee Groups) graduated and is off to Princeton for a physics postbacc."
+  text: "Micah Hillman (Holmes and Lee Groups) off to a Princeton postbacc"
   people: ["Micah Hillman"]
 
 - date: "2026-07-10"
-  text: "CMS has a new search for soft unclustered energy patterns that gets at much lower-energy events than the 2024 one."
+  text: "New CMS search for soft unclustered energy patterns"
   url: "https://arxiv.org/abs/2607.09621"
   plot: "img/papers/suep-scouting.png"
   image_alt: "Upper limits on the SUEP cross section against mediator mass, for the new scouting search and the earlier offline search."
 
 - date: "2026-07-16"
-  text: "Brandi Skipworth (Holmes Group) won a GATE Fellowship for a year of work on machine vision at Oak Ridge."
+  text: "GATE Fellowship for Brandi Skipworth (Holmes Group)"
   url: "https://physics.utk.edu/brandi-skipworth-wins-gate-fellowship/"
   people: ["Brandi Skipworth"]
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
 
 - date: "2026-05-12"
-  text: "Jullian Watts (Holmes Group) won first place at the undergraduate research symposium for a project on finding electrons at a muon collider."
+  text: "First place at the undergraduate research symposium for Jullian Watts (Holmes Group)"
   url: "https://physics.utk.edu/excellence-across-the-board/"
   people: ["Jullian Watts"]
   honors:
     - {who: "Jullian Watts", prize: "First place, Arts & Sciences Undergraduate Research Symposium"}
 
 - date: "2026-05-07"
-  text: "Dylan Stewart (Holmes and Lee Groups) got an award at Honors Day."
+  text: "Honors Day award for Dylan Stewart (Holmes and Lee Groups)"
   url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"
   people: ["Dylan Stewart"]
   honors:
     - {who: "Dylan Stewart", prize: "UT Physics Honors Day undergraduate award"}
 
 - date: "2026-03-19"
-  text: "Larry Lee took ColliderScope to the Luck Reunion festival at Willie Nelson's ranch and played with Particle Kid and Daniel Lanois."
+  text: "ColliderScope at Willie Nelson's Luck Reunion"
   url: "https://colliderscope.web.cern.ch/"
   people: ["Lawrence Lee"]
   image: "img/luck-reunion.jpg"
   image_alt: "A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony."
 
 - date: "2026-01-01"
-  text: "Tova Holmes and Larry Lee are LPC Distinguished Researchers and will be at Fermilab most of the year."
+  text: "Tova Holmes and Larry Lee named LPC Distinguished Researchers"
   url: "https://physics.utk.edu/tova-holmes-and-larry-lee-selected-as-fermilab-distinguished-researchers/"
   people: ["Tova Holmes", "Lawrence Lee"]
   honors:
@@ -133,21 +133,21 @@
     - {who: "Lawrence Lee", prize: "LPC Senior Distinguished Researcher"}
 
 - date: "2026-01-15"
-  text: "Caroline Riggall (Lee Group) won the Mel Month Scholarship to go to the US Particle Accelerator School."
+  text: "Mel Month Scholarship for Caroline Riggall (Lee Group)"
   url: "https://uspas.fnal.gov/"
   people: ["Caroline Riggall"]
   honors:
     - {who: "Caroline Riggall", prize: "Mel Month Scholarship, US Particle Accelerator School"}
 
 - date: "2025-11-24"
-  text: "Tova Holmes is now a Haslam Family Professor."
+  text: "Tova Holmes named Haslam Family Professor"
   url: "https://physics.utk.edu/first-haslam-family-professorships-for-physics/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Haslam Family Professorship"}
 
 - date: "2025-08-20"
-  text: "Rithika Ganesan (Holmes Group) won best poster at the US Muon Collider meeting, and Caroline Riggall (Lee Group) got an honorable mention."
+  text: "USMCC2025 poster prizes for Rithika Ganesan (Holmes Group) and Caroline Riggall (Lee Group)"
   url: "https://indico.uchicago.edu/event/479/contributions/"
   people: ["Rithika Ganesan", "Caroline Riggall"]
   honors:
@@ -155,14 +155,14 @@
     - {who: "Caroline Riggall", prize: "Honorable mention, US Muon Collider Collaboration meeting"}
 
 - date: "2025-05-01"
-  text: "Tova Holmes won a Simons grant for muon collider work with Isobel Ojalvo at Princeton and Karri DiPetrillo at Chicago."
+  text: "Simons grant for Tova Holmes's muon collider work"
   url: "https://physics.utk.edu/tova-holmes-wins-simons-foundation-support-for-muon-collider-groundwork/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Simons Foundation Targeted Grant"}
 
 - date: "2025-05-05"
-  text: "The group won seven (!) awards at Honors Day, with Brandi Skipworth (Holmes Group) and Caroline Riggall (Lee Group) among the winners."
+  text: "Seven (!) Honors Day awards for the group"
   url: "https://physics.utk.edu/honors-day-2025/"
   people: ["Brandi Skipworth", "Caroline Riggall"]
   honors:
@@ -171,46 +171,46 @@
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2025-04-05"
-  text: "We share this year's Breakthrough Prize with the thousands of other people on the LHC experiments."
+  text: "Breakthrough Prize for the LHC experiments, us included"
   url: "https://breakthroughprize.org/Laureates/1/L3994"
 
 - date: "2025-02-19"
-  text: "Tova Holmes is a Sloan Research Fellow."
+  text: "Tova Holmes named Sloan Research Fellow"
   url: "https://physics.utk.edu/tova-holmes-named-a-sloan-research-fellow/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Sloan Research Fellowship"}
 
 - date: "2025-02-12"
-  text: "Larry Lee is a Cottrell Scholar, a year after Tova."
+  text: "Larry Lee named Cottrell Scholar"
   url: "https://physics.utk.edu/larry-lee-named-a-cottrell-scholar/"
   people: ["Lawrence Lee"]
   honors:
     - {who: "Lawrence Lee", prize: "Cottrell Scholar Award"}
 
 - date: "2025-01-01"
-  text: "Emery Nibigira (Lee Group) is an LPC Distinguished Researcher for 2025 and will be working on long-lived particle searches."
+  text: "Emery Nibigira (Lee Group) named LPC Distinguished Researcher"
   url: "https://lpc.fnal.gov/fellows/2025/Emery_Nibigira.shtml"
   people: ["Emery Nibigira"]
   honors:
     - {who: "Emery Nibigira", prize: "LPC Distinguished Researcher"}
 
 - date: "2024-11-26"
-  text: "Adam Vendrasco (Lee Group) won a poster prize at CPAD, which we hosted with Oak Ridge."
+  text: "CPAD poster prize for Adam Vendrasco (Lee Group)"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Adam Vendrasco"]
   honors:
     - {who: "Adam Vendrasco", prize: "Poster prize, CPAD workshop"}
 
 - date: "2024-06-27"
-  text: "Charles Bell (Lee Group) won an NSF GRFP and is off to Michigan for a PhD!"
+  text: "NSF GRFP for Charles Bell (Lee Group), off to Michigan!"
   url: "https://physics.utk.edu/four-ut-physics-students-win-doe-scgsr-support/"
   people: ["Charles Bell"]
   honors:
     - {who: "Charles Bell", prize: "NSF Graduate Research Fellowship"}
 
 - date: "2024-05-16"
-  text: "Johnny Lawless (Lee Group) won the Stelson Fellowship, one of seven (!) awards for the group at Honors Day."
+  text: "Stelson Fellowship for Johnny Lawless (Lee Group)"
   url: "https://physics.utk.edu/honors-day-2024-2/"
   people: ["Johnny Lawless", "Lawrence Lee"]
   honors:
@@ -218,7 +218,7 @@
     - {who: "Lawrence Lee", prize: "Graduate Physics Society Research Advisor of the Year"}
 
 - date: "2024-05-20"
-  text: "Emery Nibigira (Lee Group) is going to the Lindau Nobel Laureate Meeting and won a URA Visiting Scholar award."
+  text: "Lindau meeting and URA award for Emery Nibigira (Lee Group)"
   url: "https://engineering.tamu.edu/news/2024/05/texas-am-hosts-promising-young-scientists-ahead-of-prestigious-nobel-laureate-meetings.html"
   people: ["Emery Nibigira"]
   honors:
@@ -226,7 +226,7 @@
     - {who: "Emery Nibigira", prize: "URA Visiting Scholar award"}
 
 - date: "2024-04-03"
-  text: "Charles Bell (Lee Group) and Larry Lee made the cover of *Science* with a video game engine."
+  text: "Cover of *Science* for Charles Bell (Lee Group) and Larry Lee"
   url: "https://physics.utk.edu/the-art-of-muon-collisions/"
   people: ["Charles Bell", "Lawrence Lee"]
   honors:
@@ -234,14 +234,14 @@
     - {who: "Lawrence Lee", prize: "Cover of Science"}
 
 - date: "2024-03-01"
-  text: "Tova Holmes is a Cottrell Scholar."
+  text: "Tova Holmes named Cottrell Scholar"
   url: "https://physics.utk.edu/cottrell-scholar-award-for-tova-holmes/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Cottrell Scholar Award"}
 
 - date: "2023-05-16"
-  text: "Charles Bell and Taylor Sussmane (both Lee Group) won the Roseberry and Talley Awards at Honors Day."
+  text: "Honors Day awards for Charles Bell and Taylor Sussmane (both Lee Group)"
   url: "https://physics.utk.edu/honors-day-2023/"
   people: ["Charles Bell", "Taylor Sussmane"]
   honors:
@@ -249,57 +249,57 @@
     - {who: "Taylor Sussmane", prize: "Robert Talley Award for Undergraduate Leadership"}
 
 - date: "2023-04-28"
-  text: "Larry Lee won an NSF CAREER Award for searches with CMS."
+  text: "NSF CAREER Award for Larry Lee"
   url: "https://physics.utk.edu/challenging-the-standard-model-lawrence-lee-wins-nsf-career-award/"
   people: ["Lawrence Lee"]
   honors:
     - {who: "Lawrence Lee", prize: "NSF CAREER Award"}
 
 - date: "2023-02-03"
-  text: "Jesse Farr (Holmes Group) and Tova Holmes have a paper in JHEP on what a track trigger needs to catch unusual events."
+  text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova Holmes"
   url: "https://arxiv.org/abs/2211.05720"
   people: ["Jesse Farr"]
   plot: "img/papers/track-trigger.png"
   image_alt: "Five efficiency curves against scalar mass. The efficiency is highest when the trigger keeps tracks down to 0.5 GeV and close to zero at 10 GeV."
 
 - date: "2022-06-01"
-  text: "The LHC is colliding protons again for Run 3."
+  text: "LHC Run 3 collisions begin"
   url: "https://op-webtools.web.cern.ch/vistar/vistars.php?usr=LHCCMS"
 
 - date: "2022-06-08"
-  text: "Himal Acharya (Spanier Group) has a thesis paper out on Higgs and Z bosons decaying to pairs of heavy mesons."
+  text: "Rare Higgs and Z decay paper from Himal Acharya (Spanier Group)"
   url: "https://arxiv.org/abs/2206.03525"
   people: ["Himal Acharya"]
   plot: "img/papers/rare-higgs.png"
   image_alt: "Number of events falling smoothly with four-muon mass, with data points scattered around a blue background curve."
 
 - date: "2022-06-07"
-  text: "Tova Holmes won a DOE Early Career Award."
+  text: "DOE Early Career Award for Tova Holmes"
   url: "https://physics.utk.edu/finding-hidden-physics/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "DOE Early Career Award"}
 
 - date: "2021-10-27"
-  text: "CMS recorded its first collisions since 2018."
+  text: "First CMS collisions since 2018"
 
 - date: "2021-08-27"
-  text: "CERN featured our luminosity detector, the Pixel Luminosity Telescope, on Instagram."
+  text: "Our luminosity detector on CERN's Instagram"
   url: "https://www.instagram.com/p/CPJBTilIXpO/"
 
 - date: "2021-08-02"
-  text: "Larry Lee joined the group from Harvard!"
+  text: "Larry Lee joins the group from Harvard!"
   url: "https://cern.ch/larry"
   people: ["Lawrence Lee"]
 
 - date: "2020-10-06"
-  text: "Tova Holmes has a new ATLAS search out for leptons that don't point back to the collision."
+  text: "New ATLAS search for displaced leptons from Tova Holmes"
   url: "https://arxiv.org/abs/2011.07812"
   people: ["Tova Holmes"]
   plot: "img/papers/displaced-leptons.png"
   image_alt: "Nested curves of excluded slepton mass and lifetime, reaching about 800 GeV at lifetimes near 0.1 nanoseconds."
 
 - date: "2020-08-01"
-  text: "Tova Holmes joined the group from Chicago!"
+  text: "Tova Holmes joins the group from Chicago!"
   url: "http://tovaholmes.com"
   people: ["Tova Holmes"]

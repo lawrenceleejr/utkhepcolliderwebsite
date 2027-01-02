@@ -239,6 +239,7 @@
   people: ["Charles Bell", "Lawrence Lee"]
   honors:
     - {who: "Charles Bell", prize: "Cover of Science"}
+    - {who: "Lawrence Lee", prize: "Cover of Science"}
   feature: true
 
 - date: "2024-03-01"

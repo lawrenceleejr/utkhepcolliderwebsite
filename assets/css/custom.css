@@ -112,7 +112,7 @@ body:has(> .banner) #main-content { padding-top: 7.5rem; }
 .credits { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 
 /* ---------- Depth: frosted glass over pictures, and backgrounds that drift and go out of focus ---------- */
-:root { --glass: rgba(var(--color-neutral-800), 0.62); --glass-edge: rgba(var(--color-neutral), 0.13); }
+:root { --glass: rgba(var(--color-neutral-800), 0.7); --glass-edge: rgba(var(--color-neutral), 0.13); }
 body > header::before, .glass, .hero-caption, #site-menu, #search-modal { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); }
 .glass, .hero-caption, #search-modal { border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
 .glass, #search-modal { box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(var(--color-neutral), 0.08); }
@@ -250,7 +250,7 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
   .feature-lead:not(:has(.plot-thumb)) .faces { margin-bottom: 4.5rem; }
   .feature-lead:not(:has(.plot-thumb)) .feature-text { margin: 0; }
   .feature-lead:not(:has(.plot-thumb)) .feature-body { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
-  .feature-lead .label { color: rgb(var(--color-neutral-200)); }
+  .feature-lead .label { color: rgb(var(--color-neutral-100)); }
 }
 .honors { width: 100%; border-collapse: collapse; line-height: 1.4; font-size: 1.0625rem; }
 .honors td { padding: 0.35rem 1rem 0.35rem 0; vertical-align: top; }

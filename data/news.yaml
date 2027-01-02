@@ -450,6 +450,12 @@
   honors:
     - {who: "Tova Holmes", prize: "DOE Early Career Award"}
 
+- date: "2022-01-01"
+  year_only: true
+  text: "Larry Lee appointed convener of the LHC Long-Lived Particle Working Group"
+  url: "https://lpcc.web.cern.ch/lhc-llp-wg"
+  people: ["Lawrence Lee"]
+
 - date: "2021-12-06"
   text: "Velma, a trailer turned light and sound lab for middle schoolers, built with UT interior architecture students"
   url: "https://archdesign.utk.edu/news/mobile-lab-f21/"

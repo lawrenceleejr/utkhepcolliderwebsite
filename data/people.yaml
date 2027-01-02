@@ -37,7 +37,7 @@
 - {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", advisors: ["Spanier"], email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
 - {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", advisors: ["Holmes"], email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
 - {name: "Emery Nibigira", group: postdoc, role: "Postdoc", advisors: ["Lee"], email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
-- {name: "John (JP) Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg}
+- {name: "John (JP) Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg, focus: "25% 50%"}
 
 # --- graduate ---
 - {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg}

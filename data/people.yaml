@@ -67,7 +67,7 @@
 - {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], photo: dylan-stewart.jpg}
 - {name: "Jordan Ashley", group: alumni, role: "Undergraduate", advisors: ["Holmes"], photo: jordan-ashley.jpg}
 - {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", advisors: ["Holmes", "Lee"], now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}
-- {name: "Cordney Nash", group: alumni, role: "Undergraduate", advisors: ["Lee"], now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
+- {name: "Cordney Nash", group: alumni, role: "Undergraduate", advisors: ["Lee", "Spanier"], now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
 - {name: "Luke Carpenter", group: alumni, role: "Undergraduate, 2024", advisors: ["Holmes"], now: "Math teacher at Jo Byrns High School", photo: luke-carpenter.jpg}
 - {name: "Lacey Dishman", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at Boston University", photo: lacey-dishman.jpg}
 - {name: "Taylor Sussmane", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Wisconsin, Madison", photo: taylor-sussmane.jpg}

@@ -232,7 +232,7 @@
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2025-05-09"
-  text: "Jet fragmentation paper in Physics Letters B from Charles Bell, Johnny Lawless, Cordney Nash, Emery Nibigira, and Larry Lee (Lee Group)"
+  text: "Jet fragmentation paper in Physics Letters B from Charles Bell, Johnny Lawless, Emery Nibigira (all Lee Group), Cordney Nash (Lee and Spanier Groups), and Larry Lee"
   url: "https://arxiv.org/abs/2308.10951"
   people: ["Charles Bell", "Johnny Lawless", "Cordney Nash", "Emery Nibigira", "Lawrence Lee"]
   plot: "img/papers/jet-fragmentation.png"

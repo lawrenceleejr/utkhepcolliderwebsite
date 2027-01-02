@@ -234,14 +234,13 @@
     - {who: "Tova Holmes", prize: "Simons Foundation Targeted Grant"}
 
 - date: "2025-05-05"
-  text: "Six (!) Honors Day awards for the group"
+  text: "Five (!) Honors Day awards for the group"
   url: "https://physics.utk.edu/honors-day-2025/"
   people: ["Brandi Skipworth", "Caroline Riggall"]
   honors:
     - {who: "Brandi Skipworth", prize: "Fowler-Marion Award"}
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
     - {who: "Jordan Ashley", prize: "Douglas V. Roseberry Award"}
-    - {who: "Olivia Clark", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Nathan Whittington", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 

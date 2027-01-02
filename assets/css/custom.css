@@ -165,6 +165,13 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 #site-menu nav a { padding: 0.35rem 0.75rem; font-size: 1.5rem; font-weight: 650; line-height: 1.5; }
 #site-menu nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 #site-menu .menu-close { position: absolute; top: 0.5rem; right: 1rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; }
+/* The menu fades in while its links settle by a few pixels, and closes a little faster. Older browsers just show and hide it. */
+#site-menu { z-index: 60; opacity: 0; pointer-events: none; transition: opacity 140ms ease-in, display 140ms allow-discrete, overlay 140ms allow-discrete; }
+#site-menu nav { transform: translateY(-0.5rem); transition: transform 140ms ease-in; }
+#site-menu::backdrop { background: none; }
+#site-menu[open] { opacity: 1; pointer-events: auto; transition-duration: 200ms; transition-timing-function: ease-out; }
+#site-menu[open] nav { transform: none; transition: transform 260ms cubic-bezier(0.2, 0.7, 0.3, 1); }
+@starting-style { #site-menu[open] { opacity: 0; } #site-menu[open] nav { transform: translateY(-0.5rem); } }
 #search-button-mobile, #menu-button { min-width: 2.75rem; min-height: 2.75rem; display: inline-grid; place-items: center; }
 .main-menu .md\:hidden:has(#menu-button) { gap: 0; margin-right: -0.75rem; }
 .search-status { margin: 0; padding: 0.5rem 0.75rem; font-size: var(--t-small); color: var(--muted); }

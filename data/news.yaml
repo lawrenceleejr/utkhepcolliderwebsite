@@ -146,7 +146,7 @@
   url: "https://arxiv.org/abs/2603.28868"
   people: ["Johnny Lawless", "Caroline Riggall", "Lawrence Lee"]
   plot: "img/papers/higgs-nonlocality.png"
-  image_alt: "How strongly a future experiment could rule out slower-than-light and faster-than-light influences between the two tau leptons, falling as the assumed speed goes up."
+  image_alt: "How well a future experiment could reject two alternatives to quantum entanglement, falling as the assumed speed of the quantum influence goes up."
 
 - date: "2026-03-19"
   text: "ColliderScope at Willie Nelson's Luck Reunion"
@@ -280,7 +280,7 @@
   text: "Meet MAIA, a detector concept for a 10 TeV muon collider, with Charles Bell (Lee Group), Micah Hillman, JP Dervan, and Alex Tuna (all Holmes and Lee Groups)"
   url: "https://arxiv.org/abs/2502.00181"
   people: ["Charles Bell", "Micah Hillman", "John (JP) Dervan", "Alexander Tuna", "Tova Holmes", "Lawrence Lee"]
-  plot: "img/papers/maia-detector.jpg"
+  image: "img/maia-detector.jpg"
   image_alt: "Cutaway rendering of the MAIA detector, with the tracker at the center and the muon system on the outside."
 
 - date: "2025-01-01"
@@ -315,7 +315,7 @@
 - date: "2024-05-16"
   text: "Stelson Fellowship for Johnny Lawless (Lee Group)"
   url: "https://physics.utk.edu/honors-day-2024-2/"
-  people: ["Johnny Lawless", "Lawrence Lee"]
+  people: ["Johnny Lawless"]
   honors:
     - {who: "Johnny Lawless", prize: "Stelson Fellowship for Outstanding Beginning Research"}
     - {who: "Lawrence Lee", prize: "Graduate Physics Society Research Advisor of the Year"}

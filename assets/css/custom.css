@@ -161,7 +161,7 @@ body > header::after { bottom: calc(100% - 3rem); height: calc(var(--past) + 3re
   linear-gradient(180deg, rgba(var(--color-neutral-800), 0.75) 0, rgba(var(--color-neutral-800), 0) 9rem, rgba(var(--color-neutral-800), 0) 55%, var(--bg) 100%),
   linear-gradient(90deg, rgba(var(--color-neutral-800), 0.85) 0%, rgba(var(--color-neutral-800), 0.6) 40%, rgba(var(--color-neutral-800), 0) 78%); }
 .hero-inner { max-width: 80rem; margin-inline: auto; padding: calc(6rem + clamp(3rem, 8vh, 5rem)) 1.5rem clamp(4rem, 10vh, 7rem); min-height: min(40rem, 78vh); display: flex; flex-direction: column; justify-content: center; }
-#main-content .hero h1 { color: #fff; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4rem); line-height: 1.02; letter-spacing: -0.025em; max-width: 12ch; margin: 0; }
+#main-content .hero h1 { color: #fff; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4rem); line-height: 1.02; letter-spacing: -0.025em; max-width: 18ch; text-wrap: balance; margin: 0; }
 .hero-caption { position: absolute; right: 1rem; bottom: 1rem; margin: 0; padding: 0.3rem 0.75rem; font-family: var(--sans); font-size: 0.75rem; line-height: 1.4; color: rgb(var(--color-neutral-200)); }
 .hero .lead { color: rgb(255 255 255 / 0.9); margin: 1.5rem 0 0; max-width: 38ch; }
 @media (min-width: 640px) { .hero-inner { padding-inline: 3.5rem; } }

@@ -1,11 +1,8 @@
 {{/* Home page. Words come from content/_index.md, content/research/ and data/*.yaml. */}}
 {{ $news := sort hugo.Data.news "date" "desc" }}
-{{/* The newest item marked `lead: true` gets the large spot, then the newest others. */}}
-{{ $top := where $news "feature" true }}
-{{ $features := first 1 (where $top "lead" true) }}
-{{ range where $top "lead" "ne" true }}{{ if lt (len $features) 5 }}{{ $features = $features | append . }}{{ end }}{{ end }}
-{{ $shown := slice }}{{ range $features }}{{ $shown = $shown | append .text }}{{ end }}
-{{ $rest := slice }}{{ range $news }}{{ if not (in $shown .text) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+{{/* Strictly newest first: the top five get pictures, with the newest in the large spot, and "More news" carries on from there. */}}
+{{ $features := first 5 $news }}
+{{ $rest := after 5 $news }}
 <section class="hero">
   {{ with resources.Get .Params.hero }}
     {{ $s := .Resize "960x webp q78" }}{{ $m := .Resize "1600x webp q78" }}{{ $l := .Resize "2400x webp q76" }}

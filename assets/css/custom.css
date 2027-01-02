@@ -143,7 +143,7 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 .next-programs { font-family: var(--sans); margin-top: 2.5rem; font-size: var(--t-small); line-height: 2; }
 
 /* ---------- News and publications ---------- */
-.news li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1rem; padding-block: 0.5rem; }
+.news li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1rem; padding-block: 0.5rem; line-height: 1.45; }
 .news time { font-family: var(--sans); font-size: var(--t-small); line-height: 1.7; color: var(--muted); }
 .pubs .refs a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .pubs li { padding-block: 0.6rem; max-width: 72ch; line-height: 1.45; }

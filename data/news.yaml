@@ -1,5 +1,6 @@
 # Every news item, in any order (the site sorts by date). Each one is a short headline.
 # date:    when it happened, as YYYY-MM-DD. Only the month and year are shown.
+# year_only: optional. `year_only: true` shows just the year, for when the month is not known.
 # text:    the headline: a short fragment with no period at the end. After a student's or postdoc's name, say whose group they are in.
 # url:     optional. An outside page about it. Check https://physics.utk.edu for a department story first.
 # people:  optional. Adds their portraits. Names exactly as in data/people.yaml.
@@ -212,6 +213,12 @@
   honors:
     - {who: "Rithika Ganesan", prize: "Best poster, US Muon Collider Collaboration meeting"}
     - {who: "Caroline Riggall", prize: "Honorable mention, US Muon Collider Collaboration meeting"}
+
+- date: "2025-08-16"
+  year_only: true
+  text: "Larry Lee appointed deputy communications coordinator of the US Muon Collider Collaboration"
+  url: "https://www.muoncollider.us/collaboration/governance/"
+  people: ["Lawrence Lee"]
 
 - date: "2025-08-15"
   # Only the month is known: the page says the leadership was elected in August 2025.

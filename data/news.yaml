@@ -227,7 +227,7 @@
     - {who: "Adam Vendrasco", prize: "Poster prize, CPAD workshop"}
 
 - date: "2024-11-22"
-  text: "260 detector physicists in Knoxville for CPAD 2024, with Tova Holmes and Larry Lee on the organizing committee"
+  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Tova Holmes and Larry Lee on the organizing committee"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Tova Holmes", "Lawrence Lee"]
   # Photo: UT Department of Physics and Astronomy, from the story linked above
@@ -264,6 +264,14 @@
   honors:
     - {who: "Charles Bell", prize: "Cover of Science"}
     - {who: "Lawrence Lee", prize: "Cover of Science"}
+
+- date: "2024-03-29"
+  text: "Aspen Winter Conference on the future of high energy physics, co-organized by Larry Lee"
+  url: "https://cerncourier.com/a/a-new-generation-a-new-vision/"
+  people: ["Lawrence Lee"]
+  # Photo: Aspen Winter Conference, from the CERN Courier story linked above
+  image: "img/aspen2024-group.jpg"
+  image_alt: "Conference attendees in winter coats posing in the snow in front of aspen trees."
 
 - date: "2024-03-01"
   text: "Tova Holmes named Cottrell Scholar"

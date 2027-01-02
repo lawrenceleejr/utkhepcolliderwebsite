@@ -213,6 +213,12 @@
     - {who: "Rithika Ganesan", prize: "Best poster, US Muon Collider Collaboration meeting"}
     - {who: "Caroline Riggall", prize: "Honorable mention, US Muon Collider Collaboration meeting"}
 
+- date: "2025-08-15"
+  # Only the month is known: the page says the leadership was elected in August 2025.
+  text: "Tova Holmes elected vice chair of the US Muon Collider Collaboration"
+  url: "https://www.muoncollider.us/collaboration/governance/"
+  people: ["Tova Holmes"]
+
 - date: "2025-05-01"
   text: "Simons grant for Tova Holmes's muon collider work"
   url: "https://physics.utk.edu/tova-holmes-wins-simons-foundation-support-for-muon-collider-groundwork/"

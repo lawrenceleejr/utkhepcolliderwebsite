@@ -11,6 +11,10 @@
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
 # The five newest items are the ones with pictures at the top of the home page.
 
+- date: "2027-01-02"
+  text: "Sara Fiorendi (Holmes Group) off to a staff position at Harvard, working on ATLAS"
+  people: ["Sara Fiorendi"]
+
 - date: "2027-01-01"
   text: "Adam Vendrasco (Lee Group) named 2027 Narain Graduate Scholar"
   url: "https://lpc.fnal.gov/programs/graduate-scholars/2027/Adam_Vendrasco.shtml"

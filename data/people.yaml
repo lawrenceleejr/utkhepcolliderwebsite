@@ -36,7 +36,6 @@
 
 # --- postdoc ---
 - {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", advisors: ["Spanier"], email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
-- {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", advisors: ["Holmes"], email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
 - {name: "Emery Nibigira", group: postdoc, role: "Postdoc", advisors: ["Lee"], email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
 - {name: "John (JP) Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg, focus: "25% 50%"}
 
@@ -60,6 +59,7 @@
 - {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: olivia-clark.jpg}
 
 # --- alumni ---
+- {name: "Sara Fiorendi", group: alumni, role: "Postdoc", advisors: ["Holmes"], now: "Staff at Harvard, working on ATLAS", photo: sara-fiorendi.jpg}
 - {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", advisors: ["Holmes", "Lee"], now: "Staff in the accelerator division at Fermilab", photo: daisy-kalra.jpg}
 - {name: "Daniel Ally", group: alumni, role: "PhD, 2026", advisors: ["Holmes"], photo: daniel-ally.jpg}
 - {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], now: "Physics postbacc at Princeton", photo: micah-hillman.jpg}

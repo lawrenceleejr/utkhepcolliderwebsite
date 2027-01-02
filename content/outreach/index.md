@@ -49,9 +49,13 @@ showBreadcrumbs: false
 
 <p class="small muted">Photos by Lawrence Lee and Caroline Riggall, from the US Muon Collider Collaboration's Instagram.</p>
 
+## Interactive media
+
+Larry made an interactive 3D model of [MAIA](https://maia.muoncollider.us/), a detector concept for a muon collider. You can cut the detector open, look around inside, and play example collisions. It runs in a browser on a laptop or phone, and in a VR headset.
+
 ## Detector renderings
 
-We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/). You can also explore the MAIA muon collider detector in 3D in your browser at [maia.muoncollider.us](https://maia.muoncollider.us/).
+We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/).
 
 ## In Particular
 

@@ -23,10 +23,11 @@ Each data file starts with a comment that explains its fields. A missing photo, 
 
 ## Writing news
 
-Each news item is a few lines in `data/news.yaml`. The comment at the top of that file explains every setting.
+Each news item is a few lines in `data/news.yaml`. The comment at the top of that file explains every setting. [AGENTS.md](AGENTS.md) has the full style guide, for people and for AI agents.
 
 - `text` is the whole item: a short, casual headline, not a full sentence. Leave off the period, and skip generic praise. Keep the news about what students and postdocs did.
 - `url` links the line to an outside page about it. The department often has a story at [physics.utk.edu](https://physics.utk.edu/), so look there first.
+- Tova Holmes and Lawrence Lee are just Tova and Larry here. Everyone else gets a full name.
 - After a student's or postdoc's name, say whose group they are in: (Holmes Group), (Lee Group), (Spanier Group), or (Holmes and Lee Groups) for someone in both. The `advisors` setting in `data/people.yaml` puts the same thing on the People page.
 - `honors` adds each prize to the honors list on the home and News pages, and to the winner's entry on the People page.
 - News also goes out as an RSS feed at `/news/index.xml`.

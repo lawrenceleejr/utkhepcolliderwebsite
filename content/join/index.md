@@ -14,7 +14,7 @@ If you're looking for a year or two of research between your bachelor's degree a
 
 ## Graduate students
 
-Apply through the [Department of Physics and Astronomy](https://physics.utk.edu/graduate/join-our-program/), which lists the deadlines and what to send. Contact us too, to ask about openings. The group has people based at UTK, CERN, Fermilab, and Oak Ridge National Laboratory. We also have lists of [suggested courses](/resources/suggested-courses/) and [fellowships](/resources/funding-resources/).
+Apply through the [Department of Physics and Astronomy](https://physics.utk.edu/graduate/join-our-program/), which lists the deadlines and what to send. The group has people based at UTK, CERN, Fermilab, and Oak Ridge National Laboratory. We also have lists of [suggested courses](/resources/suggested-courses/) and [fellowships](/resources/funding-resources/).
 
 ## Postdocs
 

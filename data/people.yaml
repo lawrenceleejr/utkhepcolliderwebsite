@@ -39,11 +39,11 @@
 - {name: "Emery Nibigira", group: postdoc, role: "Postdoc", advisors: ["Lee"], email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
 - {name: "John (JP) Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg, focus: "25% 50%"}
 - {name: "Jesse Harris", group: postdoc, role: "Postdoc", advisors: ["Spanier"], photo: jesse-harris.jpg}
+- {name: "Nimmitha Karunarathna", group: postdoc, role: "Postdoc", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
 
 # --- graduate ---
 - {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg, focus: "100% 50%"}
 - {name: "Adam Vendrasco", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: adam-vendrasco.jpg}
-- {name: "Nimmitha Karunarathna", group: graduate, role: "PhD, 2026", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
 - {name: "Johnny Lawless", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: johnny-lawless.jpg}
 - {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: alaa-adel-abdelhamid.jpg}
 - {name: "Rithika Ganesan", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: rithika-ganesan.jpg}

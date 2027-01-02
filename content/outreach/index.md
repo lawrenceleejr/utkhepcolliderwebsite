@@ -1,7 +1,7 @@
 ---
 title: "Outreach"
 banner: "img/banners/outreach.jpg"
-description: "ColliderScope, Cosmic Rayn, Velma, and other outreach from the UTK High Energy Colliders group."
+description: "ColliderScope, Cosmic Rayn, VELMA, and other outreach from the UTK High Energy Colliders group."
 showBreadcrumbs: false
 ---
 ## ColliderScope
@@ -26,9 +26,9 @@ showBreadcrumbs: false
 - {src: "img/cosmic-rayn-projections.jpg", alt: "Pictures of the Earth projected on the inside of the tent, above an orange sign and the chamber."}
 {{< /photo-row >}}
 
-## Velma
+## VELMA
 
-[Velma](https://archdesign.utk.edu/news/mobile-lab-f21/) (Vehicle for Engineering, Light, Mechanics, and Acoustics) was a trailer that David Matthews's Interior Architecture students turned into a mobile lab in fall 2021. Tova Holmes and Lawrence Lee advised on the physics. Fifth and sixth graders from Lenoir City built their own instruments in it, then watched the sound change the lights and the waves on an oscilloscope.
+[VELMA](https://archdesign.utk.edu/news/mobile-lab-f21/) (Vehicle for Engineering, Light, Mechanics, and Acoustics) was a trailer that David Matthews's Interior Architecture students turned into a mobile lab in fall 2021. Tova Holmes and Lawrence Lee advised on the physics. Fifth and sixth graders from Lenoir City built their own instruments in it, then watched the sound change the lights and the waves on an oscilloscope.
 
 {{< photo-row >}}
 - {src: "img/velma-interior.jpg", alt: "Inside the trailer, with racks of metal and plastic tubes along both walls under blue and orange lights."}

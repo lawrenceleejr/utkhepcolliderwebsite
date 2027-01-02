@@ -19,4 +19,4 @@
 - {name: "Brookhaven National Laboratory", url: "https://www.bnl.gov/", logo: brookhaven.png}
 - {name: "Breakthrough Prize Foundation", url: "https://breakthroughprize.org/", logo: breakthrough.png}
 - {name: "University of Tennessee–Oak Ridge Innovation Institute", url: "https://utorii.com/", logo: utorii.png}
-- {name: "University of Tennessee, Knoxville, Department of Physics and Astronomy", url: "https://physics.utk.edu/", logo: utk-physics.png, scale: 1.45}
+- {name: "University of Tennessee, Knoxville, Department of Physics and Astronomy", url: "https://physics.utk.edu/", logo: utk-physics.png, scale: 1.3}

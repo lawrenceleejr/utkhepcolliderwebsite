@@ -1,0 +1,11 @@
+# The logos under "Conferences we've organized" on the home page, in order. The settings are the same as in data/supporters.yaml,
+# except that the images are in assets/img/conferences/. `label` says what we organized and when.
+- {name: "CPAD Workshop", url: "https://physics.utk.edu/the-particle-detectorists/", logo: cpad.png, label: "Knoxville, 2024"}
+- {name: "US Muon Collider Collaboration", url: "https://www.muoncollider.us/", logo: usmcc.png, label: "2024, 2025, 2026"}
+- {name: "Aspen Center for Physics", url: "https://aspenphys.org/", logo: aspen.png, label: "Winter conference, 2024"}
+- {name: "Fermilab", url: "https://www.fnal.gov/", logo: fermilab.png, label: "Muon collider meetings, 2022 and 2024"}
+- {name: "GGI, the Galileo Galilei Institute", url: "https://www.ggi.infn.it/", logo: ggi.png, label: "Muon collider workshop, Florence, 2025"}
+- {name: "Kavli Institute for Theoretical Physics", url: "https://www.kitp.ucsb.edu/", logo: kitp.png, label: "Muon collider workshop, 2023"}
+- {name: "LHCP, the Large Hadron Collider Physics conference", url: "https://indico.cern.ch/event/1689315/", logo: lhcp.png, label: "2024, 2025, 2027"}
+- {name: "Vertex 2025", url: "https://physics.utk.edu/vertex-2025-comes-to-rocky-top/", logo: vertex.png, label: "Knoxville, 2025"}
+- {name: "International Muon Collider Collaboration", url: "https://muoncollider.web.cern.ch/", logo: imcc.png, label: "2025, 2026"}

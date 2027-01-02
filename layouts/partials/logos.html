@@ -1,12 +1,14 @@
-{{/* Sponsor logos from data/supporters.yaml. Each gets about the same area, so wide and square logos carry the same weight. */}}
-<ul class="sponsors plain-list">
-  {{ range hugo.Data.supporters }}
+{{/* A grid of logos. Context: dict "file" "supporters" or "conferences", a list in data/; "folder" in assets/img/ with the images.
+     Each logo gets about the same area, so wide and square ones carry the same weight. */}}
+{{ $folder := .folder }}{{ $file := .file }}
+<ul class="logos plain-list">
+  {{ range index hugo.Data .file }}
     {{ $s := . }}
-    {{ with resources.Get (printf "img/sponsors/%s" .logo) }}
+    {{ with resources.Get (printf "img/%s/%s" $folder .logo) }}
       {{ $ratio := div (float .Width) .Height }}
       {{ $w := math.Min 176 (mul (math.Sqrt (mul 7000 $ratio)) (float (default 1 $s.scale))) | math.Round | int }}
       {{ $img := .Resize (printf "%dx webp q90 Lanczos" (math.Min .Width (mul $w 2) | int)) }}
       <li><a href="{{ $s.url }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $w }}" height="{{ div $w $ratio | math.Round | int }}" alt="{{ $s.name }}" loading="lazy">{{ with $s.label }}<span class="label">{{ . }}</span>{{ end }}</a></li>
-    {{ else }}{{ errorf "data/supporters.yaml: no image at assets/img/sponsors/%s" $s.logo }}{{ end }}
+    {{ else }}{{ errorf "data/%s.yaml: no image at assets/img/%s/%s" $file $folder $s.logo }}{{ end }}
   {{ end }}
 </ul>

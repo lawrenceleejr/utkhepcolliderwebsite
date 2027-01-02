@@ -13,6 +13,7 @@ You can make all of these in the GitHub web editor.
 | Add a paper | `data/publications.yaml` |
 | Change the research topics | `content/research/_index.md` |
 | Add or remove a sponsor | `data/supporters.yaml`, with a logo in `assets/img/sponsors/` |
+| Add a conference we organized | `data/conferences.yaml`, with a logo in `assets/img/conferences/` |
 | Change a resource page | `content/resources/<name>.md` |
 | Change the home page introduction | `content/_index.md` |
 | Change the picture at the top of a page | `banner` at the top of the page's file, with the image in `assets/img/banners/` |

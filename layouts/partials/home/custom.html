@@ -73,7 +73,12 @@
   <p>We take undergraduates, grad students, and postdocs. <a class="text-link" href="{{ relref . "/join" }}">See how to join the group</a>.</p>
 </section>
 
-<section class="home-section" id="sponsors">
+<section class="home-section logo-section">
+  <h2 class="section-title">Conferences we’ve organized</h2>
+  {{ partial "logos.html" (dict "file" "conferences" "folder" "conferences") }}
+</section>
+
+<section class="home-section logo-section" id="sponsors">
   <h2 class="section-title">Sponsors</h2>
-  {{ partial "sponsors.html" . }}
+  {{ partial "logos.html" (dict "file" "supporters" "folder" "sponsors") }}
 </section>

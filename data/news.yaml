@@ -112,6 +112,14 @@
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
 
+- date: "2026-06-29"
+  text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
+  url: "https://cms.cern/news/end-run-3"
+  people: ["Andrés G. Delannoy"]
+  # Photo: A. Delannoy/CERN, CMS-PHO-COLLAB-2026-013-14
+  image: "img/run3-finishers.jpg"
+  image_alt: "People in the CMS control room seen from behind, in matching shirts that say LHC Run3 Finisher."
+
 - date: "2026-05-12"
   text: "First place at the undergraduate research symposium for Jullian Watts (Holmes Group)"
   url: "https://physics.utk.edu/excellence-across-the-board/"

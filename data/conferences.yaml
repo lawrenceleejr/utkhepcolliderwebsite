@@ -10,5 +10,5 @@
 - {name: "Vertex 2025", url: "https://physics.utk.edu/vertex-2025-comes-to-rocky-top/", logo: vertex.png, label: "Knoxville, 2025"}
 - {name: "International Muon Collider Collaboration", url: "https://muoncollider.web.cern.ch/", logo: imcc.png, label: "2025, 2026"}
 - {name: "Princeton Center for Theoretical Science", url: "https://agenda.hep.wisc.edu/event/2140/", logo: pcts.png, label: "US muon collider workshop, 2024"}
-- {name: "University of Pittsburgh", url: "https://indico.global/event/15552/", logo: pittsburgh.png, label: "Good νs at a muon collider, 2025"}
+- {name: "University of Pittsburgh", url: "https://indico.global/event/15552/", logo: pittsburgh.png, label: "Neutrinos at a muon collider, 2025"}
 - {name: "BNL-CERN School on Physics at Future Colliders", url: "https://indico.cern.ch/event/1661010/", logo: bnl-cern-school.png, label: "CERN, 2026"}

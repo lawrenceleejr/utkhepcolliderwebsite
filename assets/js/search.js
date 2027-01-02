@@ -15,10 +15,10 @@ var searchVisible = false;
 var indexed = false;
 var hasResults = false;
 var opener = null;
-var status = document.createElement("p");
-status.className = "search-status";
-status.setAttribute("role", "status");
-output.before(status);
+var resultCount = document.createElement("p");
+resultCount.className = "search-status";
+resultCount.setAttribute("role", "status");
+output.before(resultCount);
 modal.setAttribute("role", "dialog");
 modal.setAttribute("aria-modal", "true");
 modal.setAttribute("aria-label", "Search");
@@ -127,7 +127,7 @@ function hideSearch() {
     wrapper.style.visibility = "hidden";
     input.value = "";
     output.innerHTML = "";
-    status.textContent = "";
+    resultCount.textContent = "";
     if (opener) opener.focus();
     searchVisible = false;
   }
@@ -220,7 +220,7 @@ function executeQuery(term) {
     resultsHTML = "";
     hasResults = false;
   }
-  status.textContent = !words.length ? "" : hasResults ? results.length + (results.length == 1 ? " result" : " results") : "Nothing found for \u201c" + term.trim() + "\u201d";
+  resultCount.textContent = !words.length ? "" : hasResults ? results.length + (results.length == 1 ? " result" : " results") : "Nothing found for \u201c" + term.trim() + "\u201d";
 
   output.innerHTML = resultsHTML;
   if (results.length > 0 && output.firstChild) {

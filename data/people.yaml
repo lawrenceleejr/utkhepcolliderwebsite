@@ -60,7 +60,7 @@
 - {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: olivia-clark.jpg}
 
 # --- alumni ---
-- {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", advisors: ["Holmes", "Lee"], now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}
+- {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", advisors: ["Holmes", "Lee"], now: "Staff in the accelerator division at Fermilab", photo: daisy-kalra.jpg}
 - {name: "Daniel Ally", group: alumni, role: "PhD, 2026", advisors: ["Holmes"], photo: daniel-ally.jpg}
 - {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], now: "Physics postbacc at Princeton", photo: micah-hillman.jpg}
 - {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", advisors: ["Lee"], now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}

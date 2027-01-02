@@ -1,6 +1,6 @@
 ---
 title: "UTK High Energy Colliders"
-headline: "High Energy Colliders at Tennessee"
+headline: "HEP Colliders and Accelerators at UTK"
 hero: "img/maia-photon-shower.jpg"
 hero_caption: "Simulated 62 GeV photon in the MAIA muon collider detector"
 ---

@@ -43,7 +43,7 @@
 # --- graduate ---
 - {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg, focus: "100% 50%"}
 - {name: "Adam Vendrasco", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: adam-vendrasco.jpg}
-- {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
+- {name: "Nimmitha Karunarathna", group: graduate, role: "PhD, 2026", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
 - {name: "Johnny Lawless", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: johnny-lawless.jpg}
 - {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: alaa-adel-abdelhamid.jpg}
 - {name: "Rithika Ganesan", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: rithika-ganesan.jpg}
@@ -51,7 +51,7 @@
 - {name: "Colby Thompson", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: colby-thompson.jpg}
 - {name: "Shivam Kakkar", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
-- {name: "Trent Thompson", group: graduate, role: "Graduate student", photo: trent-thompson.jpg}
+- {name: "Trent Thompson", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: trent-thompson.jpg}
 
 # --- undergraduate ---
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: allie-dabney.jpg}
@@ -65,7 +65,7 @@
 - {name: "Daniel Ally", group: alumni, role: "PhD, 2026", advisors: ["Holmes"], photo: daniel-ally.jpg}
 - {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], now: "Physics postbacc at Princeton", photo: micah-hillman.jpg}
 - {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", advisors: ["Lee"], now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
-- {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes"], photo: devlin-jenkins.jpg}
+- {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes"], now: "Upper School Lab Coordinator at Webb School of Knoxville", photo: devlin-jenkins.jpg}
 - {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], photo: dylan-stewart.jpg}
 - {name: "Jordan Ashley", group: alumni, role: "Undergraduate", advisors: ["Holmes"], photo: jordan-ashley.jpg}
 - {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", advisors: ["Holmes", "Lee"], now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}

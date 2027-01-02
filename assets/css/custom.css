@@ -171,7 +171,7 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 .search-status:empty { display: none; }
 .main-menu .logo { height: 3.5rem; width: auto; max-width: none; max-height: none; margin-right: 0.5rem; }
 /* The full site name always shows. It wraps to two lines where space is short, and the menu button stays until the whole menu fits. */
-@media (max-width: 399.98px), (min-width: 1024px) and (max-width: 1139.98px) { .main-menu > a.truncate { white-space: normal; line-height: 1.2; text-wrap: balance; } }
+@media (max-width: 439.98px), (min-width: 1024px) and (max-width: 1139.98px) { .main-menu > a.truncate { white-space: normal; line-height: 1.2; text-wrap: balance; } }
 @media (max-width: 1023.98px) { .main-menu .md\:flex { display: none; } .main-menu .md\:hidden { display: flex; } }
 @media (min-width: 1024px) and (max-width: 1139.98px) { .main-menu > a.truncate { flex-shrink: 0; width: 8rem; } .main-menu .md\:flex nav { column-gap: 0.8rem; } }
 
@@ -284,7 +284,7 @@ figure.photo.narrow { max-width: 30rem; }
 @media (max-width: 639.98px) {
   :root { --t-small: 0.875rem; --t-lead: 1.125rem; --t-h3: 1.0625rem; --t-h2: 1.3125rem; }
   #main-content h1 { font-size: 1.625rem; }
-  #main-content .prose, .faculty .blurb, .program-list p, .story p, .honors, .news-layout .honors, .news a, .pubs li { font-size: 1rem; }
+  #main-content .prose, .faculty .blurb, .program-list p, .story p, .honors, .news-layout .honors, .news li, .pubs li { font-size: 1rem; }
   #main-content .prose h2 { margin-top: 2rem; }
   #main-content .hero h1 { font-size: 2rem; }
   .hero-caption { position: static; background: none; padding: 0 1.5rem 0.75rem; }

@@ -28,7 +28,7 @@ When someone asks for a lasting change in style, add it here.
 - Newest first, always.
 - Every item is the same size. A big moment gets warmer words and some emojis, not a bigger box.
 - Write "congrats", not "congratulations".
-- Use numbers when they tell the story: "9 members attended, 3 plenaries, 2 parallel talks, 4 posters".
+- Use numbers when they tell the story: "9 UTK attendees, 3 plenaries, 2 parallel talks, 4 posters".
 - For someone finishing a PhD, say they "defended their dissertation" (or his or her, if you know), with party emojis.
 - When someone leaves, say where they went only if the group has said it is fine to share.
 - Jokes are welcome when the physics invites them, as in "Higgs boson spookiness!"
@@ -37,7 +37,7 @@ Good examples:
 
 > Larry named Cottrell Scholar
 >
-> USMCC2026 meeting co-chaired by Larry: 9 members attended, 3 plenaries, 2 parallel talks, 4 posters
+> USMCC2026 meeting co-chaired by Larry: 9 UTK attendees, 3 plenaries, 2 parallel talks, 4 posters
 >
 > Huge congrats to Dr. Daniel Ally, who defended his dissertation! 🎉🥳🎊
 
@@ -72,6 +72,7 @@ Good examples:
 ## Pages
 
 - **Research:** short paragraphs on one page, with no separate page for each topic. The MAIA 3D viewer is at the top of this page.
+- **Publications:** sections by topic, with "Potpourri" last for papers outside our usual physics, like education and outreach.
 - **Outreach:** describe past projects in the past tense. Keep photos small, with no captions.
 - **Resources:** keep the tips for success easy to find.
 - **Home:** the big headline is "HEP Colliders and Accelerators at UTK". The group's name everywhere else is still "UTK High Energy Colliders". The short lists are titled "Recent honors" and "Our alumni went on to". The sponsor logos are titled "Support from".

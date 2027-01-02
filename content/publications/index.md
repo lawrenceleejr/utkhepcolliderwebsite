@@ -33,3 +33,7 @@ These are papers to which group members made major, direct contributions. As mem
 ## Jets, entanglement, and machine learning
 
 {{< publications "collider-phenomenology" >}}
+
+## Potpourri
+
+{{< publications "potpourri" >}}

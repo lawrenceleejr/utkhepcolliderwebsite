@@ -3,7 +3,7 @@ title: "Johnny Lawless won one of the first CMS Breakthrough Prize PhD Awards"
 date: 2026-10-01
 people: ["Johnny Lawless"]
 honors:
-  - {who: "Johnny Lawless", prize: "CMS Breakthrough Prize PhD Award"}
+  - {who: "Johnny Lawless", year: 2027, prize: "CMS Breakthrough Prize PhD Award"}
 feature: true
 lead: true
 sources:

@@ -3,7 +3,7 @@ title: "Colby Thompson won a DOE graduate research award"
 date: 2026-10-27
 people: ["Colby Thompson"]
 honors:
-  - {who: "Colby Thompson", prize: "DOE Office of Science Graduate Student Research award"}
+  - {who: "Colby Thompson", year: 2027, prize: "DOE Office of Science Graduate Student Research award"}
   - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 feature: true
 sources:

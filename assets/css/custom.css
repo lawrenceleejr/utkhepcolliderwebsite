@@ -153,6 +153,8 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 .no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-700)); }
 
 .main-menu .logo { height: 3.5rem; width: auto; max-width: none; max-height: none; margin-right: 0.5rem; }
+/* The site name wraps to two lines on narrow phones, so it is never cut off */
+@media (max-width: 399.98px) { .main-menu > a.truncate { white-space: normal; line-height: 1.2; text-wrap: balance; } }
 
 /* News items: portraits first */
 .faces { display: grid; gap: 2px; }

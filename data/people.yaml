@@ -48,7 +48,7 @@
 - {name: "Rithika Ganesan", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: rithika-ganesan.jpg}
 - {name: "Caroline Riggall", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: caroline-riggall.jpg, focus: "24% 50%"}
 - {name: "Colby Thompson", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: colby-thompson.jpg}
-- {name: "Shivam", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
+- {name: "Shivam Kakkar", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
 - {name: "Jesse Harris", group: graduate, role: "Graduate student", advisors: ["Spanier"], photo: jesse-harris.jpg}
 

@@ -162,8 +162,8 @@ function buildIndex() {
       ],
     };
     data.forEach(function (item) {
-      item.plainTitle = plain(item.title);
-      item.all = plain([item.title, item.section, item.summary, item.content].join(" "));
+      item.plainTitle = plain([item.title, item.alias].join(" ").trim());
+      item.all = plain([item.title, item.alias, item.section, item.summary, item.content].join(" "));
     });
     fuse = new Fuse(data, options);
     indexed = true;

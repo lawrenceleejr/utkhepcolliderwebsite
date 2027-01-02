@@ -13,7 +13,7 @@
   {{- $name := .name -}}
   {{- range hugo.Data.news }}{{ range where (default slice .honors) "who" $name }}{{ $prizes = $prizes | append .prize }}{{ end }}{{ end -}}
   {{- $group := "" }}{{ with .advisors }}{{ $group = printf ", %s %s" (delimit . ", " " and ") (cond (gt (len .) 1) "Groups" "Group") }}{{ end -}}
-  {{- $index = $index | append (dict "title" .name "section" "People" "summary" (print .role $group) "content" (delimit (slice (cond (eq .name "Lawrence Lee") "Larry Lee" "") .blurb .now (delimit $prizes " ")) " ") "permalink" (print $people "#" (anchorize .name))) -}}
+  {{- $index = $index | append (dict "title" .name "alias" (cond (eq .name "Lawrence Lee") "Larry Lee" "") "section" "People" "summary" (print .role $group) "content" (delimit (slice .blurb .now (delimit $prizes " ")) " ") "permalink" (print $people "#" (anchorize .name))) -}}
 {{- end -}}
 {{- $research := site.GetPage "/research" -}}
 {{- range $research.Params.groups }}{{ $g := .name }}{{ range .topics -}}

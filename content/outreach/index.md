@@ -16,23 +16,39 @@ showBreadcrumbs: false
 
 ## Cosmic Rayn
 
-[Cosmic Rayn](https://cosmicrayn.utk.edu) is an exhibit we built with Prof. David Matthews and Interior Architecture students at UTK. You walk into a room full of mist, and every time a cosmic ray passes through you see a flash and hear a sound.
+[Cosmic Rayn](https://cosmicrayn.utk.edu) is an exhibit we built with Prof. David Matthews and Interior Architecture students at UTK. Inside a glowing tent there's a chamber of mist, and when a cosmic ray passes through it you can see its trail, along with flashes of light and sound.
+
+{{< photo-row >}}
+- {src: "img/cosmic-rayn-tent.jpg", alt: "A white domed tent lit in purple and green, with brightly colored plastic panels and a visitor standing inside.", caption: "The exhibit"}
+- {src: "img/cosmic-rayn-chamber.jpg", alt: "An orange and green transparent case on a metal table, with the Cosmic Rayn name projected on the screen behind it.", caption: "The chamber and its case"}
+- {src: "img/cosmic-rayn-mist.jpg", alt: "A visitor in green light looking down at mist glowing on a table.", caption: "Watching for cosmic rays"}
+- {src: "img/cosmic-rayn-projections.jpg", alt: "Pictures of the Earth projected on the inside of the tent, above an orange sign and the chamber.", caption: "Projections inside the tent"}
+{{< /photo-row >}}
 
 ## Particle physics alumni reunion
 
-[σμμ](https://hepalumni.muoncollider.us) was a reunion for people who have left particle physics for industry. It was held at Stanford on December 13, 2026, the first night of the [US Muon Collider Collaboration meeting](https://indico.muoncollider.us/event/66/), with a cocktail hour, a talk by Michael Peskin on the physics case for a 10 TeV muon collider, and a research fair. Lawrence Lee was one of the organizers. There are [photos from the week](https://photos.app.goo.gl/Gqres2vHwk2REbSU7).
+[σμμ](https://hepalumni.muoncollider.us) was a reunion for people who have left particle physics for industry. It was held at Stanford on December 13, 2026, the first night of the [US Muon Collider Collaboration meeting](https://indico.muoncollider.us/event/66/), with a cocktail hour, a talk by Michael Peskin on the physics case for a 10 TeV muon collider, and a research fair. Lawrence Lee was one of the organizers. There are more photos [on Instagram](https://www.instagram.com/p/Dg63Ri1mPUF/) and in the [album from the week](https://photos.app.goo.gl/Gqres2vHwk2REbSU7).
+
+{{< photo-row >}}
+- {src: "img/alumni-reunion-talk.jpg", alt: "A speaker in front of a large screen and rows of people at long tables, under a big round ceiling light.", caption: "The physics talk"}
+- {src: "img/alumni-reunion-posters.jpg", alt: "A person in a brown jacket explaining a poster to two others.", caption: "The research fair"}
+- {src: "img/alumni-reunion-vr.jpg", alt: "A person holding a virtual reality headset up to their eyes, next to a laptop.", caption: "Trying the VR headset"}
+- {src: "img/alumni-reunion-group.jpg", alt: "Six people with name tags posing with their arms around each other.", caption: "Catching up"}
+{{< /photo-row >}}
+
+<p class="small muted">Photos by Lawrence Lee and Caroline Riggall, from the US Muon Collider Collaboration's Instagram.</p>
 
 ## Detector renderings
 
-We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/).
+We make 3D renderings of collider experiments in Blender and Unreal Engine. Lawrence Lee and Charles Bell, who was an undergraduate at the time, made the ones for the muon collider cover story in [*Science* in March 2024](https://physics.utk.edu/the-art-of-muon-collisions/). You can also explore the MAIA muon collider detector in 3D in your browser at [maia.muoncollider.us](https://maia.muoncollider.us/).
 
 ## In Particular
 
-[In Particular](https://inparticular.web.cern.ch/) is a podcast about particle physics that Tova Holmes hosted and Lawrence Lee produced in 2015 and 2016. Here's what [*The Guardian*](https://www.theguardian.com/science/life-and-physics/2015/jun/09/in-particular-hopes-and-dreams) wrote about it.
+[In Particular](https://inparticular.web.cern.ch/) was a podcast about particle physics, recorded at CERN in 2015 and 2016. Tova Holmes co-hosted it with Laura Jeanty, and Lawrence Lee produced it. It was featured in [*The Guardian*](https://www.theguardian.com/science/life-and-physics/2015/jun/09/in-particular-hopes-and-dreams) and in [CERN's news](https://cds.cern.ch/record/2035099).
 
 ## DOCENT
 
-[DOCENT](https://github.com/lawrenceleejr/DOCENT) is open-source software for keeping track of a group's outreach so that it's easy to report in grant applications.
+[DOCENT](https://github.com/lawrenceleejr/DOCENT) is open-source software that helps a science community make sure its outreach covers everyone it should. People log their events, and a map shows which schools and other places have had a visit and which haven't.
 
 ## In the press
 

@@ -280,6 +280,14 @@
   honors:
     - {who: "Tova Holmes", prize: "Cottrell Scholar Award"}
 
+- date: "2023-10-23"
+  text: "Quantum Canvases: a week of physics, arts, and humanities events organized by Larry Lee, with CERN and the UT Humanities Center"
+  url: "https://artsci.utk.edu/denbocenter/quantum-canvases/"
+  people: ["Lawrence Lee"]
+  # Event poster, from the Humanities Center story linked above
+  image: "img/quantum-canvases-poster.jpg"
+  image_alt: "Quantum Canvases poster with a large pixelated blue eye and particle tracks for lashes."
+
 - date: "2023-05-16"
   text: "Honors Day awards for Charles Bell and Taylor Sussmane (both Lee Group)"
   url: "https://physics.utk.edu/honors-day-2023/"
@@ -301,6 +309,13 @@
   people: ["Jesse Farr"]
   plot: "img/papers/track-trigger.png"
   image_alt: "Five efficiency curves against scalar mass. The efficiency is highest when the trigger keeps tracks down to 0.5 GeV and close to zero at 10 GeV."
+
+- date: "2022-07-06"
+  text: "The Higgs turns 10! *Particle Fever* screening at Central Cinema, organized by Larry Lee"
+  url: "https://www.ornl.gov/news/celebrate-higgs-discovery-anniversary-free-screening-particle-fever-central-cinema/"
+  people: ["Lawrence Lee"]
+  image: "img/higgs-four-muon-event.jpg"
+  image_alt: "CMS event display with four red muon tracks leaving the center of the detector."
 
 - date: "2022-06-01"
   text: "LHC Run 3 collisions begin"

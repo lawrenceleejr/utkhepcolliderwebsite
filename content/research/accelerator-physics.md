@@ -11,4 +11,4 @@ Squeezing the beam is called cooling. The muons pass through an absorber and los
 
 A muon collider also needs a very intense proton beam to make the muons. At Oak Ridge's Spallation Neutron Source, we model [intra-beam stripping](https://inspirehep.net/literature/3119390), which causes beam loss and limits the beam power. We do this with normalizing flows trained on beam simulations.
 
-Students can get into accelerator physics through [μCATALYST](https://arxiv.org/abs/2612.08521), a summer program of the US Muon Collider Collaboration. In 2026 it sent nine students to five national labs, and Caroline Riggall and Olivia Clark from our group were two of them. Lawrence Lee was the lead organizer.
+Students can get into accelerator physics through [μCATALYST](https://arxiv.org/abs/2612.08521), a summer program of the US Muon Collider Collaboration. In 2026 it sent nine students to five national labs, and Caroline Riggall and Olivia Clark from our group were two of them. Lawrence Lee co-led the program and edited its report.

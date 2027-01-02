@@ -5,6 +5,24 @@ description: "Guides and links for students in the UTK collider physics group."
 ---
 Useful links, and guides we've written for students in the group.
 
+<div class="featured-guide">
+
+## [Tips for success](/resources/tips-for-success/)
+
+New to the group? Start here. This is our advice on the parts of research that nobody teaches you in class.
+
+- [Get good at email](/resources/tips-for-success/#get-good-at-email)
+- [Use a to-do list](/resources/tips-for-success/#use-a-to-do-list)
+- [Keep learning](/resources/tips-for-success/#make-sure-youre-always-learning)
+- [Give good talks](/resources/tips-for-success/#get-good-at-giving-talks)
+- [Take useful notes](/resources/tips-for-success/#take-useful-notes)
+- [CMS tips](/resources/tips-for-success/#cms-tips)
+- [Computing tips](/resources/tips-for-success/#computing-tips)
+
+[Read all the tips](/resources/tips-for-success/)
+
+</div>
+
 ## Quick links
 
 - [Topical reviews from the Particle Data Group](https://pdg.lbl.gov/2020/reviews/contents_sports.html)

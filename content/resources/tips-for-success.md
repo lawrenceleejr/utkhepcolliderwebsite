@@ -1,7 +1,7 @@
 ---
 title: "Tips for success"
 summary: "Advice from the faculty on email, meetings, notes, talks, and computing."
-weight: 30
+weight: 1
 showTableOfContents: true
 ---
 Some of these opinions aren't shared by all, so endorsing PIs have signed lines with their initials (TH for Tova Holmes, LL for Lawrence Lee). But some we just haven't gotten around to endorsing yet.

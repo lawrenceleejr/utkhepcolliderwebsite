@@ -19,14 +19,14 @@
 - date: "2026-12-16"
   text: "USMCC2026 meeting co-chaired by Larry Lee: 9 members, 3 plenaries, 2 parallel talks, 4 posters"
   url: "https://indico.muoncollider.us/event/66/"
-  people: ["Lawrence Lee", "Caroline Riggall", "John Dervan"]
+  people: ["Lawrence Lee", "Caroline Riggall", "John (JP) Dervan"]
   image: "img/usmcc2026-group.jpg"
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
 
 - date: "2026-12-05"
-  text: "Summer with μCATALYST for Caroline Riggall and Olivia Clark (both Lee Group)"
+  text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry Lee"
   url: "https://arxiv.org/abs/2612.08521"
-  people: ["Caroline Riggall", "Olivia Clark"]
+  people: ["Caroline Riggall", "Olivia Clark", "Lawrence Lee"]
 
 - date: "2026-12-13"
   text: "Particle physics alumni reunion at Stanford"
@@ -79,9 +79,16 @@
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 
 - date: "2026-10-09"
-  text: "Report out from Tova Holmes's workshop on AI for muon collider design"
+  text: "Report out from Tova Holmes's AI for muon colliders workshop, co-authored by speakers Larry Lee and JP Dervan (Holmes and Lee Groups)"
   url: "https://arxiv.org/abs/2610.14303"
-  people: ["Tova Holmes"]
+  people: ["Tova Holmes", "Lawrence Lee", "John (JP) Dervan"]
+
+- date: "2026-09-21"
+  text: "Annual Reviews article on hard-to-find supersymmetry from Laura Jeanty and Larry Lee"
+  url: "https://doi.org/10.1146/annurev-nucl-100824-021701"
+  people: ["Lawrence Lee"]
+  plot: "img/papers/susy-review.png"
+  image_alt: "Excluded cross section against acceptance times efficiency for a range of LHC searches. Two curves mark the best limit possible with 36 and 139 inverse femtobarns."
 
 - date: "2026-09-09"
   text: "Summer at Brookhaven for Allie Dabney (Lee Group)"
@@ -104,6 +111,14 @@
   people: ["Brandi Skipworth"]
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
+
+- date: "2026-06-29"
+  text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
+  url: "https://cms.cern/news/end-run-3"
+  people: ["Andrés G. Delannoy"]
+  # Photo: A. Delannoy/CERN, CMS-PHO-COLLAB-2026-013-14
+  image: "img/run3-finishers.jpg"
+  image_alt: "People in the CMS control room seen from behind, in matching shirts that say LHC Run3 Finisher."
 
 - date: "2026-05-12"
   text: "First place at the undergraduate research symposium for Jullian Watts (Holmes Group)"
@@ -172,6 +187,13 @@
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
+- date: "2025-04-15"
+  text: "CMS heavy charged particle search in JHEP, with Larry Lee, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
+  url: "https://arxiv.org/abs/2410.09164"
+  people: ["Lawrence Lee", "Emery Nibigira", "Colby Thompson", "Adam Vendrasco"]
+  plot: "img/papers/hscp-ionization.png"
+  image_alt: "Ionization against momentum. Simulated heavy particles form bands well above the small gray patch of data near 3 MeV per centimeter."
+
 - date: "2025-04-05"
   text: "Breakthrough Prize for the LHC experiments, us included"
   url: "https://breakthroughprize.org/Laureates/1/L3994"
@@ -198,11 +220,19 @@
     - {who: "Emery Nibigira", prize: "LPC Distinguished Researcher"}
 
 - date: "2024-11-26"
-  text: "CPAD poster prize for Adam Vendrasco (Lee Group)"
+  text: "CPAD poster design honorable mention for Adam Vendrasco (Lee Group)"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Adam Vendrasco"]
   honors:
-    - {who: "Adam Vendrasco", prize: "Poster prize, CPAD workshop"}
+    - {who: "Adam Vendrasco", prize: "Honorable mention for poster design, CPAD workshop"}
+
+- date: "2024-11-22"
+  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Tova Holmes and Larry Lee on the organizing committee"
+  url: "https://physics.utk.edu/the-particle-detectorists/"
+  people: ["Tova Holmes", "Lawrence Lee"]
+  # Photo: UT Department of Physics and Astronomy, from the story linked above
+  image: "img/cpad2024-group.jpg"
+  image_alt: "A large crowd of CPAD 2024 attendees in front of Ayres Hall on the UT campus."
 
 - date: "2024-06-27"
   text: "NSF GRFP for Charles Bell (Lee Group), off to Michigan!"
@@ -234,6 +264,14 @@
   honors:
     - {who: "Charles Bell", prize: "Cover of Science"}
     - {who: "Lawrence Lee", prize: "Cover of Science"}
+
+- date: "2024-03-29"
+  text: "Aspen Winter Conference on the future of high energy physics, co-organized by Larry Lee"
+  url: "https://cerncourier.com/a/a-new-generation-a-new-vision/"
+  people: ["Lawrence Lee"]
+  # Photo: Aspen Winter Conference, from the CERN Courier story linked above
+  image: "img/aspen2024-group.jpg"
+  image_alt: "Conference attendees in winter coats posing in the snow in front of aspen trees."
 
 - date: "2024-03-01"
   text: "Tova Holmes named Cottrell Scholar"

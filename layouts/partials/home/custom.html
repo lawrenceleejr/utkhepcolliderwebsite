@@ -47,7 +47,7 @@
   {{ with resources.Get "img/banners/publications.jpg" }}{{ partial "scene.html" (dict "image" . "widths" (slice 1000 2000) "sizes" "100vw" "quality" 60 "loading" "lazy") }}{{ end }}
   <div class="glass">
     <div class="section-head"><h2 class="section-title">Research</h2></div>
-    {{ partial "programs.html" (dict "viewer" false) }}
+    {{ partial "programs.html" (dict "page" false) }}
   </div>
 </section>
 

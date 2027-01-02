@@ -29,10 +29,6 @@
   image: "img/usmcc2026-group.jpg"
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
 
-- date: "2026-12-10"
-  text: "Huge congrats to Dr. Daniel Ally, who defended his dissertation! 🎉🥳🎊"
-  people: ["Daniel Ally"]
-
 - date: "2026-12-05"
   text: "μCATALYST summer for Caroline Riggall and Olivia Clark, program co-led and report edited by Larry"
   url: "https://arxiv.org/abs/2612.08521"
@@ -109,6 +105,11 @@
   text: "Summer at Brookhaven for Allie Dabney"
   url: "https://physics.utk.edu/a-suli-summer-for-physics-undergraduates/"
   people: ["Allie Dabney"]
+
+- date: "2026-08-20"
+  # Only the month is known.
+  text: "Huge congrats to Dr. Daniel Ally, who defended his dissertation! 🎉🥳🎊"
+  people: ["Daniel Ally"]
 
 - date: "2026-08-15"
   text: "Micah Hillman off to a Princeton postbacc"

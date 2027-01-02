@@ -9,8 +9,8 @@
       {{ range $news }}
         {{ $y := (time.AsTime .date).Format "2006" }}
         {{ if ne $y $year }}<h2 class="section-title num">{{ $y }}</h2>{{ $year = $y }}{{ end }}
-        <article class="story">
-          <div>{{ partial "story-image.html" (dict "item" . "size" 240) }}</div>
+        <article class="story{{ if .big }} story-big{{ end }}">
+          <div>{{ partial "story-image.html" (dict "item" . "size" (cond (.big | default false) 480 240)) }}</div>
           <p>{{ partial "news-line.html" . }} <span class="small muted">{{ partial "news-date.html" (dict "item" . "format" "January") }}</span></p>
         </article>
       {{ end }}

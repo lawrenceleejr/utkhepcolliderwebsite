@@ -1,7 +1,7 @@
 {{/* Prizes a person has won, from the `honors` lists in data/news.yaml. Context: name */}}
 {{ $name := . }}{{ $items := slice }}
 {{ range $item := sort hugo.Data.news "date" "desc" }}
-  {{ range where (default slice $item.honors) "who" $name }}{{ $items = $items | append (dict "prize" .prize "url" $item.url "year" (string (default ((time.AsTime $item.date).Format "2006") .year))) }}{{ end }}
+  {{ range where (default slice $item.honors) "who" $name }}{{ $items = $items | append (dict "prize" .prize "url" (default $item.url .url) "year" (string (default ((time.AsTime $item.date).Format "2006") .year))) }}{{ end }}
 {{ end }}
 {{ $years := slice }}{{ range $items }}{{ $years = $years | append .year }}{{ end }}
 {{ $sorted := slice }}{{ range sort (uniq $years) "value" "desc" }}{{ range where $items "year" . }}{{ $sorted = $sorted | append . }}{{ end }}{{ end }}

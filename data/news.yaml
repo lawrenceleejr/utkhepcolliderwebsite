@@ -4,8 +4,9 @@
 # url:     optional. An outside page about it. Check https://physics.utk.edu for a department story first.
 # people:  optional. Adds their portraits. Names exactly as in data/people.yaml.
 # honors:  optional. One line per prize, for the honors list and the People page. Add `alum: true` if they had
-#          already left the group, and `year: 2027` if the award is for a different year than `date`.
+#          already left the group, `year: 2027` if the award is for a different year than `date`, and `url` if it has its own page.
 # image:   optional. A photo in assets/img/ to use instead of portraits, with image_alt.
+# big:     optional. `big: true` shows the item larger on the News page.
 # credit:  optional. Who took the photo, as it should read in the credits at the end of the News page.
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
 # The five newest items are the ones with pictures at the top of the home page.
@@ -23,6 +24,11 @@
   people: ["Lawrence Lee", "Caroline Riggall", "John (JP) Dervan"]
   image: "img/usmcc2026-group.jpg"
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
+
+- date: "2026-12-10"
+  text: "Huge congratulations to Dr. Daniel Ally (Holmes Group) on finishing the PhD!"
+  people: ["Daniel Ally"]
+  big: true
 
 - date: "2026-12-05"
   text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry Lee"
@@ -135,6 +141,13 @@
   honors:
     - {who: "Dylan Stewart", prize: "UT Physics Honors Day undergraduate award"}
 
+- date: "2026-03-30"
+  text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry Lee"
+  url: "https://arxiv.org/abs/2603.28868"
+  people: ["Johnny Lawless", "Caroline Riggall", "Lawrence Lee"]
+  plot: "img/papers/higgs-nonlocality.png"
+  image_alt: "How strongly a future experiment could rule out slower-than-light and faster-than-light influences between the two tau leptons, falling as the assumed speed goes up."
+
 - date: "2026-03-19"
   text: "ColliderScope at Willie Nelson's Luck Reunion"
   url: "https://colliderscope.web.cern.ch/"
@@ -157,12 +170,42 @@
   honors:
     - {who: "Caroline Riggall", prize: "Mel Month Scholarship, US Particle Accelerator School"}
 
+- date: "2025-12-16"
+  text: "Cosmic Rayn, our walk-in cosmic ray exhibit, built with UT interior architecture students"
+  url: "https://archdesign.utk.edu/news/cosmic-collaboration-students-join-forces-to-bring-the-invisible-to-life/"
+  people: ["Lawrence Lee"]
+  image: "img/cosmic-rayn-tent.jpg"
+  image_alt: "The glowing Cosmic Rayn tent."
+
 - date: "2025-11-24"
   text: "Tova Holmes named Haslam Family Professor"
   url: "https://physics.utk.edu/first-haslam-family-professorships-for-physics/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Haslam Family Professorship"}
+
+- date: "2025-08-29"
+  text: "We hosted Vertex 2025! Stefan Spanier on the organizing committee, with help from Jesse Harris (Spanier Group)"
+  url: "https://physics.utk.edu/vertex-2025-comes-to-rocky-top/"
+  people: ["Stefan Spanier", "Jesse Harris"]
+  credit: "UT Physics and Astronomy (Vertex 2025)"
+  image: "img/vertex2025-group.jpg"
+  image_alt: "Vertex 2025 attendees in front of a brick building on the UT campus."
+
+- date: "2025-07-09"
+  text: "UT Alumni Association Outstanding Teacher Award for Larry Lee"
+  url: "https://our.tennessee.edu/2025/ut-alumni-volunteer-leadership-simpson/"
+  people: ["Lawrence Lee", "Tova Holmes"]
+  image: "img/outstanding-teacher-2025.jpg"
+  image_alt: "Tova Holmes and Larry Lee at the awards dinner. Larry is holding the award and wearing an Outstanding Teacher ribbon."
+  honors:
+    - {who: "Lawrence Lee", prize: "UT Alumni Association Outstanding Teacher Award"}
+    - {who: "Lawrence Lee", prize: "UT Faculty Research Mentor Award", url: "https://physics.utk.edu/people/instructional-faculty/lee-lawrence/"}
+
+- date: "2025-06-24"
+  text: "Tova Holmes talks muon colliders on the BBC's *Science in Action*"
+  url: "https://physics.utk.edu/tova-holmes-featured-on-bbc-science-in-action/"
+  people: ["Tova Holmes"]
 
 - date: "2025-08-20"
   text: "USMCC2025 best poster for Rithika Ganesan (Holmes Group), honorable mention for Caroline Riggall (Lee Group)"
@@ -188,6 +231,13 @@
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
+- date: "2025-05-09"
+  text: "Jet fragmentation paper in Physics Letters B from Charles Bell, Johnny Lawless, Cordney Nash, Emery Nibigira, and Larry Lee (Lee Group)"
+  url: "https://arxiv.org/abs/2308.10951"
+  people: ["Charles Bell", "Johnny Lawless", "Cordney Nash", "Emery Nibigira", "Lawrence Lee"]
+  plot: "img/papers/jet-fragmentation.png"
+  image_alt: "Number of particles in a jet against jet momentum. Jets from three-jet events hold more particles than jets from Z pairs, and the gap widens with momentum."
+
 - date: "2025-04-15"
   text: "CMS heavy charged particle search in JHEP, with Larry Lee, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
   url: "https://arxiv.org/abs/2410.09164"
@@ -202,6 +252,16 @@
   image_alt: "Former CMS spokesperson Patty McBride holding the Breakthrough Prize trophy at the ceremony."
   credit: "Ana Jovanovic-Hacon (Breakthrough Prize)"
 
+- date: "2025-04-04"
+  text: "Arts and Sciences early career research award for Tova Holmes"
+  url: "https://physics.utk.edu/holmes-and-johnston-win-cas-honors/"
+  people: ["Tova Holmes"]
+  credit: "UT College of Arts and Sciences (Tova's research award)"
+  image: "img/cas-research-award-2025.jpg"
+  image_alt: "Steve Johnston and Tova Holmes holding their award plaques."
+  honors:
+    - {who: "Tova Holmes", prize: "Arts & Sciences Excellence in Research and Creative Achievement Award"}
+
 - date: "2025-02-19"
   text: "Tova Holmes named Sloan Research Fellow"
   url: "https://physics.utk.edu/tova-holmes-named-a-sloan-research-fellow/"
@@ -215,6 +275,13 @@
   people: ["Lawrence Lee"]
   honors:
     - {who: "Lawrence Lee", prize: "Cottrell Scholar Award"}
+
+- date: "2025-01-31"
+  text: "Meet MAIA, a detector concept for a 10 TeV muon collider, with Charles Bell (Lee Group), Micah Hillman, JP Dervan, and Alex Tuna (all Holmes and Lee Groups)"
+  url: "https://arxiv.org/abs/2502.00181"
+  people: ["Charles Bell", "Micah Hillman", "John (JP) Dervan", "Alexander Tuna", "Tova Holmes", "Lawrence Lee"]
+  plot: "img/papers/maia-detector.jpg"
+  image_alt: "Cutaway rendering of the MAIA detector, with the tracker at the center and the muon system on the outside."
 
 - date: "2025-01-01"
   text: "Emery Nibigira (Lee Group) named LPC Distinguished Researcher"
@@ -231,7 +298,7 @@
     - {who: "Adam Vendrasco", prize: "Honorable mention for poster design, CPAD workshop"}
 
 - date: "2024-11-22"
-  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Tova Holmes and Larry Lee on the organizing committee"
+  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Larry Lee as local chair and Tova Holmes on the organizing committee"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Tova Holmes", "Lawrence Lee"]
   credit: "UT Physics and Astronomy (CPAD)"
@@ -299,6 +366,7 @@
   honors:
     - {who: "Charles Bell", prize: "Douglas V. Roseberry Award"}
     - {who: "Taylor Sussmane", prize: "Robert Talley Award for Undergraduate Leadership"}
+    - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2023-04-28"
   text: "NSF CAREER Award for Larry Lee"
@@ -307,12 +375,30 @@
   honors:
     - {who: "Lawrence Lee", prize: "NSF CAREER Award"}
 
+- date: "2023-03-20"
+  text: "Arts and Sciences outreach teaching award for Larry Lee"
+  url: "https://physics.utk.edu/the-art-of-science/"
+  people: ["Lawrence Lee"]
+  honors:
+    - {who: "Lawrence Lee", year: 2022, prize: "Arts & Sciences Faculty Academic Outreach Teaching Award"}
+    - {who: "Lawrence Lee", year: 2022, prize: "Society of Physics Students Teacher of the Year", url: "https://news.utk.edu/2025/02/12/university-of-tennessee-physicist-named-cottrell-scholar/"}
+
 - date: "2023-02-03"
   text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova Holmes"
   url: "https://arxiv.org/abs/2211.05720"
   people: ["Jesse Farr"]
   plot: "img/papers/track-trigger.png"
   image_alt: "Five efficiency curves against scalar mass. The efficiency is highest when the trigger keeps tracks down to 0.5 GeV and close to zero at 10 GeV."
+
+- date: "2022-11-09"
+  text: "Best oral presentation for Jesse Harris (Spanier Group) at the National Society of Black Physicists conference"
+  url: "https://physics.utk.edu/explaining-physics-beyond-the-textbooks/"
+  people: ["Jesse Harris"]
+  credit: "National Society of Black Physicists (Jesse Harris)"
+  image: "img/nsbp-award-2022.jpg"
+  image_alt: "Jesse Harris laughing and holding an award envelope, between two officers of the society."
+  honors:
+    - {who: "Jesse Harris", prize: "Best oral presentation in nuclear and particle physics, National Society of Black Physicists"}
 
 - date: "2022-07-23"
   text: "ColliderScope at Snowmass, live from Seattle's Blue Moon Tavern"

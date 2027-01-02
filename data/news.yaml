@@ -220,11 +220,11 @@
     - {who: "Emery Nibigira", prize: "LPC Distinguished Researcher"}
 
 - date: "2024-11-26"
-  text: "CPAD poster prize for Adam Vendrasco (Lee Group)"
+  text: "CPAD poster design honorable mention for Adam Vendrasco (Lee Group)"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Adam Vendrasco"]
   honors:
-    - {who: "Adam Vendrasco", prize: "Poster prize, CPAD workshop"}
+    - {who: "Adam Vendrasco", prize: "Honorable mention for poster design, CPAD workshop"}
 
 - date: "2024-11-22"
   text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Tova Holmes and Larry Lee on the organizing committee"

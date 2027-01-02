@@ -1,0 +1,15 @@
+{{/* Stops the build on typos in data/ that would otherwise silently drop something from a page. */}}
+{{ $names := slice }}
+{{ $groups := slice "faculty" "postdoc" "graduate" "undergraduate" "alumni" }}
+{{ range hugo.Data.people }}
+  {{ $names = $names | append .name }}
+  {{ if not (in $groups .group) }}{{ errorf "data/people.yaml: %s has group %q, which isn't one of %v" .name .group $groups }}{{ end }}
+{{ end }}
+{{ range $item := hugo.Data.news }}
+  {{ range .honors }}{{ if not (in $names .who) }}{{ errorf "data/news.yaml: %q (%s) is not in data/people.yaml" .who $item.date }}{{ end }}{{ end }}
+{{ end }}
+{{ $page := (site.GetPage "/publications").RawContent }}
+{{ range $paper := hugo.Data.publications }}
+  {{ if not (or .arxiv .inspire) }}{{ errorf "data/publications.yaml: %q needs arxiv or inspire" .title }}{{ end }}
+  {{ range .area }}{{ if not (in $page (printf "publications %q" .)) }}{{ errorf "data/publications.yaml: %q has area %q, which has no section in content/publications" $paper.title . }}{{ end }}{{ end }}
+{{ end }}

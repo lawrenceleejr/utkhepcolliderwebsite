@@ -1,2 +1,3 @@
 {{/* The text of a news item, linked to its outside page if it has one. Context: an item from data/news.yaml */}}
-{{- with .url }}<a class="news-link" href="{{ . }}">{{ $.text | markdownify }}</a>{{ else }}{{ .text | markdownify }}{{ end -}}
+{{- $text := partial "smart.html" .text | markdownify | replaceRE `\bco-[a-z]+` `<span class="nowrap">$0</span>` | safeHTML -}}
+{{- with .url }}<a class="news-link" href="{{ . }}">{{ $text }}</a>{{ else }}{{ $text }}{{ end -}}

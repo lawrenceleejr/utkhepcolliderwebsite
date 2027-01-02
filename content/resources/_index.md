@@ -3,13 +3,13 @@ title: "Resources"
 banner: "img/banners/resources.jpg"
 description: "Guides and links for students in the UTK High Energy Colliders group."
 ---
-Useful links, and guides we've written for students in the group.
+Useful links, and guides we've written for students in the group. Group meetings are on the [calendar](/events/).
 
 <div class="featured-guide">
 
-## [Tips for success](/resources/tips-for-success/)
+## [Start with our tips for success](/resources/tips-for-success/)
 
-New to the group? Start here. This is our advice on the parts of research that nobody teaches you in class.
+New to the group? This is our advice on the parts of research that nobody teaches you in class.
 
 - [Get good at email](/resources/tips-for-success/#get-good-at-email)
 - [Use a to-do list](/resources/tips-for-success/#use-a-to-do-list)
@@ -25,7 +25,7 @@ New to the group? Start here. This is our advice on the parts of research that n
 
 ## Quick links
 
-- [Topical reviews from the Particle Data Group](https://pdg.lbl.gov/2020/reviews/contents_sports.html)
+- [Topical reviews from the Particle Data Group](https://pdg.lbl.gov/2026/reviews/contents_sports.html)
 - [CERN ROOT tutorial](https://www.youtube.com/watch?v=LfSFGkkBT-k&list=PLJZI0Nq8pgrScd_mR_ruxXD7N8dxFZtXv) (video)
 - [ATLAS particle physics cheat sheets](https://atlas.cern/Resources/Cheat-sheets)
 - [Useful theses](https://codimd.web.cern.ch/s/imCO_KpXs#) (CERN login)

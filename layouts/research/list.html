@@ -2,4 +2,5 @@
   <h1 class="mt-5">{{ .Title }}</h1>
   <div class="prose dark:prose-invert max-w-full mt-4 mb-10 lead">{{ .Content }}</div>
   {{ partial "programs.html" (dict "viewer" true) }}
+  {{ with .Params.funding }}<p class="small muted credits">{{ . }}</p>{{ end }}
 {{ end }}

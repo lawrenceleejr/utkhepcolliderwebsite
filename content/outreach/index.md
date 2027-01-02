@@ -28,7 +28,7 @@ showBreadcrumbs: false
 
 ## Velma
 
-[Velma](https://archdesign.utk.edu/news/mobile-lab-f21/) (Vehicle for Engineering, Light, Mechanics, and Acoustics) was a trailer that David Matthews's Interior Architecture students turned into a mobile lab in fall 2021. Tova Holmes and Lawrence Lee advised on the physics. Sixth graders from Lenoir City built their own instruments in it, then watched the sound change the lights and the waves on an oscilloscope.
+[Velma](https://archdesign.utk.edu/news/mobile-lab-f21/) (Vehicle for Engineering, Light, Mechanics, and Acoustics) was a trailer that David Matthews's Interior Architecture students turned into a mobile lab in fall 2021. Tova Holmes and Lawrence Lee advised on the physics. Fifth and sixth graders from Lenoir City built their own instruments in it, then watched the sound change the lights and the waves on an oscilloscope.
 
 {{< photo-row >}}
 - {src: "img/velma-interior.jpg", alt: "Inside the trailer, with racks of metal and plastic tubes along both walls under blue and orange lights."}
@@ -39,7 +39,7 @@ showBreadcrumbs: false
 
 ## Particle physics alumni reunion
 
-[σμμ](https://hepalumni.muoncollider.us) was a reunion for people who have left particle physics for industry. It was held at Stanford on December 13, 2026, the first night of the [US Muon Collider Collaboration meeting](https://indico.muoncollider.us/event/66/), with a cocktail hour, a talk by Michael Peskin on the physics case for a 10 TeV muon collider, and a research fair. Lawrence Lee was one of the organizers. There are more photos [on Instagram](https://www.instagram.com/p/Dg63Ri1mPUF/) and in the [album from the week](https://photos.app.goo.gl/Gqres2vHwk2REbSU7).
+[σμμ](https://hepalumni.muoncollider.us) was a reunion for people who have left particle physics for industry. It was held at Stanford on December 13, 2026, the first night of the [US Muon Collider Collaboration meeting](https://indico.muoncollider.us/event/66/), with a cocktail hour, a talk by Michael Peskin on the physics case for a 10&nbsp;TeV muon collider, and a research fair. Lawrence Lee was one of the organizers. There are more photos [on Instagram](https://www.instagram.com/p/Dg63Ri1mPUF/) and in the [album from the week](https://photos.app.goo.gl/Gqres2vHwk2REbSU7).
 
 {{< photo-row >}}
 - {src: "img/alumni-reunion-talk.jpg", alt: "A speaker in front of a large screen and rows of people at long tables, under a big round ceiling light."}
@@ -47,7 +47,7 @@ showBreadcrumbs: false
 - {src: "img/alumni-reunion-vr.jpg", alt: "A person holding a virtual reality headset up to their eyes, next to a laptop."}
 {{< /photo-row >}}
 
-<p class="small muted">Photos by Lawrence Lee and Caroline Riggall, from the US Muon Collider Collaboration's Instagram.</p>
+<p class="small muted">Photos by Lawrence Lee and Caroline Riggall, from the US Muon Collider Collaboration’s Instagram.</p>
 
 ## Interactive media
 

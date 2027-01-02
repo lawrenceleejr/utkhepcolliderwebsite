@@ -1,6 +1,7 @@
 # Everyone on /people/, in display order.
 # group: faculty, postdoc, graduate, undergraduate, or alumni
-# photo: a file in assets/img/people/ (square works best); leave it out to show initials instead
+# photo: a file in assets/img/people/, square and at least 800 pixels wide if you can; leave it out to show initials instead
+# face:  optional, a closer crop in the same folder, for news items that show several people side by side
 # focus: optional, which part of an off-center photo to keep when it is cropped narrow ("24% 50%" is left of center)
 # advisors: whose group they are (or were) in, by last name: ["Holmes"], ["Lee"], ["Spanier"], or more than one
 # email: faculty and postdocs only. Do not list student emails.
@@ -46,7 +47,7 @@
 - {name: "Johnny Lawless", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: johnny-lawless.jpg}
 - {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: alaa-adel-abdelhamid.jpg}
 - {name: "Rithika Ganesan", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: rithika-ganesan.jpg}
-- {name: "Caroline Riggall", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: caroline-riggall.jpg, focus: "24% 50%"}
+- {name: "Caroline Riggall", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: caroline-riggall.jpg, face: caroline-riggall-face.jpg, focus: "24% 50%"}
 - {name: "Colby Thompson", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: colby-thompson.jpg}
 - {name: "Shivam Kakkar", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
@@ -72,7 +73,7 @@
 - {name: "Lacey Dishman", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at Boston University", photo: lacey-dishman.jpg}
 - {name: "Taylor Sussmane", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Wisconsin, Madison", photo: taylor-sussmane.jpg}
 - {name: "Alexander Tuna", group: alumni, role: "Postdoc, 2024", advisors: ["Holmes", "Lee"], now: "Computational data scientist and researcher at UCSD", photo: alexander-tuna.jpg}
-- {name: "Charles Bell", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Michigan", photo: charles-bell.jpg}
+- {name: "Charles Bell", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Michigan", photo: charles-bell.jpg, face: charles-bell-face.jpg}
 - {name: "Wesley Thompson", group: alumni, role: "Undergraduate, 2023", advisors: ["Holmes"], now: "Graduate student at University of New Mexico", photo: wesley-thompson.jpg}
 - {name: "Jesse Farr", group: alumni, role: "Undergraduate, 2022", advisors: ["Holmes"], now: "Graduate student at Yale University", photo: jesse-farr.jpg}
 - {name: "Philipp Wagenknecht", group: alumni, role: "Master's student, 2022", advisors: ["Lee"], now: "Technician at Brown University", photo: philipp-wagenknecht.jpg}

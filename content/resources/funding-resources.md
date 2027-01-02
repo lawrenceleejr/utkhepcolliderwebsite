@@ -17,11 +17,10 @@ The University of Arizona keeps [a much longer list](https://physics.arizona.edu
 ## Short-term funding
 
 - [DOE SCGSR](https://science.osti.gov/wdts/scgsr) funds students to spend 3-12 months working at a national lab. Particularly relevant for any work at Oak Ridge or Fermilab.
-- [UTK Student/Faculty Research Awards](https://gradschool.utk.edu/faculty-staff/studentfaculty-research-awards/) provide up to $5,000 for graduate research. They can pay for travel, but not for salary or computers.
+- [UTK Student/Faculty Research Awards](https://gradschool.utk.edu/costs-and-funding/graduate-fellowships/graduate-student-research-awards/) provide up to $5,000 for graduate research. They can pay for travel, but not for salary or computers.
 - Professional development and travel awards from the [UTK Graduate Student Senate](https://gss.utk.edu/) support conference travel and training, including online courses.
 
 ## More lists
 
 - [Costs and funding](https://gradschool.utk.edu/costs-and-funding/) at the UTK Graduate School
-- [Opportunities for graduate students in STEM](https://stemgradstudents.science.gov/)
 - [Scholarships for undergraduates](https://www.aps.org/programs/education/undergrad/students/scholarships.cfm) from the American Physical Society

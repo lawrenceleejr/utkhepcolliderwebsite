@@ -1,10 +1,11 @@
 {{- /* A row of small photos. The body is a YAML list of {src, alt, caption}; the caption is optional. Each photo links to a larger copy. */ -}}
 {{- $photos := .Inner | transform.Unmarshal (dict "format" "yaml") }}
 <div class="photo-row photo-row-{{ len $photos }}">
+  {{- $w := cond (gt (len $photos) 3) 480 720 }}
   {{- range $photos }}
   {{- with resources.Get .src }}{{ $.Scratch.Set "img" . }}{{ else }}{{ errorf "photo-row shortcode: no image at assets/%s (%s)" .src $.Position }}{{ end }}
   {{- $img := $.Scratch.Get "img" }}
-  {{- $small := $img.Fill "480x360 webp q82" }}{{ $large := $img.Resize (printf "%dx webp q82" (math.Min 1400 $img.Width | int)) }}
-  <figure><a href="{{ $large.RelPermalink }}"><img class="nozoom" src="{{ $small.RelPermalink }}" width="480" height="360" alt="{{ .alt }}" loading="lazy"></a>{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+  {{- $small := $img.Fill (printf "%dx%d webp q82" $w (div (mul $w 3) 4)) }}{{ $large := $img.Resize (printf "%dx webp q82" (math.Min 1400 $img.Width | int)) }}
+  <figure><a href="{{ $large.RelPermalink }}"><img class="nozoom" src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ partial "smart.html" .alt }}" loading="lazy"></a>{{ with .caption }}<figcaption>{{ partial "smart.html" . }}</figcaption>{{ end }}</figure>
   {{- end }}
 </div>

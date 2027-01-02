@@ -4,7 +4,7 @@
 {{ with resources.Get $file }}
   {{ $side := math.Min $.size (math.Min .Width .Height) | int }}
   {{ $img := .Fill (printf "%dx%d webp Center q82" $side $side) }}
-  <img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $side }}" height="{{ $side }}" alt="Portrait of {{ $.person.name }}" loading="{{ $.loading | default "lazy" }}"{{ with $.person.focus }} style="object-position: {{ . | safeCSS }}"{{ end }}>
+  <img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $side }}" height="{{ $side }}" alt="Portrait of {{ partial "smart.html" $.person.name }}" loading="{{ $.loading | default "lazy" }}"{{ with $.person.focus }} style="object-position: {{ . | safeCSS }}"{{ end }}>
 {{ else }}
   {{ errorf "%s: no photo at assets/%s" $.person.name $file }}
 {{ end }}

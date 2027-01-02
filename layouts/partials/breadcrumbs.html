@@ -1,0 +1,4 @@
+{{/* The pages above this one. The heading right below already says which page this is. */}}
+<nav class="crumbs label small" aria-label="Breadcrumb">
+  {{ range $i, $p := .Ancestors.Reverse }}{{ if not .IsHome }}{{ if gt $i 1 }} / {{ end }}<a class="quiet-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+</nav>

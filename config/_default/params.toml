@@ -7,8 +7,8 @@ enableCodeCopy = true
 enableStyledScrollbar = false
 disableImageZoom = true
 highlightCurrentMenuArea = true
-defaultSocialImage = "img/maia-photon-shower.jpg"
-logo = "img/utk-cms-logo.png"
+images = ["img/share.jpg"] # the picture shown when someone shares a link
+logo = "img/utk-cms-logo.webp"
 
 [header]
   layout = "site" # layouts/partials/header/site.html

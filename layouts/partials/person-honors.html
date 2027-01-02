@@ -5,4 +5,4 @@
 {{ end }}
 {{ $years := slice }}{{ range $items }}{{ $years = $years | append .year }}{{ end }}
 {{ $sorted := slice }}{{ range sort (uniq $years) "value" "desc" }}{{ range where $items "year" . }}{{ $sorted = $sorted | append . }}{{ end }}{{ end }}
-{{ with $sorted }}<ul class="person-honors plain-list">{{ range . }}<li>{{ if .url }}<a href="{{ .url }}">{{ .prize }}</a>{{ else }}{{ .prize }}{{ end }}, <span class="num">{{ .year }}</span></li>{{ end }}</ul>{{ end }}
+{{ with $sorted }}<ul class="person-honors plain-list">{{ range . }}<li>{{ if .url }}<a class="news-link" href="{{ .url }}">{{ partial "smart.html" .prize }}</a>{{ else }}{{ partial "smart.html" .prize }}{{ end }}, <span class="num">{{ .year }}</span></li>{{ end }}</ul>{{ end }}

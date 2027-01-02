@@ -1,0 +1,23 @@
+{{- /* The feed for both the home page and /news/: the 40 newest items in data/news.yaml. */ -}}
+{{- $news := site.GetPage "/news" -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.Title }} news</title>
+    <link>{{ $news.Permalink }}</link>
+    <description>{{ $news.Description }}</description>
+    <language>en-us</language>
+    {{ with .OutputFormats.Get "RSS" }}{{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}{{ end }}
+    {{- range first 40 (sort hugo.Data.news "date" "desc") }}
+    {{- $text := .text | markdownify | plainify | htmlUnescape }}
+    <item>
+      <title>{{ $text }}</title>
+      <link>{{ .url | default $news.Permalink }}</link>
+      <guid isPermaLink="false">{{ .date }}-{{ .text | anchorize | truncate 60 "" }}</guid>
+      {{- if not .year_only }}
+      <pubDate>{{ ((time.AsTime .date).Add (time.ParseDuration "17h")).Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      {{- end }}
+    </item>
+    {{- end }}
+  </channel>
+</rss>

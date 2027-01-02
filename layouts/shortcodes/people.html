@@ -10,11 +10,11 @@
   <div id="{{ anchorize .name }}">
     {{ partial "portrait.html" (dict "person" . "size" 400) }}
     <div>
-    <p class="name">{{ .name }}</p>
-    <p class="small muted">{{ .role }}</p>
+    <p class="name">{{ partial "smart.html" .name }}</p>
+    <p class="small muted">{{ partial "smart.html" .role }}</p>
     {{- with .advisors }}<p class="small">{{ delimit . ", " " and " }} {{ cond (gt (len .) 1) "Groups" "Group" }}</p>{{ end }}
-    {{- with .now }}<p class="small">{{ . }}</p>{{ end }}
-    {{- with .email }}<p class="small"><a class="quiet-link" href="mailto:{{ . }}">{{ replace . "@" "@<wbr>" | safeHTML }}</a></p>{{ end }}
+    {{- with .now }}<p class="small">{{ partial "smart.html" . }}</p>{{ end }}
+    {{- with .email }}<p class="small"><a class="text-link" href="mailto:{{ . }}">{{ replace . "@" "@<wbr>" | safeHTML }}</a></p>{{ end }}
     {{ partial "person-honors.html" .name }}
     </div>
   </div>

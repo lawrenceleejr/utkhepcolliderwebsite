@@ -6,7 +6,7 @@
 <section class="hero">
   {{ with resources.Get .Params.hero }}
     {{ $s := .Resize "960x webp q78" }}{{ $m := .Resize "1600x webp q78" }}{{ $l := .Resize "2400x webp q76" }}
-    <img src="{{ $m.RelPermalink }}" srcset="{{ $s.RelPermalink }} 960w, {{ $m.RelPermalink }} 1600w, {{ $l.RelPermalink }} 2400w" sizes="100vw" width="{{ .Width }}" height="{{ .Height }}" alt="" fetchpriority="high">
+    <img src="{{ $m.RelPermalink }}" srcset="{{ $s.RelPermalink }} 960w, {{ $m.RelPermalink }} 1600w, {{ $l.RelPermalink }} 2400w" sizes="(max-width: 1023px) 170vw, 100vw" width="{{ .Width }}" height="{{ .Height }}" alt="" fetchpriority="high">
   {{ end }}
   <div class="hero-inner">
     <h1>{{ .Params.headline }}</h1>
@@ -26,7 +26,7 @@
 </section>
 
 <div class="home-section two-up">
-  <section>
+  <section class="home-honors">
     <div class="section-head">
       <h2 class="section-title">Honors</h2>
       <a class="text-link label small" href="{{ relref . "/news" }}#honors">All honors</a>
@@ -38,12 +38,12 @@
       <h2 class="section-title">More news</h2>
       <a class="text-link label small" href="{{ relref . "/news" }}">All news</a>
     </div>
-    {{ partial "headlines.html" (first 8 $rest) }}
+    {{ partial "headlines.html" (first 10 $rest) }}
   </section>
 </div>
 
 <section class="band">
-  {{ with resources.Get "img/banners/publications.jpg" }}{{ $b := .Resize "2000x webp q74" }}<img class="nozoom" src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy">{{ end }}
+  {{ with resources.Get "img/banners/publications.jpg" }}{{ $a := .Resize "1000x webp q60" }}{{ $b := .Resize "2000x webp q60" }}<img class="nozoom" src="{{ $b.RelPermalink }}" srcset="{{ $a.RelPermalink }} 1000w, {{ $b.RelPermalink }} 2000w" sizes="100vw" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy">{{ end }}
   <div class="section-head"><h2 class="section-title">Research</h2></div>
   {{ partial "programs.html" (dict "viewer" false) }}
 </section>
@@ -54,7 +54,7 @@
       <h2 class="section-title">Recent papers</h2>
       <a class="text-link label small" href="{{ relref . "/publications" }}">All papers</a>
     </div>
-    {{ partial "pub-items.html" (first 5 hugo.Data.publications) }}
+    {{ partial "pub-items.html" (first 6 hugo.Data.publications) }}
   </section>
   <section>
     <div class="section-head">
@@ -63,7 +63,7 @@
     </div>
     <table class="honors">
       <thead class="sr-only"><tr><th>Person</th><th>Next position</th></tr></thead>
-      <tbody>{{ range first 12 (where (where hugo.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ .name }}</td><td>{{ .now }}</td></tr>{{ end }}</tbody>
+      <tbody>{{ range first 12 (where (where hugo.Data.people "group" "alumni") "now" "ne" nil) }}<tr><td class="who">{{ partial "smart.html" .name }}</td><td>{{ partial "smart.html" .now }}</td></tr>{{ end }}</tbody>
     </table>
   </section>
 </div>

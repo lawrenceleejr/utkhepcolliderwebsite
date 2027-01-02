@@ -1,0 +1,13 @@
+{{/* Tells search engines what this site is. Home page only. */}}
+{{ if .IsHome }}
+{{ $org := dict
+  "@context" "https://schema.org"
+  "@type" "ResearchOrganization"
+  "name" site.Title
+  "url" .Permalink
+  "description" site.Params.description
+  "logo" (absURL "android-chrome-512x512.png")
+  "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" "University of Tennessee, Knoxville" "url" "https://www.utk.edu/")
+}}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{ end }}

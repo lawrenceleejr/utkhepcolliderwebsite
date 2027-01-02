@@ -227,8 +227,8 @@ div:has(> .article-content .people) { max-width: none; width: 100%; }
 /* ---------- Resources: the guide to read first ---------- */
 .featured-guide { background: rgba(var(--color-neutral-700), 0.6); padding: 1.75rem 2rem; margin: 2rem 0 1rem; }
 #main-content .prose .featured-guide h2 { margin: 0 0 0.5rem; font-size: 2rem; }
-.featured-guide h2 > a:not(.group) { color: inherit; text-decoration: none; }
-.featured-guide h2 > a:not(.group):hover { color: var(--link); }
+#main-content .featured-guide h2 > a:not(.group) { color: inherit; font-weight: inherit; text-decoration: none; }
+#main-content .featured-guide h2 > a:not(.group):hover { color: var(--link); }
 .featured-guide p { margin: 0; }
 .prose .featured-guide ul { list-style: none; margin: 1.25rem 0; padding: 0; columns: 2; column-gap: 2rem; }
 .prose .featured-guide li { margin: 0; padding: 0.2rem 0; break-inside: avoid; }

@@ -1,0 +1,11 @@
+{{/* A background picture with some depth. Three layers move together: the sharp picture, a blurred copy on the side where the
+     text is, and a blurred copy that fades in as you scroll away. The motion is in the "Depth" part of custom.css.
+     Context: dict "image" (a resource) "widths" (slice, small to large) "sizes" "quality" "loading" ("lazy" or "eager") */}}
+{{ $img := .image }}{{ $q := .quality }}{{ $src := "" }}{{ $set := slice }}
+{{ range .widths }}{{ $r := $img.Resize (printf "%dx webp q%d" . $q) }}{{ $src = $r.RelPermalink }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ end }}
+{{ $soft := (($img.Resize "640x webp q70").Filter (images.GaussianBlur 7)).RelPermalink }}
+<div class="scene" aria-hidden="true"><div class="scene-move">
+  <img class="nozoom" src="{{ $src }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" {{ if eq .loading "lazy" }}loading="lazy"{{ else }}fetchpriority="high"{{ end }}>
+  <img class="nozoom soft-side" src="{{ $soft }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="{{ .loading }}">
+  <img class="nozoom soft-all" src="{{ $soft }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="{{ .loading }}">
+</div></div>

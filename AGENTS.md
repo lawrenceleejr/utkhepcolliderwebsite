@@ -74,7 +74,7 @@ Good examples:
 - **Research:** short paragraphs on one page, with no separate page for each topic. The MAIA 3D viewer is on this page.
 - **Outreach:** describe past projects in the past tense. Keep photos small, with no captions.
 - **Resources:** keep the tips for success easy to find.
-- **People:** the alumni section is "Where our alumni are now".
+- **Home:** the short lists are titled "Recent honors" and "Where our alumni are now".
 
 ## Pictures
 

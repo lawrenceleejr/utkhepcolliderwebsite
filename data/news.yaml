@@ -109,6 +109,10 @@
   text: "Micah Hillman (Holmes and Lee Groups) off to a Princeton postbacc"
   people: ["Micah Hillman"]
 
+- date: "2026-07-15"
+  text: "Huge congrats to Dr. Nimmitha Karunarathna (Spanier Group), who defended his dissertation! 🎉🥳🎊"
+  people: ["Nimmitha Karunarathna"]
+
 - date: "2026-07-10"
   text: "New CMS search for soft unclustered energy patterns (SUEPs) from the Holmes Group"
   url: "https://arxiv.org/abs/2607.09621"
@@ -121,11 +125,6 @@
   people: ["Brandi Skipworth"]
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
-
-- date: "2026-06-30"
-  year_only: true
-  text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"
-  people: ["Jesse Harris"]
 
 - date: "2026-06-29"
   text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
@@ -148,6 +147,10 @@
   people: ["Dylan Stewart"]
   honors:
     - {who: "Dylan Stewart", prize: "James W. McConnell Award for Academic Excellence"}
+
+- date: "2026-04-15"
+  text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"
+  people: ["Jesse Harris"]
 
 - date: "2026-03-30"
   text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry"

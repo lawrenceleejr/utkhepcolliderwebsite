@@ -1,10 +1,16 @@
-{{/* Picture for a news story: its own photo, or portraits of the people in it. Context: dict "page" . "size" px "eager" bool */}}
+{{/* Picture for a news story: its own photo, or portraits of the people in it. Context: dict "page" . "size" px "eager" bool "portraits" bool.
+   A paper's plot is used in place of portraits, unless "portraits" is true or the plot sets keep_portraits. */}}
 {{ $p := .page }}{{ $size := .size }}{{ $loading := cond (.eager | default false) "eager" "lazy" }}
 {{ with $p.Params.image }}
   {{ with resources.Get . }}
     {{ $img := .Fill (printf "%dx%d webp q82" $size $size) }}
     <div class="faces"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $size }}" height="{{ $size }}" alt="{{ $p.Params.image_alt }}" loading="{{ $loading }}"></div>
   {{ else }}{{ errorf "%s: no image at assets/%s" $p.File.Path . }}{{ end }}
+{{ else if and $p.Params.plot (not .portraits) (not $p.Params.plot.keep_portraits) }}
+  {{ with resources.Get $p.Params.plot.src }}
+    {{ $img := .Fit (printf "%dx%d webp q90" $size $size) }}
+    <div class="faces plot-thumb"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $p.Params.plot.alt }}" loading="{{ $loading }}"></div>
+  {{ else }}{{ errorf "%s: no plot at assets/%s" $p.File.Path $p.Params.plot.src }}{{ end }}
 {{ else }}
   {{ with $p.Params.people }}
     {{ $shown := slice }}

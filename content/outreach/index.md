@@ -5,14 +5,14 @@ showBreadcrumbs: false
 ---
 ## ColliderScope
 
-{{< photo src="img/colliderscope.jpg" alt="A person's face lit by glowing green oscilloscope lines projected across it." narrow=true >}}
-{{< /photo >}}
-
 [ColliderScope](https://colliderscope.web.cern.ch/) is electronic music written so that its waveforms draw images of the LHC when played into a two-channel oscilloscope. It's been played at music festivals, at projection art festivals, and live from the CERN Control Centre. In March 2026, Larry played the Luck Reunion festival at Willie Nelson's ranch in Texas, with Particle Kid and Daniel Lanois. [Email Larry](mailto:llee@utk.edu) if you'd like a show at your venue.
 
-{{< photo src="img/luck-reunion.jpg" alt="A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony." >}}
-The view from the stage at Luck Reunion, March 2026.
-{{< /photo >}}
+{{< photo-row >}}
+- {src: "img/colliderscope-pohoda.jpg", alt: "Larry leaning over a table of electronics in front of a large festival crowd.", caption: "Pohoda Festival, Slovakia, 2019"}
+- {src: "img/colliderscope-seattle.jpg", alt: "Two stacked oscilloscopes with glowing green drawings on their screens, and Larry behind a laptop under purple stage lights.", caption: "Blue Moon Tavern, Seattle, 2022"}
+- {src: "img/colliderscope-knoxville.jpg", alt: "A performer silhouetted in front of a screen with a large green waveform projected on it.", caption: "Scruffy City Hall, Knoxville, 2025"}
+- {src: "img/luck-reunion.jpg", alt: "A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony.", caption: "Luck Reunion, Texas, 2026"}
+{{< /photo-row >}}
 
 ## Cosmic Rayn
 

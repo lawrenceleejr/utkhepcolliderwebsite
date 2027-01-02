@@ -30,6 +30,8 @@ Each story in `content/news/` is a short Markdown file. The settings at the top 
 
 After a student's or postdoc's name, say whose group they are in: (Holmes Group), (Lee Group), (Spanier Group), or (Holmes and Lee Groups) for someone in both. The `advisors` setting in `data/people.yaml` puts the same thing on the People page.
 
+When the story announces a paper, add a representative plot from its arXiv page with `plot` (see `archetypes/news.md`). Check the license on the arXiv page before you reuse a figure.
+
 For a longer story, put `<!--more-->` after the first sentence and write the rest below it. The News page shows only the first sentence.
 
 `archetypes/news.md` explains every setting. Write one short, casual sentence under the headline. Put a real fact in it, such as a number, a place, or what the work is about, and skip generic praise. Keep the news about what students and postdocs did.

@@ -198,7 +198,8 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
 
 .no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-700)); }
 
-#site-menu { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem; border: 0; overflow-y: auto; color: inherit; }
+/* Taller than the screen, because the blur fades out at the edge of the glass. */
+#site-menu { position: fixed; inset: 0 auto auto 0; width: 100vw; height: calc(100dvh + 4rem); max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem 8rem; border: 0; overflow-y: auto; color: inherit; }
 /* While the menu is open, the page behind it stays put. Only a very short screen lets the menu itself scroll. */
 html:has(#site-menu[open]) { overflow: hidden; }
 #site-menu { overscroll-behavior: contain; touch-action: none; }

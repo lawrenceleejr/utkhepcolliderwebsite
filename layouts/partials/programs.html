@@ -1,17 +1,21 @@
-{{/* Research programs, grouped by their `program` front matter in the order set in content/research/_index.md. */}}
-{{ $research := site.GetPage "/research" }}
-{{ range $group := $research.Params.groups }}
-  {{ $pages := where $research.RegularPages.ByWeight "Params.program" $group }}
-  {{ if not $pages }}{{ errorf "research group %q in content/research/_index.md has no pages" $group }}{{ end }}
+{{/* Research topics, from `groups` in content/research/_index.md. Call it with (dict "viewer" true) to include the MAIA 3D viewer. */}}
+{{ $viewer := .viewer }}
+{{ range (site.GetPage "/research").Params.groups }}
   <div class="program-group">
-    <h3>{{ $group }}</h3>
+    <h3>{{ .name }}</h3>
     <div class="program-list">
-      {{ range $pages }}
+      {{ range .topics }}
         <div>
-          <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
-          <p>{{ .Params.summary }}</p>
-          <p class="label">{{ delimit .Params.faculty ", " }}</p>
+          <h4>{{ .title }}</h4>
+          <p>{{ .text }}</p>
+          <p class="label">{{ delimit .faculty ", " }}</p>
         </div>
+      {{ end }}
+      {{ if and $viewer .viewer }}
+        <figure class="embed">
+          <iframe src="https://maia.muoncollider.us/vr/?embed" title="MAIA, a muon collider detector, in 3D" loading="lazy" allow="fullscreen *; xr-spatial-tracking *"></iframe>
+          <figcaption>MAIA, our detector concept for a muon collider, in 3D with example collisions. It also <a class="text-link" href="https://maia.muoncollider.us/vr/">runs full screen</a> and in a VR headset.</figcaption>
+        </figure>
       {{ end }}
     </div>
   </div>

@@ -1,3 +1,6 @@
 {{/* The site has one dark look, so forget a light setting saved by an earlier version. */}}
 <script>try{localStorage.removeItem("appearance")}catch(e){}document.documentElement.classList.add("dark")</script>
 <meta name="color-scheme" content="dark">
+{{/* The two fonts every page uses, so the text doesn't shift when they arrive. */}}
+{{ range slice "archivo-500-800-normal-latin" "source-serif-4-400-700-normal-latin" }}<link rel="preload" href="{{ printf "fonts/%s.woff2" . | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ end }}

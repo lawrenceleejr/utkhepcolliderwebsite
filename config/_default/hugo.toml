@@ -13,6 +13,7 @@ timeZone = "America/New_York"
   quality = 82
 
 [outputs]
+  section = ["HTML"] # News adds RSS in its own front matter
   home = ["HTML", "RSS", "JSON"] # JSON feeds the site search
 
 [taxonomies]

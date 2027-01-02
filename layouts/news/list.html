@@ -14,9 +14,9 @@
           <p>{{ partial "news-line.html" . }} <span class="small muted">{{ partial "news-date.html" (dict "item" . "format" "January") }}</span></p>
         </article>
       {{ end }}
-      {{ if where $news "plot" "ne" nil }}<p class="small muted">Plots are from the linked papers, CC BY 4.0 (Annual Reviews: CC BY-NC-ND 4.0).</p>{{ end }}
+      {{ if where $news "plot" "ne" nil }}<p class="small muted credits">Plots are from the linked papers, CC BY 4.0 (Annual Reviews: CC BY-NC-ND 4.0).</p>{{ end }}
       {{ $credits := slice }}{{ range $news }}{{ with .credit }}{{ $credits = $credits | append . }}{{ end }}{{ end }}
-      {{ with $credits }}<p class="small muted">Photos: {{ delimit . ", " }}.</p>{{ end }}
+      {{ with $credits }}<p class="small muted">Photos: {{ partial "smart.html" (delimit . ", ") }}.</p>{{ end }}
     </div>
     <aside id="honors">
       <h2 class="aside-title">Honors</h2>

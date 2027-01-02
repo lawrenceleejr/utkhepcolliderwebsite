@@ -1,21 +1,28 @@
-{{/* Research topics, from `groups` in content/research/_index.md. Call it with (dict "viewer" true) to include the MAIA 3D viewer. */}}
+{{/* Research topics, from `groups` in content/research/_index.md. (dict "viewer" true) is the Research page, which has the
+     MAIA 3D viewer and headings one level higher, and (dict "viewer" false) is the section on the home page. */}}
 {{ $viewer := .viewer }}
+{{ $h := cond $viewer (slice "h2" "h3") (slice "h3" "h4") }}
+{{ $people := (site.GetPage "/people").RelPermalink }}{{ $papers := (site.GetPage "/publications").RelPermalink }}
 {{ range (site.GetPage "/research").Params.groups }}
   <div class="program-group">
-    <h3>{{ .name }}</h3>
+    {{ printf `<%s class="group-name">%s</%[1]s>` (index $h 0) (htmlEscape .name) | safeHTML }}
     <div class="program-list">
       {{ range .topics }}
         <div>
-          <h4>{{ .title }}</h4>
-          <p>{{ .text }}</p>
-          <p class="label">{{ delimit .faculty ", " }}</p>
+          {{ printf `<%s class="topic-name">%s</%[1]s>` (index $h 1) (htmlEscape .title) | safeHTML }}
+          <p>{{ partial "smart.html" .text }}</p>
+          <p class="label">{{ range $i, $name := .faculty }}{{ if $i }}, {{ end }}<a class="quiet-link" href="{{ $people }}#{{ anchorize $name }}">{{ $name }}</a>{{ end }}{{ with .papers }}<a class="text-link papers" href="{{ $papers }}#{{ . }}">Papers</a>{{ end }}</p>
         </div>
       {{ end }}
       {{ if and $viewer .viewer }}
+        {{ $src := "https://maia.muoncollider.us/vr/?embed" }}{{ $attrs := `title="MAIA, a muon collider detector, in 3D" allow="fullscreen *; xr-spatial-tracking *"` | safeHTMLAttr }}
+        {{ $still := (resources.Get "img/banners/research.jpg").Fill "960x720 webp Center q74" }}
         <figure class="embed">
-          <iframe src="https://maia.muoncollider.us/vr/?embed" title="MAIA, a muon collider detector, in 3D" loading="lazy" allow="fullscreen *; xr-spatial-tracking *"></iframe>
+          <div class="embed-frame" style="background-image: url({{ $still.RelPermalink }})"><iframe data-src="{{ $src }}" {{ $attrs }}></iframe><noscript><iframe src="{{ $src }}" {{ $attrs }}></iframe></noscript></div>
           <figcaption>MAIA, a muon collider detector we helped design, with example collisions. It also <a class="text-link" href="https://maia.muoncollider.us/vr/">runs full screen</a> and in a VR headset.</figcaption>
         </figure>
+        {{/* The viewer is heavy, so it loads when you get near it. Until then there is a still picture. */}}
+        <script>(()=>{const f=document.querySelector(".embed iframe"),go=()=>{f.src=f.dataset.src};if(!("IntersectionObserver"in window))return go();const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();go()}},{rootMargin:"200px"});o.observe(f)})()</script>
       {{ end }}
     </div>
   </div>

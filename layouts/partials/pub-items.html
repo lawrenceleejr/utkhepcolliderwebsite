@@ -1,9 +1,15 @@
+{{- /* Superscripts in a title are real <sup>s, because the web font has no ⁰ ⁶ ⁺ ⁻. */ -}}
+{{- $sup := dict "⁰" "0" "⁶" "6" "⁺" "+" "⁻" "−" -}}
 <ul class="pubs plain-list">
   {{ range . }}
+    {{ $url := printf "https://inspirehep.net/literature/%v" .inspire }}{{ with .arxiv }}{{ $url = printf "https://arxiv.org/abs/%s" . }}{{ end }}
+    {{ $title := partial "smart.html" .title | htmlEscape }}
+    {{ range $c, $plain := $sup }}{{ $title = replace $title $c (printf "<sup>%s</sup>" $plain) }}{{ end }}
+    {{ $title = replace $title "</sup><sup>" "" }}
     <li>
-      <span class="title">{{ .title }}</span><br>
+      <a class="title news-link" href="{{ $url }}">{{ $title | safeHTML }}</a><br>
       <span class="refs num">{{ strings.TrimSuffix "." .authors }}. {{ with .journal }}{{ . }}{{ else }}Preprint{{ end }}, {{ .year }}.
-        {{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">arXiv:{{ . }}</a>{{ else }}<a href="https://inspirehep.net/literature/{{ .inspire }}">INSPIRE</a>{{ end }}</span>
+        {{ with .arxiv }}arXiv:{{ . }}{{ end }}</span>
     </li>
   {{ end }}
 </ul>

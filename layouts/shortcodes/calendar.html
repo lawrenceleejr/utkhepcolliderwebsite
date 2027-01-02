@@ -1,3 +1,7 @@
-{{- /* {{< calendar id="...@group.calendar.google.com" >}} */ -}}
-{{- $q := querify "src" (.Get "id") "mode" "month" "ctz" "America/New_York" "showTitle" "0" "showPrint" "0" -}}
-<iframe class="calendar" src="https://calendar.google.com/calendar/embed?{{ $q | safeURL }}" title="Group calendar" loading="lazy"></iframe>
+{{- /* {{< calendar id="...@group.calendar.google.com" >}}: a month on wide screens, a list on phones. The hidden one never loads. */ -}}
+{{- $id := .Get "id" -}}
+{{- range $class, $mode := dict "wide" "MONTH" "phone" "AGENDA" -}}
+{{- $q := querify "src" $id "mode" $mode "ctz" "America/New_York" "showTitle" "0" "showPrint" "0" -}}
+<iframe class="calendar calendar-{{ $class }}" src="https://calendar.google.com/calendar/embed?{{ $q | safeURL }}" title="Group calendar" loading="lazy"></iframe>
+{{ end -}}
+<p>Times are Eastern. You can <a href="https://calendar.google.com/calendar/u/0/r?cid={{ strings.TrimRight "=" (base64Encode $id) }}">add it to your Google Calendar</a>, or <a href="https://calendar.google.com/calendar/ical/{{ urlquery $id }}/public/basic.ics">use the iCal link</a> in other apps.</p>

@@ -3,8 +3,12 @@
 {{ if not .IsHome }}
   {{ $name := .Params.banner | default .FirstSection.Params.banner | default "img/banners/research.jpg" }}
   {{ with resources.Get $name }}
-    {{ $s := .Resize "1000x webp q74" }}{{ $l := .Resize "2000x webp q74" }}
+    {{ $s := .Resize "1000x webp q60" }}{{ $l := .Resize "2000x webp q60" }}
     <div class="banner" aria-hidden="true"><img class="nozoom" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 1000w, {{ $l.RelPermalink }} 2000w" sizes="(max-width: 640px) 160vw, 100vw" width="{{ .Width }}" height="{{ .Height }}" alt="" fetchpriority="high"></div>
   {{ else }}{{ errorf "no banner image at assets/%s (%s)" $name .Path }}{{ end }}
 {{ end }}
-{{ partial "header/basic.html" . }}
+{{/* The theme gives the desktop menu no name for screen readers. */}}
+{{ $nav := `<nav class="flex items-center gap-x-5 h-12"` }}
+{{ $header := partial "header/basic.html" . | string }}
+{{ if not (in $header $nav) }}{{ warnf "header/site.html: the theme's desktop menu changed, so it has no aria-label" }}{{ end }}
+{{ replace $header $nav (print $nav ` aria-label="Main"`) | safeHTML }}

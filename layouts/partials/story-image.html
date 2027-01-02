@@ -5,7 +5,7 @@
   {{ with resources.Get $src }}
     {{ $img := . }}
     {{ if $i.plot }}{{ $img = .Fit (printf "%dx%d webp q90" $size $size) }}{{ else }}{{ $img = .Fill (printf "%dx%d webp q82" $size $size) }}{{ end }}
-    <div class="faces{{ if $i.plot }} plot-thumb{{ end }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $i.image_alt }}" loading="{{ $loading }}"></div>
+    <div class="faces{{ if $i.plot }} plot-thumb{{ end }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ partial "smart.html" $i.image_alt }}" loading="{{ $loading }}"></div>
   {{ else }}{{ errorf "data/news.yaml: no image at assets/%s" $src }}{{ end }}
 {{ else }}
   {{ with $i.people }}
@@ -17,7 +17,8 @@
     {{ end }}
     {{ with $shown }}
       <div class="faces faces-{{ len . }}">
-        {{ range . }}{{ partial "portrait.html" (dict "person" . "size" $size "loading" $loading) }}{{ end }}
+        {{ $many := gt (len .) 1 }}
+        {{ range . }}{{ $p := . }}{{ if and $many .face }}{{ $p = merge . (dict "photo" .face "focus" "") }}{{ end }}{{ partial "portrait.html" (dict "person" $p "size" $size "loading" $loading) }}{{ end }}
       </div>
     {{ end }}
   {{ end }}

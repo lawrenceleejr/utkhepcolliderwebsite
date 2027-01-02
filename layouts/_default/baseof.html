@@ -1,0 +1,26 @@
+{{- /* Replaces the theme's baseof.html. Differences: the home page <title> names the university, and data/ is checked. */ -}}
+{{- if .IsHome }}{{ partial "check-data.html" . }}{{ end -}}
+<!doctype html>
+<html lang="en" dir="ltr" class="dark" data-default-appearance="dark" data-auto-appearance="false">
+  {{- $head := partial "head.html" . -}}
+  {{- if .IsHome -}}
+    {{- $title := printf "%s | University of Tennessee, Knoxville" site.Title -}}
+    {{- $head = replaceRE `(?s)<title>.*?</title>` (printf "<title>%s</title>" $title) $head | safeHTML -}}
+  {{- end -}}
+  {{- $head -}}
+  {{- partialCached "init.html" . -}}
+  <body class="flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32 text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral">
+    <div id="the-top" class="absolute flex self-center">
+      <a class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600" href="#main-content">
+        <span class="font-bold text-primary-600 pe-2 dark:text-primary-400">&darr;</span>
+        {{ i18n "nav.skip_to_main" }}
+      </a>
+    </div>
+    <header>{{ partial "header/site.html" . }}</header>
+    <div class="relative flex flex-col grow">
+      <main id="main-content" class="grow">{{ block "main" . }}{{ end }}</main>
+      {{- partial "footer.html" . -}}
+      {{- partial "search.html" . -}}
+    </div>
+  </body>
+</html>

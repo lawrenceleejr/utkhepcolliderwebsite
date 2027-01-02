@@ -1,0 +1,5 @@
+{{- /* Typography for plain text from data/: curly apostrophes, and no line break inside "10 TeV", "9 members", or "(Lee Group)". Context: a string. */ -}}
+{{- $s := replace (string .) "'" "’" -}}
+{{- $s = replaceRE `(\d) ([TGM]eV|[a-z])` "$1\u00a0$2" $s -}}
+{{- $s = replaceRE ` (Groups?\b)` "\u00a0$1" $s -}}
+{{- return $s -}}

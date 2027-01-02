@@ -234,14 +234,13 @@
     - {who: "Tova Holmes", prize: "Simons Foundation Targeted Grant"}
 
 - date: "2025-05-05"
-  text: "Seven (!) Honors Day awards for the group"
+  text: "Five (!) Honors Day awards for the group"
   url: "https://physics.utk.edu/honors-day-2025/"
   people: ["Brandi Skipworth", "Caroline Riggall"]
   honors:
     - {who: "Brandi Skipworth", prize: "Fowler-Marion Award"}
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
     - {who: "Jordan Ashley", prize: "Douglas V. Roseberry Award"}
-    - {who: "Olivia Clark", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Nathan Whittington", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
@@ -250,17 +249,17 @@
   url: "https://arxiv.org/abs/2308.10951"
   people: ["Charles Bell", "Johnny Lawless", "Cordney Nash", "Emery Nibigira", "Lawrence Lee"]
   plot: "img/papers/jet-fragmentation.png"
-  image_alt: "Number of particles in a jet against jet momentum. Jets from three-jet events hold more particles than jets from Z pairs, and the gap widens with momentum."
+  image_alt: "How many particles carry 90% of a simulated jet’s momentum, against jet momentum. The number is higher for jets from three-jet events than for jets from Z pairs, and the gap widens with momentum."
 
 - date: "2025-04-15"
   text: "CMS heavy charged particle search in JHEP, with Larry Lee, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
   url: "https://arxiv.org/abs/2410.09164"
   people: ["Lawrence Lee", "Emery Nibigira", "Colby Thompson", "Adam Vendrasco"]
   plot: "img/papers/hscp-ionization.png"
-  image_alt: "Ionization against momentum. Simulated heavy particles form bands well above the small gray patch of data near 3 MeV per centimeter."
+  image_alt: "Ionization against momentum. Simulated heavy particles lie at higher ionization or higher momentum than the data, a small gray patch near 3 MeV per centimeter."
 
 - date: "2025-04-05"
-  text: "Breakthrough Prize for the LHC experiments, including 6 members of the group"
+  text: "Breakthrough Prize for the LHC experiments, including 10 members of the group"
   url: "https://breakthroughprize.org/Laureates/1/L3994"
   image: "img/breakthrough-prize-2025.jpg"
   image_alt: "Former CMS spokesperson Patty McBride holding the Breakthrough Prize trophy at the ceremony."
@@ -400,7 +399,7 @@
   people: ["Lawrence Lee"]
   honors:
     - {who: "Lawrence Lee", year: 2022, prize: "Arts & Sciences Faculty Academic Outreach Teaching Award"}
-    - {who: "Lawrence Lee", year: 2022, prize: "Society of Physics Students Teacher of the Year", url: "https://news.utk.edu/2025/02/12/university-of-tennessee-physicist-named-cottrell-scholar/"}
+    - {who: "Lawrence Lee", year: 2022, prize: "Society of Physics Students Teacher of the Year", url: "https://www.utk.edu/news/2025/02/12/university-of-tennessee-physicist-named-cottrell-scholar/"}
 
 - date: "2023-02-03"
   text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova Holmes"
@@ -465,7 +464,7 @@
   people: ["Lawrence Lee"]
 
 - date: "2021-12-06"
-  text: "Velma, a trailer turned light and sound lab for middle schoolers, built with UT interior architecture students"
+  text: "Velma, a trailer turned light and sound lab for fifth and sixth graders, built with UT interior architecture students"
   url: "https://archdesign.utk.edu/news/mobile-lab-f21/"
   people: ["Tova Holmes", "Lawrence Lee"]
   credit: "UT College of Architecture and Design (Velma)"

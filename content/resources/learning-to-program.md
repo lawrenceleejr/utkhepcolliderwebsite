@@ -10,9 +10,9 @@ showTableOfContents: true
 
 [Learning Basic Programming](https://www.linkedin.com/learning/collections/6702104488657858561?u=42574436) on LinkedIn Learning: Short courses chosen by Dr. Holmes for students new to particle physics. They cover basic Linux, C++, Python, git, Vim, and Sublime Text. UTK gives you access.
 
-[edX Computer Science](https://www.edx.org/learn/computer-science): Free, self-paced courses in a format similar to college classes. If you're not sure what to pick, [CS50x](https://www.edx.org/course/cs50s-introduction-to-computer-science) starts from very low-level concepts and moves on to high-level languages. You may be asked to buy a certificate, but you don't need one to take a class.
+[edX Computer Science](https://www.edx.org/learn/computer-science): Free, self-paced courses in a format similar to college classes. If you're not sure what to pick, [CS50x](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science) starts from very low-level concepts and moves on to high-level languages. You may be asked to buy a certificate, but you don't need one to take a class.
 
-[MIT OpenCourseWare](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/): Archived MIT courses, some with video lectures, assignments, and solutions. [EECS 6.00](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/) is a good place to start, though the lectures are a bit dry. Courses with "SC" in their number have recorded lectures, assignments, solutions, and exams.
+[MIT OpenCourseWare](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/): Archived MIT courses, some with video lectures, assignments, and solutions. [EECS 6.00](https://ocw.mit.edu/courses/6-00sc-introduction-to-computer-science-and-programming-spring-2011/) is a good place to start, though the lectures are a bit dry. Courses with "SC" in their number have recorded lectures, assignments, solutions, and exams.
 
 [Real Python](https://realpython.com/learning-paths/): One of the best resources for Python, organized into learning paths. Anything labeled "tutorial" is free. Anything labeled "course" is mostly paid.
 
@@ -30,7 +30,7 @@ Other references:
 
 - The [Bash Hackers wiki](https://bash-hackers.gabe565.com/) (a mirror; the original has shut down) is lighter and often easier to follow.
 - The [official manual](https://www.gnu.org/software/bash/manual/html_node/index.html) is complete but terse.
-- Tutorials for [sed](http://www.grymoire.com/Unix/sed.html) and [awk](http://www.grymoire.com/Unix/Awk.html), which you will meet sooner or later.
+- Tutorials for [sed](https://www.grymoire.com/Unix/sed.html) and [awk](https://www.grymoire.com/Unix/Awk.html), which you will meet sooner or later.
 - Best practices: [shell scripting best practices](http://fahdshariff.blogspot.com/2013/10/shell-scripting-best-practices.html), [common mistakes](http://www.pixelbeat.org/programming/shell_script_mistakes.html), [strict mode](http://redsymbol.net/articles/unofficial-bash-strict-mode/), and [robust scripts](https://www.davidpashley.com/articles/writing-robust-shell-scripts/). Not everyone agrees about `set -e`; [here is why](https://mywiki.wooledge.org/BashFAQ/105).
 
 Bash is a glue language: use it to connect other tools. If you start to need arithmetic, it's time for a real programming language.

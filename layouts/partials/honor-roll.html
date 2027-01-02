@@ -15,7 +15,7 @@
   <tbody>
     {{ $year := "" }}
     {{ range $rows }}
-      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ .who }}{{ if .alum }} <span class="muted alum">(alum)</span>{{ end }}</td><td>{{ if .url }}<a class="quiet-link" href="{{ .url }}">{{ .prize }}</a>{{ else }}{{ .prize }}{{ end }}</td></tr>
+      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ partial "smart.html" .who }}{{ if .alum }} <span class="muted alum">(alum)</span>{{ end }}</td><td>{{ if .url }}<a class="news-link" href="{{ .url }}">{{ partial "smart.html" .prize }}</a>{{ else }}{{ partial "smart.html" .prize }}{{ end }}</td></tr>
       {{ $year = .year }}
     {{ end }}
   </tbody>

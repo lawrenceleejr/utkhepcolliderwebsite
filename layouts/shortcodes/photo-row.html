@@ -1,9 +1,10 @@
-{{- /* A row of small photos, two across on phones. The body is a YAML list of {src, alt, caption}. Each photo links to a larger copy. */ -}}
-<div class="photo-row">
-  {{- range .Inner | transform.Unmarshal (dict "format" "yaml") }}
+{{- /* A row of small photos. The body is a YAML list of {src, alt, caption}; the caption is optional. Each photo links to a larger copy. */ -}}
+{{- $photos := .Inner | transform.Unmarshal (dict "format" "yaml") }}
+<div class="photo-row photo-row-{{ len $photos }}">
+  {{- range $photos }}
   {{- with resources.Get .src }}{{ $.Scratch.Set "img" . }}{{ else }}{{ errorf "photo-row shortcode: no image at assets/%s (%s)" .src $.Position }}{{ end }}
   {{- $img := $.Scratch.Get "img" }}
   {{- $small := $img.Fill "480x360 webp q82" }}{{ $large := $img.Resize (printf "%dx webp q82" (math.Min 1400 $img.Width | int)) }}
-  <figure><a href="{{ $large.RelPermalink }}"><img class="nozoom" src="{{ $small.RelPermalink }}" width="480" height="360" alt="{{ .alt }}" loading="lazy"></a><figcaption>{{ .caption }}</figcaption></figure>
+  <figure><a href="{{ $large.RelPermalink }}"><img class="nozoom" src="{{ $small.RelPermalink }}" width="480" height="360" alt="{{ .alt }}" loading="lazy"></a>{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
   {{- end }}
 </div>

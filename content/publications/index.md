@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+banner: "img/banners/publications.jpg"
 description: "Selected papers from the UTK collider physics group."
 showBreadcrumbs: false
 ---

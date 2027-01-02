@@ -45,7 +45,8 @@
   </section>
 </div>
 
-<section class="home-section">
+<section class="band">
+  {{ with resources.Get "img/banners/publications.jpg" }}{{ $b := .Resize "2000x webp q74" }}<img class="nozoom" src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy">{{ end }}
   <div class="section-head"><h2 class="section-title">Research</h2></div>
   {{ partial "programs.html" . }}
 </section>

@@ -1,5 +1,6 @@
 ---
 title: "Join the group"
+banner: "img/banners/join.jpg"
 description: "How to start working with the UTK collider physics group."
 showBreadcrumbs: false
 ---

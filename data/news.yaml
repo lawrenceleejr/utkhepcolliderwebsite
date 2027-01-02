@@ -226,6 +226,14 @@
   honors:
     - {who: "Adam Vendrasco", prize: "Poster prize, CPAD workshop"}
 
+- date: "2024-11-22"
+  text: "260 detector physicists in Knoxville for CPAD 2024, with Tova Holmes and Larry Lee on the organizing committee"
+  url: "https://physics.utk.edu/the-particle-detectorists/"
+  people: ["Tova Holmes", "Lawrence Lee"]
+  # Photo: UT Department of Physics and Astronomy, from the story linked above
+  image: "img/cpad2024-group.jpg"
+  image_alt: "A large crowd of CPAD 2024 attendees in front of Ayres Hall on the UT campus."
+
 - date: "2024-06-27"
   text: "NSF GRFP for Charles Bell (Lee Group), off to Michigan!"
   url: "https://physics.utk.edu/four-ut-physics-students-win-doe-scgsr-support/"

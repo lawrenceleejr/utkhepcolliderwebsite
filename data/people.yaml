@@ -1,5 +1,5 @@
 # Everyone on /people/, in display order.
-# group: faculty, postdoc, graduate, undergraduate, or alumni
+# group: faculty, postdoc, graduate, undergraduate, or alumni. Postbaccs go with the undergraduates, with role "Postbacc".
 # photo: a file in assets/img/people/, square and at least 800 pixels wide if you can; leave it out to show initials instead
 # face:  optional, a closer crop in the same folder, for news items that show several people side by side
 # focus: optional, which part of an off-center photo to keep when it is cropped narrow ("24% 50%" is left of center)
@@ -53,11 +53,12 @@
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
 - {name: "Trent Thompson", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: trent-thompson.jpg}
 
-# --- undergraduate ---
+# --- undergraduate and postbacc ---
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: allie-dabney.jpg}
 - {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", advisors: ["Holmes"], photo: jullian-watts.jpg}
 - {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", advisors: ["Holmes"], photo: nathan-whittington.jpg}
 - {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: olivia-clark.jpg}
+- {name: "Mia Bailey", group: undergraduate, role: "Postbacc", photo: mia-bailey.jpg}
 
 # --- alumni ---
 - {name: "Sara Fiorendi", group: alumni, role: "Postdoc", advisors: ["Holmes"], now: "Staff at Harvard, working on ATLAS", photo: sara-fiorendi.jpg}

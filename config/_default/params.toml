@@ -1,22 +1,23 @@
 # Full list of options: https://blowfish.page/docs/configuration/#theme-parameters
 colorScheme = "utk" # assets/css/schemes/utk.css
-defaultAppearance = "light"
-autoSwitchAppearance = true
+defaultAppearance = "dark" # the site has only a dark look
+autoSwitchAppearance = false
 enableSearch = true
 enableCodeCopy = true
 enableStyledScrollbar = false
 disableImageZoom = true
 highlightCurrentMenuArea = true
 defaultSocialImage = "img/maia-photon-shower.jpg"
+logo = "img/utk-cms-logo.png"
 
 [header]
-  layout = "basic"
+  layout = "site" # layouts/partials/header/site.html
 
 [footer]
   showMenu = true
   showCopyright = true
   showThemeAttribution = true
-  showAppearanceSwitcher = true
+  showAppearanceSwitcher = false
   showScrollToTop = false
 
 [homepage]

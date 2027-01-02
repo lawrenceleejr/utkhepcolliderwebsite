@@ -1,5 +1,6 @@
 ---
 title: "Calendar"
+banner: "img/banners/events.jpg"
 description: "Group meetings and events."
 showBreadcrumbs: false
 ---

@@ -3,21 +3,17 @@
   {{ with .Content }}<div class="prose dark:prose-invert max-w-full mt-4">{{ . }}</div>{{ end }}
   <div class="news-layout">
     <div>
-      {{ range .RegularPages.GroupByDate "2006" }}
-        <section>
-          <h2 class="section-title num">{{ .Key }}</h2>
-          {{ range .Pages }}
-            <article class="story">
-              {{ partial "story-image.html" (dict "page" . "size" 320) }}
-              <div>
-                <h3><a class="quiet-link" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h3>
-                <p class="label small muted"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
-                <div class="story-text">{{ if strings.Contains .RawContent "<!--more-->" }}{{ .Summary }}<p><a href="{{ .RelPermalink }}">Read more</a></p>{{ else }}{{ .Content }}{{ end }}</div>
-              </div>
-            </article>
-          {{ end }}
-        </section>
+      {{ $news := sort hugo.Data.news "date" "desc" }}
+      {{ $year := "" }}
+      {{ range $news }}
+        {{ $y := (time.AsTime .date).Format "2006" }}
+        {{ if ne $y $year }}<h2 class="section-title num">{{ $y }}</h2>{{ $year = $y }}{{ end }}
+        <article class="story">
+          <div>{{ partial "story-image.html" (dict "item" . "size" 240) }}</div>
+          <p>{{ partial "news-line.html" . }} <span class="small muted">{{ partial "news-date.html" (dict "item" . "format" "January") }}</span></p>
+        </article>
       {{ end }}
+      {{ if where $news "plot" "ne" nil }}<p class="small muted">Plots are from the linked papers, CC BY 4.0.</p>{{ end }}
     </div>
     <aside id="honors">
       <h2 class="aside-title">Honors</h2>

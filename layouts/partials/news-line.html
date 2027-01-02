@@ -1,0 +1,2 @@
+{{/* The text of a news item, linked to its outside page if it has one. Context: an item from data/news.yaml */}}
+{{- with .url }}<a class="news-link" href="{{ . }}">{{ $.text | markdownify }}</a>{{ else }}{{ .text | markdownify }}{{ end -}}

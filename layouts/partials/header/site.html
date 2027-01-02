@@ -1,0 +1,10 @@
+{{/* The render behind the top of every page except home, which has its own. The image comes from `banner` in the front matter
+     of the page or of its section, and falls back to assets/img/banners/research.jpg. */}}
+{{ if not .IsHome }}
+  {{ $name := .Params.banner | default .FirstSection.Params.banner | default "img/banners/research.jpg" }}
+  {{ with resources.Get $name }}
+    {{ $s := .Resize "1000x webp q74" }}{{ $l := .Resize "2000x webp q74" }}
+    <div class="banner" aria-hidden="true"><img class="nozoom" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 1000w, {{ $l.RelPermalink }} 2000w" sizes="(max-width: 640px) 160vw, 100vw" width="{{ .Width }}" height="{{ .Height }}" alt="" fetchpriority="high"></div>
+  {{ else }}{{ errorf "no banner image at assets/%s (%s)" $name .Path }}{{ end }}
+{{ end }}
+{{ partial "header/basic.html" . }}

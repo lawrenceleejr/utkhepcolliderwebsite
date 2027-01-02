@@ -1,9 +1,11 @@
-{{/* Home page. Words come from content/_index.md, content/news/, content/research/ and data/*.yaml. */}}
-{{ $news := (where site.RegularPages "Section" "news").ByDate.Reverse }}
-{{/* The newest story marked `lead: true` gets the large spot, then the newest others. */}}
-{{ $top := where $news "Params.feature" true }}
-{{ $lead := first 1 (where $top "Params.lead" true) }}
-{{ $features := first 5 (append (complement $lead $top) $lead) }}
+{{/* Home page. Words come from content/_index.md, content/research/ and data/*.yaml. */}}
+{{ $news := sort hugo.Data.news "date" "desc" }}
+{{/* The newest item marked `lead: true` gets the large spot, then the newest others. */}}
+{{ $top := where $news "feature" true }}
+{{ $features := first 1 (where $top "lead" true) }}
+{{ range where $top "lead" "ne" true }}{{ if lt (len $features) 5 }}{{ $features = $features | append . }}{{ end }}{{ end }}
+{{ $shown := slice }}{{ range $features }}{{ $shown = $shown | append .text }}{{ end }}
+{{ $rest := slice }}{{ range $news }}{{ if not (in $shown .text) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
 <section class="hero">
   {{ with resources.Get .Params.hero }}
     {{ $s := .Resize "960x webp q78" }}{{ $m := .Resize "1600x webp q78" }}{{ $l := .Resize "2400x webp q76" }}
@@ -17,14 +19,11 @@
 </section>
 
 <section class="home-section features" aria-label="Top news">
-  {{ range $i, $p := $features }}
+  {{ range $i, $item := $features }}
     <article class="feature{{ if eq $i 0 }} feature-lead{{ end }}">
-      <a class="feature-link" href="{{ .RelPermalink }}">
-        {{ partial "story-image.html" (dict "page" . "size" (cond (eq $i 0) 800 480) "eager" (lt $i 3)) }}
-        <h2>{{ .Title | markdownify }}</h2>
-      </a>
-      {{ if eq $i 0 }}<div class="story-text">{{ .Content }}</div>{{ end }}
-      <p class="label small muted"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
+      {{ partial "story-image.html" (dict "item" . "size" (cond (eq $i 0) 800 480) "eager" (lt $i 3)) }}
+      <p class="feature-text">{{ partial "news-line.html" . }}</p>
+      <p class="label small muted">{{ partial "news-date.html" (dict "item" . "format" "January 2006") }}</p>
     </article>
   {{ end }}
 </section>
@@ -42,11 +41,12 @@
       <h2 class="section-title">More news</h2>
       <a class="text-link label small" href="{{ relref . "/news" }}">All news</a>
     </div>
-    {{ partial "headlines.html" (first 8 (complement $features $news)) }}
+    {{ partial "headlines.html" (first 8 $rest) }}
   </section>
 </div>
 
-<section class="home-section">
+<section class="band">
+  {{ with resources.Get "img/banners/publications.jpg" }}{{ $b := .Resize "2000x webp q74" }}<img class="nozoom" src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy">{{ end }}
   <div class="section-head"><h2 class="section-title">Research</h2></div>
   {{ partial "programs.html" . }}
 </section>

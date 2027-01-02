@@ -13,7 +13,7 @@
   photo: tova-holmes.jpg
   blurb: "Searches for new particles with unconventional signatures, hardware-based tracking for CMS, and muon collider detectors."
   links:
-    - {name: "Website", url: "https://tovaholmes.com"}
+    - {name: "Website", url: "http://tovaholmes.com"}
     - {name: "INSPIRE", url: "https://inspirehep.net/authors/1067690"}
 - name: "Lawrence Lee"
   group: faculty

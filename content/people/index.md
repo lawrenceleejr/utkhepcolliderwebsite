@@ -1,5 +1,6 @@
 ---
 title: "People"
+banner: "img/banners/people.jpg"
 description: "Faculty, postdocs, students, and alumni of the UTK collider physics group."
 showBreadcrumbs: false
 ---

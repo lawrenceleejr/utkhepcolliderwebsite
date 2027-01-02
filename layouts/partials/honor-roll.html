@@ -1,8 +1,8 @@
-{{/* Table of prizes from the `honors` front matter of news stories. Context: dict "limit" n (0 = all) */}}
+{{/* Table of prizes from the `honors` lists in data/news.yaml. Context: dict "limit" n (0 = all) */}}
 {{ $rows := slice }}
-{{ range $page := (where site.RegularPages "Section" "news").ByDate.Reverse }}
-  {{ range $page.Params.honors }}
-    {{ $rows = $rows | append (dict "year" (string (default ($page.Date.Format "2006") .year)) "who" .who "alum" .alum "prize" .prize "url" $page.RelPermalink) }}
+{{ range $item := sort hugo.Data.news "date" "desc" }}
+  {{ range $item.honors }}
+    {{ $rows = $rows | append (dict "year" (string (default ((time.AsTime $item.date).Format "2006") .year)) "who" .who "alum" .alum "prize" .prize "url" $item.url) }}
   {{ end }}
 {{ end }}
 {{/* Newest award year first; within a year, newest story first */}}
@@ -15,7 +15,7 @@
   <tbody>
     {{ $year := "" }}
     {{ range $rows }}
-      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ .who }}{{ if .alum }} <span class="muted alum">(alum)</span>{{ end }}</td><td><a class="quiet-link" href="{{ .url }}">{{ .prize }}</a></td></tr>
+      <tr{{ if ne .year $year }} class="new-year"{{ end }}><td class="num">{{ if ne .year $year }}{{ .year }}{{ else }}<span class="sr-only">{{ .year }}</span>{{ end }}</td><td class="who">{{ .who }}{{ if .alum }} <span class="muted alum">(alum)</span>{{ end }}</td><td>{{ if .url }}<a class="quiet-link" href="{{ .url }}">{{ .prize }}</a>{{ else }}{{ .prize }}{{ end }}</td></tr>
       {{ $year = .year }}
     {{ end }}
   </tbody>

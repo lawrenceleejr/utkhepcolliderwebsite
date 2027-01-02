@@ -24,9 +24,9 @@
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
 
 - date: "2026-12-05"
-  text: "Summer with μCATALYST for Caroline Riggall and Olivia Clark (both Lee Group)"
+  text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry Lee"
   url: "https://arxiv.org/abs/2612.08521"
-  people: ["Caroline Riggall", "Olivia Clark"]
+  people: ["Caroline Riggall", "Olivia Clark", "Lawrence Lee"]
 
 - date: "2026-12-13"
   text: "Particle physics alumni reunion at Stanford"
@@ -79,9 +79,9 @@
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 
 - date: "2026-10-09"
-  text: "Report out from Tova Holmes's workshop on AI for muon collider design"
+  text: "Report out from Tova Holmes's AI for muon colliders workshop, co-authored by speakers Larry Lee and JP Dervan (Holmes and Lee Groups)"
   url: "https://arxiv.org/abs/2610.14303"
-  people: ["Tova Holmes"]
+  people: ["Tova Holmes", "Lawrence Lee", "John (JP) Dervan"]
 
 - date: "2026-09-09"
   text: "Summer at Brookhaven for Allie Dabney (Lee Group)"

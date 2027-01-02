@@ -4,6 +4,7 @@ date: {{ .Date | time.Format "2006-01-02" }}
 # Names exactly as in data/people.yaml. Their portraits appear with the story.
 people: ["Full Name"]
 # One line per prize, for the honor roll. Delete if there is none.
+# Add `year: 2027` if the award is for a different year than the story date.
 honors:
   - {who: "Full Name", prize: "Name of Prize"}
 # true: show among the five top stories on the home page (newest first)

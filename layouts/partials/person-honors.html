@@ -1,6 +1,8 @@
 {{/* Prizes a person has won, from the `honors` front matter of news stories. Context: name */}}
 {{ $name := . }}{{ $items := slice }}
 {{ range $page := (where site.RegularPages "Section" "news").ByDate.Reverse }}
-  {{ range where (default slice $page.Params.honors) "who" $name }}{{ $items = $items | append (dict "prize" .prize "url" $page.RelPermalink "year" ($page.Date.Format "2006")) }}{{ end }}
+  {{ range where (default slice $page.Params.honors) "who" $name }}{{ $items = $items | append (dict "prize" .prize "url" $page.RelPermalink "year" (string (default ($page.Date.Format "2006") .year))) }}{{ end }}
 {{ end }}
-{{ with $items }}<ul class="person-honors plain-list">{{ range . }}<li><a href="{{ .url }}">{{ .prize }}</a>, <span class="num">{{ .year }}</span></li>{{ end }}</ul>{{ end }}
+{{ $years := slice }}{{ range $items }}{{ $years = $years | append .year }}{{ end }}
+{{ $sorted := slice }}{{ range sort (uniq $years) "value" "desc" }}{{ range where $items "year" . }}{{ $sorted = $sorted | append . }}{{ end }}{{ end }}
+{{ with $sorted }}<ul class="person-honors plain-list">{{ range . }}<li><a href="{{ .url }}">{{ .prize }}</a>, <span class="num">{{ .year }}</span></li>{{ end }}</ul>{{ end }}

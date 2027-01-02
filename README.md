@@ -25,7 +25,7 @@ To add a research page, copy an existing one. Set `program` to one of the headin
 Each story in `content/news/` is a short Markdown file. The settings at the top do the work:
 
 - `people` adds portraits. Use names exactly as they appear in `data/people.yaml`.
-- `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page. Add `alum: true` if the person had already left the group when they won.
+- `honors` adds each prize to the honor roll on the home and News pages, and to the winner’s entry on the People page. Add `alum: true` if the person had already left the group when they won, and `year: 2027` if the award is for a different year than the story date.
 - `feature: true` puts the story among the five at the top of the home page. Add `lead: true` to give it the large spot until a newer story is marked `lead`.
 
 After a student's or postdoc's name, say whose group they are in: (Holmes Group), (Lee Group), (Spanier Group), or (Holmes and Lee Groups) for someone in both. The `advisors` setting in `data/people.yaml` puts the same thing on the People page.

@@ -8,12 +8,12 @@
 # scale: optional, to make one bigger, like 1.5, if its lettering is too small to read
 - {name: "US Department of Energy", url: "https://www.energy.gov/science/office-science", logo: doe.png}
 - {name: "US National Science Foundation", url: "https://www.nsf.gov/", logo: nsf.png}
-- {name: "Simons Foundation", url: "https://www.simonsfoundation.org/", logo: simons.png}
-- {name: "Research Corporation for Science Advancement", url: "https://rescorp.org/", logo: rcsa.png}
-- {name: "The Kavli Foundation", url: "https://www.kavlifoundation.org/", logo: kavli.png}
-- {name: "Alfred P. Sloan Foundation", url: "https://sloan.org/", logo: sloan.png}
+- {name: "Simons Foundation", url: "https://www.simonsfoundation.org/", logo: simons.png, scale: 0.9}
+- {name: "Research Corporation for Science Advancement", url: "https://rescorp.org/", logo: rcsa.png, scale: 1.15}
+- {name: "The Kavli Foundation", url: "https://www.kavlifoundation.org/", logo: kavli.png, scale: 1.1}
+- {name: "Alfred P. Sloan Foundation", url: "https://sloan.org/", logo: sloan.png, scale: 1.1}
 - {name: "Universities Research Association", url: "https://ura-hq.org/", logo: ura.png}
-- {name: "Fermilab", url: "https://lpc.fnal.gov/", logo: fermilab.png, label: "LHC Physics Center"}
+- {name: "Fermilab", url: "https://lpc.fnal.gov/", logo: fermilab.png, scale: 0.85, label: "LHC Physics Center"}
 - {name: "UT-Battelle", url: "https://www.ut-battelle.org/", logo: ut-battelle.png}
 - {name: "Oak Ridge National Laboratory", url: "https://www.ornl.gov/", logo: ornl.png}
 - {name: "Brookhaven National Laboratory", url: "https://www.bnl.gov/", logo: brookhaven.png}

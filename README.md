@@ -14,6 +14,7 @@ You can make all of these in the GitHub web editor.
 | Change a research page | `content/research/<name>.md` |
 | Change a resource page | `content/resources/<name>.md` |
 | Change the home page introduction | `content/_index.md` |
+| Change the picture at the top of a page | `banner` at the top of the page's file, with the image in `assets/img/banners/` |
 | Change the menu | `config/_default/menus.en.toml` |
 
 Each data file starts with a comment that explains its fields. A missing photo file or a broken internal link fails the build, so the live site stays as it was.

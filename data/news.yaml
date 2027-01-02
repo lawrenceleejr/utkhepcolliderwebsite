@@ -156,7 +156,7 @@
   image_alt: "A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony."
 
 - date: "2026-01-01"
-  text: "Tova Holmes and Larry Lee named LPC Distinguished Researchers"
+  text: "Tova Holmes and Larry Lee named LPC Sr Distinguished Researchers"
   url: "https://physics.utk.edu/tova-holmes-and-larry-lee-selected-as-fermilab-distinguished-researchers/"
   people: ["Tova Holmes", "Lawrence Lee"]
   honors:
@@ -438,6 +438,14 @@
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "DOE Early Career Award"}
+
+- date: "2021-12-06"
+  text: "Velma, a trailer turned light and sound lab for middle schoolers, built with UT interior architecture students"
+  url: "https://archdesign.utk.edu/news/mobile-lab-f21/"
+  people: ["Tova Holmes", "Lawrence Lee"]
+  credit: "UT College of Architecture and Design (Velma)"
+  image: "img/velma-oscilloscope.jpg"
+  image_alt: "Glowing pink and green light tubes next to an oscilloscope showing two green sound waves."
 
 - date: "2021-10-27"
   text: "First CMS collisions since 2018"

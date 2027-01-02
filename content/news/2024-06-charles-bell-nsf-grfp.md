@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/four-ut-physics-students-win-doe-scgsr-support/"}
 ---
-Charles graduated in May and is starting a PhD at Michigan.
+Charles (Lee Group) graduated in May and is starting a PhD at Michigan.

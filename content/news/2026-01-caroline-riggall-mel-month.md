@@ -7,4 +7,4 @@ honors:
 sources:
   - {name: "About the school", url: "https://uspas.fnal.gov/"}
 ---
-It's the Mel Month Scholarship, and the school is the US Particle Accelerator School.
+Caroline (Lee Group) got the Mel Month Scholarship to go to the US Particle Accelerator School.

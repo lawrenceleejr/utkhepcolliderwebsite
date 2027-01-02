@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read Emery's profile", url: "https://lpc.fnal.gov/fellows/2025/Emery_Nibigira.shtml"}
 ---
-Emery will be working on long-lived particle searches and testing modules for the Outer Tracker.
+Emery (Lee Group) will be working on long-lived particle searches and testing modules for the Outer Tracker.

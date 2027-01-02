@@ -9,4 +9,4 @@ sources:
   - {name: "Read the Texas A&M story", url: "https://engineering.tamu.edu/news/2024/05/texas-am-hosts-promising-young-scientists-ahead-of-prestigious-nobel-laureate-meetings.html"}
   - {name: "See the URA awardees", url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"}
 ---
-This year's meeting is all physics, and Emery also won a URA Visiting Scholar award this spring.
+This year's meeting is all physics, and Emery (Lee Group) also won a URA Visiting Scholar award this spring.

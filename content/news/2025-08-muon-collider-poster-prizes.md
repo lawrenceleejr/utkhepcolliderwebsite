@@ -9,4 +9,4 @@ feature: true
 sources:
   - {name: "See the meeting program", url: "https://indico.uchicago.edu/event/479/contributions/"}
 ---
-Rithika's poster was about beam matching for muon cooling, and Caroline Riggall got an honorable mention.
+Rithika (Holmes Group) had a poster about beam matching for muon cooling, and Caroline Riggall (Lee Group) got an honorable mention.

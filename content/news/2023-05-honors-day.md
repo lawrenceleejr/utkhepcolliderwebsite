@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/honors-day-2023/"}
 ---
-Charles won the Roseberry Award, and Taylor shared the Talley Award for leadership after helping restart Women in Physics.
+Charles (Lee Group) won the Roseberry Award, and Taylor (Lee Group) shared the Talley Award for leadership after helping restart Women in Physics.

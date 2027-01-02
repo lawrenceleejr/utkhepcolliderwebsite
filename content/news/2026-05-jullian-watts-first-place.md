@@ -9,4 +9,4 @@ sources:
   - {name: "See the winners", url: "https://artsci.utk.edu/arts-sciences-undergraduate-research-symposium-asures-2026/"}
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/excellence-across-the-board/"}
 ---
-Jullian's project was on electron reconstruction for a 10 TeV muon collider.
+Jullian (Holmes Group) worked on electron reconstruction for a 10 TeV muon collider.

@@ -8,4 +8,4 @@ groups:
   - "Toward a muon collider"
   - "Ideas for colliders"
 ---
-Most of our work is on CMS, one of the experiments at the Large Hadron Collider. We also work on the detectors and accelerators for a muon collider. Some of us are in Knoxville and some are at CERN in Geneva.
+Most of our work is on CMS, one of the experiments at the Large Hadron Collider. We also work on the detectors and accelerators for a muon collider. We have people based at UTK, CERN, Fermilab, and Oak Ridge National Laboratory.

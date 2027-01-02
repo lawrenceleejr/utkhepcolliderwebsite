@@ -8,4 +8,4 @@ honors:
 sources:
   - {name: "See the 2026 cohort", url: "https://lpc.fnal.gov/fellows/2026.shtml"}
 ---
-They'll be at Fermilab most of the year, along with Daisy Kalra and Adam Vendrasco.
+They'll be at Fermilab most of the year, along with Daisy Kalra (Holmes and Lee Groups) and Adam Vendrasco (Lee Group).

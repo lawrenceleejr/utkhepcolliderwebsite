@@ -6,4 +6,4 @@ sources:
   - {name: "Read the report", url: "https://arxiv.org/abs/2612.08521"}
   - {name: "Meet Olivia at Berkeley Lab", url: "https://atap.lbl.gov/news/atap-summer-interns-get-hands-on-experience/"}
 ---
-Caroline worked on muon cooling at Fermilab and Olivia worked on RF power at Berkeley Lab, both through the first μCATALYST summer program.
+Caroline and Olivia (both Lee Group) were in the first μCATALYST summer program, with Caroline on muon cooling at Fermilab and Olivia on RF power at Berkeley Lab.

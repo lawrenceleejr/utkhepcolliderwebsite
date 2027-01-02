@@ -6,10 +6,11 @@
     <div class="news-body">
       {{ partial "story-image.html" (dict "page" . "size" 720 "eager" true) }}
       <div class="prose dark:prose-invert">
-        {{ .Content }}
+        {{ if strings.Contains .RawContent "<!--more-->" }}{{ .Summary }}{{ else }}{{ .Content }}{{ end }}
         {{ with .Params.sources }}<p>{{ range $i, $s := . }}{{ if $i }}<br>{{ end }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</p>{{ end }}
       </div>
     </div>
+    {{ if strings.Contains .RawContent "<!--more-->" }}<div class="news-more prose dark:prose-invert">{{ .ContentWithoutSummary }}</div>{{ end }}
     {{ with first 4 (where .CurrentSection.RegularPages.ByDate.Reverse "RelPermalink" "ne" .RelPermalink) }}
       <section class="related"><h2>More news</h2>{{ partial "headlines.html" . }}</section>
     {{ end }}

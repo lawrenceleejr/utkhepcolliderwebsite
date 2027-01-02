@@ -12,7 +12,7 @@
               <div>
                 <h3><a class="quiet-link" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h3>
                 <p class="label small muted"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
-                <div class="story-text">{{ .Content }}</div>
+                <div class="story-text">{{ if strings.Contains .RawContent "<!--more-->" }}{{ .Summary }}<p><a href="{{ .RelPermalink }}">Read more</a></p>{{ else }}{{ .Content }}{{ end }}</div>
               </div>
             </article>
           {{ end }}
@@ -20,10 +20,8 @@
       {{ end }}
     </div>
     <aside id="honors">
-      <h2 class="aside-title">Student and postdoc honors</h2>
-      {{ partial "honor-roll.html" (dict "faculty" false "limit" 0) }}
-      <h2 class="aside-title">Faculty honors</h2>
-      {{ partial "honor-roll.html" (dict "faculty" true "limit" 0) }}
+      <h2 class="aside-title">Honors</h2>
+      {{ partial "honor-roll.html" (dict "limit" 0) }}
     </aside>
   </div>
 {{ end }}

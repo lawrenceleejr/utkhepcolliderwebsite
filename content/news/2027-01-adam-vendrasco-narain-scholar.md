@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read Adam's profile", url: "https://lpc.fnal.gov/programs/graduate-scholars/2027/Adam_Vendrasco.shtml"}
 ---
-Fermilab's LHC Physics Center is supporting Adam for a year of testing Outer Tracker modules and searching for heavy stable charged particles.
+Fermilab's LHC Physics Center is supporting Adam (Lee Group) for a year of testing Outer Tracker modules and searching for heavy stable charged particles.

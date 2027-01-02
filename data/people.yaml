@@ -2,6 +2,7 @@
 # group: faculty, postdoc, graduate, undergraduate, or alumni
 # photo: a file in assets/img/people/ (square works best); leave it out to show initials instead
 # focus: optional, which part of an off-center photo to keep when it is cropped narrow ("24% 50%" is left of center)
+# advisors: whose group they are (or were) in, by last name: ["Holmes"], ["Lee"], ["Spanier"], or more than one
 # email: faculty and postdocs only. Do not list student emails.
 # When someone leaves: change group to alumni, drop any email, and add `now`.
 
@@ -33,46 +34,46 @@
     - {name: "INSPIRE", url: "https://inspirehep.net/authors/987951"}
 
 # --- postdoc ---
-- {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
-- {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
-- {name: "Emery Nibigira", group: postdoc, role: "Postdoc", email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
-- {name: "John Dervan", group: postdoc, role: "Postdoc", email: jdervan@utk.edu, photo: john-dervan.jpg}
+- {name: "Andrés G. Delannoy", group: postdoc, role: "Postdoc", advisors: ["Spanier"], email: delannoy@cern.ch, photo: andres-g-delannoy.jpg}
+- {name: "Sara Fiorendi", group: postdoc, role: "Postdoc", advisors: ["Holmes"], email: sara.fiorendi@cern.ch, photo: sara-fiorendi.jpg}
+- {name: "Emery Nibigira", group: postdoc, role: "Postdoc", advisors: ["Lee"], email: emery.nibigira@cern.ch, photo: emery-nibigira.jpg}
+- {name: "John Dervan", group: postdoc, role: "Postdoc", advisors: ["Holmes", "Lee"], email: jdervan@utk.edu, photo: john-dervan.jpg}
 
 # --- graduate ---
-- {name: "Brandi Skipworth", group: graduate, role: "Graduate student", photo: brandi-skipworth.jpg}
-- {name: "Adam Vendrasco", group: graduate, role: "Graduate student", photo: adam-vendrasco.jpg}
-- {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", photo: nimmitha-karunarathna.jpg}
-- {name: "Johnny Lawless", group: graduate, role: "Graduate student", photo: johnny-lawless.jpg}
-- {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", photo: alaa-adel-abdelhamid.jpg}
-- {name: "Rithika Ganesan", group: graduate, role: "Graduate student", photo: rithika-ganesan.jpg}
-- {name: "Caroline Riggall", group: graduate, role: "Graduate student", photo: caroline-riggall.jpg, focus: "24% 50%"}
-- {name: "Colby Thompson", group: graduate, role: "Graduate student", photo: colby-thompson.jpg}
-- {name: "Shivam", group: graduate, role: "Graduate student", photo: shivam.jpg}
-- {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", photo: aidan-gardner-okearny.jpg}
-- {name: "Jesse Harris", group: graduate, role: "Graduate student", photo: jesse-harris.jpg}
+- {name: "Brandi Skipworth", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: brandi-skipworth.jpg}
+- {name: "Adam Vendrasco", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: adam-vendrasco.jpg}
+- {name: "Nimmitha Karunarathna", group: graduate, role: "Graduate student", advisors: ["Spanier"], photo: nimmitha-karunarathna.jpg}
+- {name: "Johnny Lawless", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: johnny-lawless.jpg}
+- {name: "Alaa Adel Abdelhamid", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: alaa-adel-abdelhamid.jpg}
+- {name: "Rithika Ganesan", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: rithika-ganesan.jpg}
+- {name: "Caroline Riggall", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: caroline-riggall.jpg, focus: "24% 50%"}
+- {name: "Colby Thompson", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: colby-thompson.jpg}
+- {name: "Shivam", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
+- {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
+- {name: "Jesse Harris", group: graduate, role: "Graduate student", advisors: ["Spanier"], photo: jesse-harris.jpg}
 
 # --- undergraduate ---
-- {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", photo: allie-dabney.jpg}
-- {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", photo: jullian-watts.jpg}
-- {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", photo: nathan-whittington.jpg}
-- {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", photo: olivia-clark.jpg}
+- {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: allie-dabney.jpg}
+- {name: "Jullian Watts", group: undergraduate, role: "Undergraduate", advisors: ["Holmes"], photo: jullian-watts.jpg}
+- {name: "Nathan Whittington", group: undergraduate, role: "Undergraduate", advisors: ["Holmes"], photo: nathan-whittington.jpg}
+- {name: "Olivia Clark", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: olivia-clark.jpg}
 
 # --- alumni ---
-- {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}
-- {name: "Daniel Ally", group: alumni, role: "Graduate student, 2026", photo: daniel-ally.jpg}
-- {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", now: "Physics postbacc at Princeton", photo: micah-hillman.jpg}
-- {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
-- {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", photo: devlin-jenkins.jpg}
-- {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", photo: dylan-stewart.jpg}
-- {name: "Jordan Ashley", group: alumni, role: "Undergraduate", photo: jordan-ashley.jpg}
-- {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}
-- {name: "Cordney Nash", group: alumni, role: "Undergraduate", now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
-- {name: "Luke Carpenter", group: alumni, role: "Undergraduate, 2024", now: "Math teacher at Jo Byrns High School", photo: luke-carpenter.jpg}
-- {name: "Lacey Dishman", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at Boston University", photo: lacey-dishman.jpg}
-- {name: "Taylor Sussmane", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at University of Wisconsin, Madison", photo: taylor-sussmane.jpg}
-- {name: "Alexander Tuna", group: alumni, role: "Postdoc, 2024", now: "Computational data scientist and researcher at UCSD", photo: alexander-tuna.jpg}
-- {name: "Charles Bell", group: alumni, role: "Undergraduate, 2024", now: "Graduate student at University of Michigan", photo: charles-bell.jpg}
-- {name: "Wesley Thompson", group: alumni, role: "Undergraduate, 2023", now: "Graduate student at University of New Mexico", photo: wesley-thompson.jpg}
-- {name: "Jesse Farr", group: alumni, role: "Undergraduate, 2022", now: "Graduate student at Yale University", photo: jesse-farr.jpg}
-- {name: "Philipp Wagenknecht", group: alumni, role: "Master's student, 2022", now: "Technician at Brown University", photo: philipp-wagenknecht.jpg}
-- {name: "Himal Acharya", group: alumni, role: "Graduate student, 2021", now: "Postdoc at University of Kentucky", photo: himal-acharya.jpg}
+- {name: "Daisy Kalra", group: alumni, role: "Postdoc, 2026", advisors: ["Holmes", "Lee"], now: "Accelerator division at Fermilab", photo: daisy-kalra.jpg}
+- {name: "Daniel Ally", group: alumni, role: "Graduate student, 2026", advisors: ["Holmes"], photo: daniel-ally.jpg}
+- {name: "Micah Hillman", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], now: "Physics postbacc at Princeton", photo: micah-hillman.jpg}
+- {name: "Everett Hagen", group: alumni, role: "Undergraduate, 2026", advisors: ["Lee"], now: "Graduate student at University of Hawaii", photo: everett-hagen.jpg}
+- {name: "Devlin Jenkins", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes"], photo: devlin-jenkins.jpg}
+- {name: "Dylan Stewart", group: alumni, role: "Undergraduate, 2026", advisors: ["Holmes", "Lee"], photo: dylan-stewart.jpg}
+- {name: "Jordan Ashley", group: alumni, role: "Undergraduate", advisors: ["Holmes"], photo: jordan-ashley.jpg}
+- {name: "Ankush Kanuganti", group: alumni, role: "Postdoc, 2025", advisors: ["Holmes", "Lee"], now: "Postdoc at Brookhaven National Laboratory", photo: ankush-kanuganti.jpg}
+- {name: "Cordney Nash", group: alumni, role: "Undergraduate", advisors: ["Lee"], now: "Nuclear equipment operator at Constellation", photo: cordney-nash.jpg}
+- {name: "Luke Carpenter", group: alumni, role: "Undergraduate, 2024", advisors: ["Holmes"], now: "Math teacher at Jo Byrns High School", photo: luke-carpenter.jpg}
+- {name: "Lacey Dishman", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at Boston University", photo: lacey-dishman.jpg}
+- {name: "Taylor Sussmane", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Wisconsin, Madison", photo: taylor-sussmane.jpg}
+- {name: "Alexander Tuna", group: alumni, role: "Postdoc, 2024", advisors: ["Holmes", "Lee"], now: "Computational data scientist and researcher at UCSD", photo: alexander-tuna.jpg}
+- {name: "Charles Bell", group: alumni, role: "Undergraduate, 2024", advisors: ["Lee"], now: "Graduate student at University of Michigan", photo: charles-bell.jpg}
+- {name: "Wesley Thompson", group: alumni, role: "Undergraduate, 2023", advisors: ["Holmes"], now: "Graduate student at University of New Mexico", photo: wesley-thompson.jpg}
+- {name: "Jesse Farr", group: alumni, role: "Undergraduate, 2022", advisors: ["Holmes"], now: "Graduate student at Yale University", photo: jesse-farr.jpg}
+- {name: "Philipp Wagenknecht", group: alumni, role: "Master's student, 2022", advisors: ["Lee"], now: "Technician at Brown University", photo: philipp-wagenknecht.jpg}
+- {name: "Himal Acharya", group: alumni, role: "Graduate student, 2021", advisors: ["Spanier"], now: "Postdoc at University of Kentucky", photo: himal-acharya.jpg}

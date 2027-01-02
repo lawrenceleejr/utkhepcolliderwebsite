@@ -9,4 +9,4 @@ honors:
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/honors-day-2025/"}
 ---
-Brandi Skipworth won the Fowler-Marion Award, and Caroline Riggall was named an Outstanding Graduate Teaching Assistant.
+Brandi Skipworth (Holmes Group) won the Fowler-Marion Award, and Caroline Riggall (Lee Group) was named an Outstanding Graduate Teaching Assistant.

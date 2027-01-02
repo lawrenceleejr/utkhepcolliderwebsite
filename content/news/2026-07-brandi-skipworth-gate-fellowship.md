@@ -8,4 +8,4 @@ feature: true
 sources:
   - {name: "Read more at UT Physics", url: "https://physics.utk.edu/brandi-skipworth-wins-gate-fellowship/"}
 ---
-It covers a year of work at Oak Ridge on AI-assisted machine vision for assembling tracker modules.
+Brandi (Holmes Group) gets a year of work at Oak Ridge on AI-assisted machine vision for assembling tracker modules.

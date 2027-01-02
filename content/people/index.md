@@ -3,6 +3,8 @@ title: "People"
 description: "Faculty, postdocs, students, and alumni of the UTK collider physics group."
 showBreadcrumbs: false
 ---
+We have people based at UTK, CERN, Fermilab, and Oak Ridge National Laboratory.
+
 {{< people "faculty" >}}
 
 ## Postdocs

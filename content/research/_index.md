@@ -30,7 +30,6 @@ groups:
         text: "Radiation-hard pixel sensors for the CMS upgrade, and detectors that measure how many collisions the LHC delivers."
         faculty: ["Stefan Spanier"]
   - name: "Toward a muon collider"
-    viewer: true # the MAIA 3D viewer, on the Research page only
     topics:
       - title: "Muon collider detectors"
         papers: "muon-collider-detectors"

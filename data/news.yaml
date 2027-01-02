@@ -19,18 +19,18 @@
     - {who: "Adam Vendrasco", prize: "Meenakshi Narain Graduate Scholar, Fermilab LPC"}
 
 - date: "2026-12-16"
-  text: "USMCC2026 meeting co-chaired by Larry Lee: 9 members, 3 plenaries, 2 parallel talks, 4 posters"
+  text: "USMCC2026 meeting co-chaired by Larry: 9 members attended, 3 plenaries, 2 parallel talks, 4 posters"
   url: "https://indico.muoncollider.us/event/66/"
   people: ["Lawrence Lee", "Caroline Riggall", "John (JP) Dervan"]
   image: "img/usmcc2026-group.jpg"
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
 
 - date: "2026-12-10"
-  text: "Huge congratulations to Dr. Daniel Ally (Holmes Group), who defended his dissertation! 🎉🥳🎊"
+  text: "Huge congrats to Dr. Daniel Ally (Holmes Group), who defended his dissertation! 🎉🥳🎊"
   people: ["Daniel Ally"]
 
 - date: "2026-12-05"
-  text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry Lee"
+  text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry"
   url: "https://arxiv.org/abs/2612.08521"
   people: ["Caroline Riggall", "Olivia Clark", "Lawrence Lee"]
 
@@ -85,12 +85,12 @@
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 
 - date: "2026-10-09"
-  text: "Report out from Tova Holmes's AI for muon colliders workshop, co-authored by speakers Larry Lee and JP Dervan (Holmes and Lee Groups)"
+  text: "Report out from Tova's AI for muon colliders workshop, co-authored by speakers Larry and JP Dervan (Holmes and Lee Groups)"
   url: "https://arxiv.org/abs/2610.14303"
   people: ["Tova Holmes", "Lawrence Lee", "John (JP) Dervan"]
 
 - date: "2026-09-21"
-  text: "Annual Reviews article on hard-to-find supersymmetry from Laura Jeanty and Larry Lee"
+  text: "Annual Reviews article on hard-to-find supersymmetry from Laura Jeanty and Larry"
   url: "https://doi.org/10.1146/annurev-nucl-100824-021701"
   people: ["Lawrence Lee"]
   plot: "img/papers/susy-review.png"
@@ -141,7 +141,7 @@
     - {who: "Dylan Stewart", prize: "James W. McConnell Award for Academic Excellence"}
 
 - date: "2026-03-30"
-  text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry Lee"
+  text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry"
   url: "https://arxiv.org/abs/2603.28868"
   people: ["Johnny Lawless", "Caroline Riggall", "Lawrence Lee"]
   plot: "img/papers/higgs-nonlocality.png"
@@ -155,7 +155,7 @@
   image_alt: "A packed wooden hall seen from the stage, with musicians playing acoustic guitars on the left and the crowd on the floor and balcony."
 
 - date: "2026-01-01"
-  text: "Tova Holmes and Larry Lee named LPC Sr Distinguished Researchers"
+  text: "Tova and Larry named LPC Sr Distinguished Researchers"
   url: "https://physics.utk.edu/tova-holmes-and-larry-lee-selected-as-fermilab-distinguished-researchers/"
   people: ["Tova Holmes", "Lawrence Lee"]
   honors:
@@ -177,7 +177,7 @@
   image_alt: "The glowing Cosmic Rayn tent."
 
 - date: "2025-11-24"
-  text: "Tova Holmes named Haslam Family Professor"
+  text: "Tova named Haslam Family Professor"
   url: "https://physics.utk.edu/first-haslam-family-professorships-for-physics/"
   people: ["Tova Holmes"]
   honors:
@@ -192,7 +192,7 @@
   image_alt: "Vertex 2025 attendees in front of a brick building on the UT campus."
 
 - date: "2025-07-09"
-  text: "UT Alumni Association Outstanding Teacher Award for Larry Lee"
+  text: "UT Alumni Association Outstanding Teacher Award for Larry"
   url: "https://our.tennessee.edu/2025/ut-alumni-volunteer-leadership-simpson/"
   people: ["Lawrence Lee", "Tova Holmes"]
   image: "img/outstanding-teacher-2025.jpg"
@@ -202,7 +202,7 @@
     - {who: "Lawrence Lee", prize: "UT Faculty Research Mentor Award", url: "https://physics.utk.edu/people/instructional-faculty/lee-lawrence/"}
 
 - date: "2025-06-24"
-  text: "Tova Holmes talks muon colliders on the BBC's *Science in Action*"
+  text: "Tova talks muon colliders on the BBC's *Science in Action*"
   url: "https://physics.utk.edu/tova-holmes-featured-on-bbc-science-in-action/"
   people: ["Tova Holmes"]
 
@@ -216,18 +216,18 @@
 
 - date: "2025-08-16"
   year_only: true
-  text: "Larry Lee appointed deputy communications coordinator of the US Muon Collider Collaboration"
+  text: "Larry appointed deputy communications coordinator of the US Muon Collider Collaboration"
   url: "https://www.muoncollider.us/collaboration/governance/"
   people: ["Lawrence Lee"]
 
 - date: "2025-08-15"
   # Only the month is known: the page says the leadership was elected in August 2025.
-  text: "Tova Holmes elected vice chair of the US Muon Collider Collaboration"
+  text: "Tova elected vice chair of the US Muon Collider Collaboration"
   url: "https://www.muoncollider.us/collaboration/governance/"
   people: ["Tova Holmes"]
 
 - date: "2025-05-01"
-  text: "Simons grant for Tova Holmes's muon collider work"
+  text: "Simons grant for Tova's muon collider work"
   url: "https://physics.utk.edu/tova-holmes-wins-simons-foundation-support-for-muon-collider-groundwork/"
   people: ["Tova Holmes"]
   honors:
@@ -252,7 +252,7 @@
   image_alt: "How many particles carry 90% of a simulated jet’s momentum, against jet momentum. The number is higher for jets from three-jet events than for jets from Z pairs, and the gap widens with momentum."
 
 - date: "2025-04-15"
-  text: "CMS heavy charged particle search in JHEP, with Larry Lee, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
+  text: "CMS heavy charged particle search in JHEP, with Larry, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
   url: "https://arxiv.org/abs/2410.09164"
   people: ["Lawrence Lee", "Emery Nibigira", "Colby Thompson", "Adam Vendrasco"]
   plot: "img/papers/hscp-ionization.png"
@@ -266,7 +266,7 @@
   credit: "Ana Jovanovic-Hacon (Breakthrough Prize)"
 
 - date: "2025-04-04"
-  text: "Arts and Sciences early career research award for Tova Holmes"
+  text: "Arts and Sciences early career research award for Tova"
   url: "https://physics.utk.edu/holmes-and-johnston-win-cas-honors/"
   people: ["Tova Holmes"]
   credit: "UT College of Arts and Sciences (Tova's research award)"
@@ -276,14 +276,14 @@
     - {who: "Tova Holmes", prize: "Arts & Sciences Excellence in Research and Creative Achievement Award"}
 
 - date: "2025-02-19"
-  text: "Tova Holmes named Sloan Research Fellow"
+  text: "Tova named Sloan Research Fellow"
   url: "https://physics.utk.edu/tova-holmes-named-a-sloan-research-fellow/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Sloan Research Fellowship"}
 
 - date: "2025-02-12"
-  text: "Larry Lee named Cottrell Scholar"
+  text: "Larry named Cottrell Scholar"
   url: "https://physics.utk.edu/larry-lee-named-a-cottrell-scholar/"
   people: ["Lawrence Lee"]
   honors:
@@ -311,7 +311,7 @@
     - {who: "Adam Vendrasco", prize: "Honorable mention for poster design, CPAD workshop"}
 
 - date: "2024-11-22"
-  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Larry Lee as local chair and Tova Holmes on the organizing committee"
+  text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Larry as local chair and Tova on the organizing committee"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Tova Holmes", "Lawrence Lee"]
   credit: "UT Physics and Astronomy (CPAD)"
@@ -346,7 +346,7 @@
     - {who: "Emery Nibigira", prize: "URA Visiting Scholar award"}
 
 - date: "2024-04-03"
-  text: "Cover of *Science* for Charles Bell (Lee Group) and Larry Lee"
+  text: "Cover of *Science* for Charles Bell (Lee Group) and Larry"
   url: "https://physics.utk.edu/the-art-of-muon-collisions/"
   people: ["Charles Bell", "Lawrence Lee"]
   honors:
@@ -354,7 +354,7 @@
     - {who: "Lawrence Lee", prize: "Cover of Science"}
 
 - date: "2024-03-29"
-  text: "Aspen Winter Conference on the future of high energy physics, co-organized by Larry Lee"
+  text: "Aspen Winter Conference on the future of high energy physics, co-organized by Larry"
   url: "https://cerncourier.com/a/a-new-generation-a-new-vision/"
   people: ["Lawrence Lee"]
   credit: "Aspen Winter Conference, via CERN Courier (Aspen)"
@@ -362,14 +362,14 @@
   image_alt: "Conference attendees in winter coats posing in the snow in front of aspen trees."
 
 - date: "2024-03-01"
-  text: "Tova Holmes named Cottrell Scholar"
+  text: "Tova named Cottrell Scholar"
   url: "https://physics.utk.edu/cottrell-scholar-award-for-tova-holmes/"
   people: ["Tova Holmes"]
   honors:
     - {who: "Tova Holmes", prize: "Cottrell Scholar Award"}
 
 - date: "2023-10-23"
-  text: "Quantum Canvases: a week of physics, arts, and humanities events organized by Larry Lee, with CERN and the UT Humanities Center"
+  text: "Quantum Canvases: a week of physics, arts, and humanities events organized by Larry, with CERN and the UT Humanities Center"
   url: "https://artsci.utk.edu/denbocenter/quantum-canvases/"
   people: ["Lawrence Lee"]
   # Event poster, from the Humanities Center story linked above
@@ -387,14 +387,14 @@
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2023-04-28"
-  text: "NSF CAREER Award for Larry Lee"
+  text: "NSF CAREER Award for Larry"
   url: "https://physics.utk.edu/challenging-the-standard-model-lawrence-lee-wins-nsf-career-award/"
   people: ["Lawrence Lee"]
   honors:
     - {who: "Lawrence Lee", prize: "NSF CAREER Award"}
 
 - date: "2023-03-20"
-  text: "Arts and Sciences outreach teaching award for Larry Lee"
+  text: "Arts and Sciences outreach teaching award for Larry"
   url: "https://physics.utk.edu/the-art-of-science/"
   people: ["Lawrence Lee"]
   honors:
@@ -402,7 +402,7 @@
     - {who: "Lawrence Lee", year: 2022, prize: "Society of Physics Students Teacher of the Year", url: "https://www.utk.edu/news/2025/02/12/university-of-tennessee-physicist-named-cottrell-scholar/"}
 
 - date: "2023-02-03"
-  text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova Holmes"
+  text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova"
   url: "https://arxiv.org/abs/2211.05720"
   people: ["Jesse Farr"]
   plot: "img/papers/track-trigger.png"
@@ -426,7 +426,7 @@
   image_alt: "Two stacked oscilloscopes with glowing green drawings on their screens, and Larry behind a laptop under purple stage lights."
 
 - date: "2022-07-06"
-  text: "The Higgs turns 10! *Particle Fever* screening at Central Cinema, organized by Larry Lee"
+  text: "The Higgs turns 10! *Particle Fever* screening at Central Cinema, organized by Larry"
   url: "https://www.ornl.gov/news/celebrate-higgs-discovery-anniversary-free-screening-particle-fever-central-cinema/"
   people: ["Lawrence Lee"]
   image: "img/higgs-four-muon-event.jpg"
@@ -451,7 +451,7 @@
   image_alt: "Number of events falling smoothly with four-muon mass, with data points scattered around a blue background curve."
 
 - date: "2022-06-07"
-  text: "DOE Early Career Award for Tova Holmes"
+  text: "DOE Early Career Award for Tova"
   url: "https://physics.utk.edu/finding-hidden-physics/"
   people: ["Tova Holmes"]
   honors:
@@ -459,7 +459,7 @@
 
 - date: "2022-01-01"
   year_only: true
-  text: "Larry Lee appointed convener of the LHC Long-Lived Particle Working Group"
+  text: "Larry appointed convener of the LHC Long-Lived Particle Working Group"
   url: "https://lpcc.web.cern.ch/lhc-llp-wg"
   people: ["Lawrence Lee"]
 
@@ -479,18 +479,18 @@
   url: "https://www.instagram.com/p/CPJBTilIXpO/"
 
 - date: "2021-08-02"
-  text: "Larry Lee joins the group from Harvard!"
+  text: "Larry joins the group from Harvard!"
   url: "https://cern.ch/larry"
   people: ["Lawrence Lee"]
 
 - date: "2020-10-06"
-  text: "New ATLAS search for displaced leptons from Tova Holmes"
+  text: "New ATLAS search for displaced leptons from Tova"
   url: "https://arxiv.org/abs/2011.07812"
   people: ["Tova Holmes"]
   plot: "img/papers/displaced-leptons.png"
   image_alt: "Nested curves of excluded slepton mass and lifetime, reaching about 800 GeV at lifetimes near 0.1 nanoseconds."
 
 - date: "2020-08-01"
-  text: "Tova Holmes joins the group from Chicago!"
+  text: "Tova joins the group from Chicago!"
   url: "http://tovaholmes.com"
   people: ["Tova Holmes"]

@@ -1,0 +1,9 @@
+{{/* The MAIA detector in 3D, from maia.muoncollider.us. */}}
+{{ $src := "https://maia.muoncollider.us/vr/?embed" }}{{ $attrs := `title="MAIA, a muon collider detector, in 3D" allow="fullscreen *; xr-spatial-tracking *"` | safeHTMLAttr }}
+{{ $still := (resources.Get "img/banners/research.jpg").Fill "1600x900 webp Center q74" }}
+<figure class="embed">
+  <div class="embed-frame" style="background-image: url({{ $still.RelPermalink }})"><iframe data-src="{{ $src }}" {{ $attrs }}></iframe><noscript><iframe src="{{ $src }}" {{ $attrs }}></iframe></noscript></div>
+  <figcaption>MAIA, a muon collider detector we helped design, with example collisions. It also <a class="text-link" href="https://maia.muoncollider.us/vr/">runs full screen</a> and in a VR headset.</figcaption>
+</figure>
+{{/* The viewer is heavy, so the rest of the page loads first. Until then there is a still picture. */}}
+<script>(()=>{const f=document.querySelector(".embed iframe"),go=()=>{f.src=f.dataset.src};document.readyState==="complete"?go():addEventListener("load",go,{once:true})})()</script>

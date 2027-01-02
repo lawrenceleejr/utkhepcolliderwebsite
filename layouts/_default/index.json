@@ -24,6 +24,8 @@
   {{- $words := slice -}}
   {{- range .people }}{{ $words = $words | append . }}{{ end -}}
   {{- range .honors }}{{ $words = $words | append .who .prize }}{{ end -}}
+  {{- /* News uses first names for these two, and people search for full names. */ -}}
+  {{- if in .text "Larry" }}{{ $words = $words | append "Larry Lee" "Lawrence Lee" }}{{ end }}{{ if in .text "Tova" }}{{ $words = $words | append "Tova Holmes" }}{{ end -}}
   {{- $index = $index | append (dict "title" (.text | markdownify | plainify | htmlUnescape) "section" "News" "date" ((time.AsTime .date).Format (cond (.year_only | default false) "2006" "January 2006")) "summary" "" "content" (delimit $words " ") "permalink" (.url | default $news.RelPermalink)) -}}
 {{- end -}}
 {{- range hugo.Data.publications -}}

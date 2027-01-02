@@ -1,6 +1,7 @@
 {{ define "main" }}
   <h1 class="mt-5">{{ .Title }}</h1>
   <div class="prose dark:prose-invert max-w-full mt-4 mb-10 lead">{{ .Content }}</div>
-  {{ partial "programs.html" (dict "viewer" true) }}
+  {{ partial "maia-viewer.html" . }}
+  {{ partial "programs.html" (dict "page" true) }}
   <p class="small muted credits"><a class="text-link" href="{{ site.Home.RelPermalink }}#sponsors">Who sponsors our work</a></p>
 {{ end }}

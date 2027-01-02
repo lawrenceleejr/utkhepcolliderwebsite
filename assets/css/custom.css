@@ -112,27 +112,35 @@ body:has(> .banner) #main-content { padding-top: 7.5rem; }
 .credits { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 
 /* ---------- Depth: frosted glass over pictures, and backgrounds that drift and go out of focus ---------- */
-:root { --glass: rgba(var(--color-neutral-800), 0.7); --glass-edge: rgba(var(--color-neutral), 0.13); }
-body > header::before, .glass, .hero-caption, #site-menu, #search-modal { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); }
+/* --past and --below: how far glass runs past the top and bottom of the window. The tallest iPhone clock area is 68px. */
+:root { --past: 4.5rem; --below: 12rem; --glass: rgba(var(--color-neutral-800), 0.48); --glass-edge: rgba(var(--color-neutral), 0.13); }
+body > header::before, body > header::after, .glass, .hero-caption, #site-menu, #site-menu::backdrop, #search-modal { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); }
 .glass, .hero-caption, #search-modal { border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
 .glass, #search-modal { box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(var(--color-neutral), 0.08); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { :root { --glass: rgba(var(--color-neutral-800), 0.95); } }
 @media (prefers-reduced-transparency: reduce) { :root { --glass: rgb(var(--color-neutral-800)); } }
-/* The header stays in view. It is clear at the top of the page and glass after that. */
-body > header { position: sticky; top: 0; z-index: 50; }
-body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw; border-bottom: 1px solid var(--glass-edge); transition: opacity 200ms; }
-.at-top body > header::before { opacity: 0; }
+body > header, .hero-caption, .feature-lead .feature-body { text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55); }
+/* The header stays in view. It is clear at the top of the page and glass after that.
+   iPhones show the page behind the clock, above the top of the window. ::before is the glass behind the header, and ::after is a second
+   pane for that strip. It has to be separate: glass that starts far off screen loses its blur in Chrome. Safari can also color the
+   strip itself, from the background-color of a full-width header, so the tint is there. */
+body > header { position: sticky; top: 0; z-index: 50; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); background-color: var(--glass); transition: background-color 200ms; }
+.at-top body > header { background-color: transparent; }
+body > header::before, body > header::after { content: ""; position: absolute; z-index: -1; left: 0; width: 100%; pointer-events: none; transition: opacity 200ms; }
+body > header::before { top: 0; bottom: -3rem; clip-path: inset(0 0 3rem); background: linear-gradient(0deg, transparent 3rem, var(--glass-edge) 3rem calc(3rem + 1px), rgba(var(--color-neutral), 0.04) calc(3rem + 1px)); }
+body > header::after { bottom: calc(100% - 3rem); height: calc(var(--past) + 3rem); clip-path: inset(0 0 3rem); background: linear-gradient(rgba(var(--color-neutral), 0.04) 0 0), var(--glass); }
+.at-top body > header::before, .at-top body > header::after { opacity: 0; }
 #search-query:focus { border-color: rgb(var(--color-primary-500)); outline: none; box-shadow: none; }
 #search-results li a:not(:hover, :focus) { background: rgba(var(--color-neutral), 0.07); }
-#search-wrapper { background: rgba(var(--color-neutral-900), 0.5); -webkit-backdrop-filter: none; backdrop-filter: none; }
+#search-wrapper { background: rgba(var(--color-neutral-900), 0.5); box-shadow: 0 0 0 var(--past) rgba(var(--color-neutral-900), 0.5); -webkit-backdrop-filter: none; backdrop-filter: none; }
 .scene { position: absolute; inset: 0; overflow: clip; }
-.scene-move { position: absolute; inset: -12px; translate: calc(var(--mx, 0) * -14px) calc(var(--my, 0) * -10px); transition: translate 500ms ease-out; }
+.scene-move { position: absolute; inset: -12px; translate: calc(var(--mx, 0) * -20px) calc(var(--my, 0) * -14px); transition: translate 500ms ease-out; }
 .scene img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; margin: 0; }
 .scene .soft-side { -webkit-mask-image: linear-gradient(90deg, #000 25%, transparent 60%); mask-image: linear-gradient(90deg, #000 25%, transparent 60%); }
 .scene .soft-all { opacity: 0; }
-@keyframes drift { to { transform: translateY(9rem); } }
+@keyframes drift { to { transform: translateY(14rem); } }
 @keyframes defocus { to { opacity: 1; } }
-@keyframes drift-past { from { transform: translateY(-3.5rem); } to { transform: translateY(3.5rem); } }
+@keyframes drift-past { from { transform: translateY(-5rem); } to { transform: translateY(5rem); } }
 @keyframes focus-past { 0%, 100% { opacity: 1; } 35%, 65% { opacity: 0; } }
 @supports (animation-timeline: scroll()) {
   .hero .scene-move, .banner .scene-move { animation: drift linear both; animation-timeline: scroll(root); animation-range: 0 40rem; }
@@ -140,7 +148,7 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
   /* The Research glass fills a phone's screen, so its background stays still there. */
   @media (min-width: 640px) {
     .band { view-timeline: --band; }
-    .band .scene-move { inset-block: -4rem; animation: drift-past linear both; animation-timeline: --band; }
+    .band .scene-move { inset-block: -5.5rem; animation: drift-past linear both; animation-timeline: --band; }
     .band .soft-all { animation: focus-past linear both; animation-timeline: --band; }
   }
 }
@@ -197,7 +205,12 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
 
 .no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-700)); }
 
-#site-menu { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem; border: 0; overflow-y: auto; color: inherit; }
+/* The menu runs on past the bottom of the window, behind the phone's own bar. Its ::backdrop is the strip behind the clock. */
+#site-menu { position: fixed; inset: 0 0 auto; width: 100vw; height: calc(100dvh + var(--below)); max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem calc(5rem + var(--below)); border: 0; overflow-y: auto; color: inherit; }
+/* While the menu is open, the page behind it stays put. Only a very short screen lets the menu itself scroll. */
+html:has(#site-menu[open]) { overflow: hidden; }
+#site-menu { overscroll-behavior: contain; touch-action: none; }
+@media (max-height: 560px) { #site-menu { touch-action: pan-y; } }
 #site-menu nav { display: grid; gap: 0.5rem; width: fit-content; margin: 0 auto; }
 #site-menu nav a { padding: 0.35rem 0.75rem; font-size: 1.5rem; font-weight: 650; line-height: 1.5; }
 #site-menu nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
@@ -205,10 +218,13 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
 /* The menu fades in while its links settle by a few pixels, and closes a little faster. Older browsers just show and hide it. */
 #site-menu { z-index: 60; opacity: 0; pointer-events: none; transition: opacity 140ms ease-in, display 140ms allow-discrete, overlay 140ms allow-discrete; }
 #site-menu nav { transform: translateY(-0.5rem); transition: transform 140ms ease-in; }
-#site-menu::backdrop { background: none; }
+#site-menu::backdrop { inset: calc(-1 * var(--past)) 0 auto; height: calc(var(--past) + 3rem); clip-path: inset(0 0 3rem); opacity: 0; transition: opacity 140ms ease-in, display 140ms allow-discrete, overlay 140ms allow-discrete; }
+#site-menu[open]::backdrop { opacity: 1; transition-duration: 200ms; }
+/* Browsers can lose the blur along the bottom edge of glass. The menu darkens there, and the header's glass runs on below and is cut back. */
+#site-menu { background: linear-gradient(0deg, rgba(var(--color-neutral-800), 0.95) var(--below), rgba(var(--color-neutral-800), 0.8) calc(1.5rem + var(--below)), rgba(var(--color-neutral-800), 0) calc(4.5rem + var(--below))), var(--glass); }
 #site-menu[open] { opacity: 1; pointer-events: auto; transition-duration: 200ms; transition-timing-function: ease-out; }
 #site-menu[open] nav { transform: none; transition: transform 260ms cubic-bezier(0.2, 0.7, 0.3, 1); }
-@starting-style { #site-menu[open] { opacity: 0; } #site-menu[open] nav { transform: translateY(-0.5rem); } }
+@starting-style { #site-menu[open], #site-menu[open]::backdrop { opacity: 0; } #site-menu[open] nav { transform: translateY(-0.5rem); } }
 #search-button-mobile, #menu-button { min-width: 2.75rem; min-height: 2.75rem; display: inline-grid; place-items: center; }
 .main-menu .md\:hidden:has(#menu-button) { gap: 0; margin-right: -0.75rem; }
 .search-status { margin: 0; padding: 0.5rem 0.75rem; font-size: var(--t-small); color: var(--muted); }
@@ -249,7 +265,7 @@ body > header::before { content: ""; position: absolute; z-index: -1; top: 0; bo
   .feature-lead:not(:has(.plot-thumb)) .feature-body { align-self: end; margin: 0 1rem; padding: 0.9rem 1.15rem 1rem; }
   .feature-lead:not(:has(.plot-thumb)) .faces { margin-bottom: 4.5rem; }
   .feature-lead:not(:has(.plot-thumb)) .feature-text { margin: 0; }
-  .feature-lead:not(:has(.plot-thumb)) .feature-body { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
+  .feature-lead:not(:has(.plot-thumb)) .feature-body { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
   .feature-lead .label { color: rgb(var(--color-neutral-100)); }
 }
 .honors { width: 100%; border-collapse: collapse; line-height: 1.4; font-size: 1.0625rem; }
@@ -338,8 +354,9 @@ figure.photo.narrow { max-width: 30rem; }
 @media (max-width: 639.98px) { .photo-row { gap: 1rem 0.75rem; } .photo-row-2, .photo-row-4 { grid-template-columns: 1fr 1fr; } }
 .faces.plot-thumb img { object-fit: contain; background: #fff; }
 .prose figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); max-width: 62ch; margin-top: 0.75rem; }
-.program-list .embed { grid-column: 1 / -1; margin: 0.5rem 0 0; }
-.embed-frame { aspect-ratio: 4 / 3; background-size: cover; background-position: center; }
+.embed { margin: 0 0 2.5rem; }
+.embed-frame { aspect-ratio: 4 / 3; max-height: 75vh; width: 100%; background-size: cover; background-position: center; }
+@media (min-width: 768px) { .embed-frame { aspect-ratio: 16 / 9; } }
 .embed iframe { display: block; width: 100%; height: 100%; border: 0; }
 .embed figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); margin-top: 0.5rem; }
 .article-content:has(.calendar), div:has(> .article-content .calendar) { max-width: none; width: 100%; }
@@ -381,8 +398,8 @@ figure.photo.narrow { max-width: 30rem; }
 @media print {
   :root { --color-neutral: 20, 18, 16; --color-neutral-50: 20, 18, 16; --color-neutral-100: 20, 18, 16; --color-neutral-200: 30, 27, 24; --color-neutral-300: 40, 36, 32; --color-neutral-400: 80, 74, 68; --color-neutral-700: 205, 198, 190; --color-neutral-800: 255, 255, 255; --color-primary-400: 166, 75, 0; }
   html { color-scheme: light; }
-  .banner, .scene, .hero::after, .hero-caption, .band::after, .main-menu nav, header::before { display: none; }
-  body > header { position: static; }
+  .banner, .scene, .hero::after, .hero-caption, .band::after, .main-menu nav, header::before, header::after { display: none; }
+  body > header { position: static; background: none; }
   .glass, .feature-lead .feature-body { background: none; border: 0; box-shadow: none; padding: 0; margin-inline: 0; }
   #main-content .hero h1, .hero .lead { color: #141210; }
   #main-content h1 { text-shadow: none; }

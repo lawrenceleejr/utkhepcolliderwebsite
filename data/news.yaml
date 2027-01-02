@@ -83,6 +83,13 @@
   url: "https://arxiv.org/abs/2610.14303"
   people: ["Tova Holmes", "Lawrence Lee", "John (JP) Dervan"]
 
+- date: "2026-09-21"
+  text: "Annual Reviews article on hard-to-find supersymmetry from Laura Jeanty and Larry Lee"
+  url: "https://doi.org/10.1146/annurev-nucl-100824-021701"
+  people: ["Lawrence Lee"]
+  plot: "img/papers/susy-review.png"
+  image_alt: "Excluded cross section against acceptance times efficiency for a range of LHC searches. Two curves mark the best limit possible with 36 and 139 inverse femtobarns."
+
 - date: "2026-09-09"
   text: "Summer at Brookhaven for Allie Dabney (Lee Group)"
   url: "https://physics.utk.edu/a-suli-summer-for-physics-undergraduates/"
@@ -171,6 +178,13 @@
     - {who: "Brandi Skipworth", prize: "Fowler-Marion Award"}
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
+
+- date: "2025-04-15"
+  text: "CMS heavy charged particle search in JHEP, with Larry Lee, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
+  url: "https://arxiv.org/abs/2410.09164"
+  people: ["Lawrence Lee", "Emery Nibigira", "Colby Thompson", "Adam Vendrasco"]
+  plot: "img/papers/hscp-ionization.png"
+  image_alt: "Ionization against momentum. Simulated heavy particles form bands well above the small gray patch of data near 3 MeV per centimeter."
 
 - date: "2025-04-05"
   text: "Breakthrough Prize for the LHC experiments, us included"

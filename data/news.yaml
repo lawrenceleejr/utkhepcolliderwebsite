@@ -56,6 +56,11 @@
   honors:
     - {who: "Caroline Riggall", prize: "Winner, Fermilab Physics Slam"}
 
+- date: "2026-11-15"
+  # Only the month is known.
+  text: "Tova elected member-at-large of the APS DPF executive committee, starting January 2027"
+  people: ["Tova Holmes"]
+
 - date: "2026-10-06"
   text: "URA Visiting Scholar awards for Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall, and Adam Vendrasco (both Lee Group)"
   url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"

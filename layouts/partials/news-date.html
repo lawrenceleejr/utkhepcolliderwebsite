@@ -1,2 +1,2 @@
 {{/* Context: dict "item" . "format" "Jan 2006" */}}
-{{- with time.AsTime .item.date }}<time datetime="{{ .Format "2006-01" }}">{{ .Format $.format }}</time>{{ end -}}
+{{- with time.AsTime .item.date }}<time datetime="{{ .Format (cond ($.item.year_only | default false) "2006" "2006-01") }}">{{ .Format (cond ($.item.year_only | default false) "2006" $.format) }}</time>{{ end -}}

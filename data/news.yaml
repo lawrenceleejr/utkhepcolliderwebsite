@@ -1,7 +1,7 @@
 # Every news item, in any order (the site sorts by date). Each one is a short headline.
 # date:    when it happened, as YYYY-MM-DD. Only the month and year are shown.
 # year_only: optional. `year_only: true` shows just the year, for when the month is not known.
-# text:    the headline: a short fragment with no period at the end. After a student's or postdoc's name, say whose group they are in.
+# text:    the headline: a short fragment with no period at the end. Do not add whose group someone is in.
 # url:     optional. An outside page about it. Check https://physics.utk.edu for a department story first.
 # people:  optional. Adds their portraits. Names exactly as in data/people.yaml.
 # honors:  optional. One line per prize, for the honors list and the People page. Add `alum: true` if they had
@@ -12,11 +12,11 @@
 # The five newest items are the ones with pictures at the top of the home page.
 
 - date: "2027-01-02"
-  text: "Sara Fiorendi (Holmes Group) off to a staff position at Harvard, working on ATLAS"
+  text: "Sara Fiorendi off to a staff position at Harvard, working on ATLAS"
   people: ["Sara Fiorendi"]
 
 - date: "2027-01-01"
-  text: "Adam Vendrasco (Lee Group) named 2027 Narain Graduate Scholar"
+  text: "Adam Vendrasco named 2027 Narain Graduate Scholar"
   url: "https://lpc.fnal.gov/programs/graduate-scholars/2027/Adam_Vendrasco.shtml"
   people: ["Adam Vendrasco"]
   honors:
@@ -30,11 +30,11 @@
   image_alt: "More than a hundred people from the meeting standing together on a long garden staircase."
 
 - date: "2026-12-10"
-  text: "Huge congrats to Dr. Daniel Ally (Holmes Group), who defended his dissertation! 🎉🥳🎊"
+  text: "Huge congrats to Dr. Daniel Ally, who defended his dissertation! 🎉🥳🎊"
   people: ["Daniel Ally"]
 
 - date: "2026-12-05"
-  text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry"
+  text: "μCATALYST summer for Caroline Riggall and Olivia Clark, program co-led and report edited by Larry"
   url: "https://arxiv.org/abs/2612.08521"
   people: ["Caroline Riggall", "Olivia Clark", "Lawrence Lee"]
 
@@ -46,11 +46,11 @@
   image_alt: "Three people with name tags talking next to research posters, one of them explaining something with both hands."
 
 - date: "2026-11-01"
-  text: "Daisy Kalra (Holmes and Lee Groups) off to Fermilab's accelerator division"
+  text: "Daisy Kalra off to Fermilab's accelerator division"
   people: ["Daisy Kalra"]
 
 - date: "2026-11-19"
-  text: "Caroline Riggall (Lee Group) wins the Fermilab Physics Slam!"
+  text: "Caroline Riggall wins the Fermilab Physics Slam!"
   url: "https://events.fnal.gov/events/event/physics-slam/"
   people: ["Caroline Riggall"]
   honors:
@@ -62,7 +62,7 @@
   people: ["Tova Holmes"]
 
 - date: "2026-10-06"
-  text: "URA Visiting Scholar awards for Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall, and Adam Vendrasco (both Lee Group)"
+  text: "URA Visiting Scholar awards for Alaa Adel Abdelhamid, Caroline Riggall, and Adam Vendrasco"
   url: "https://ura-hq.org/high-energy-physics-user-community/ura-visiting-scholars-program/vsp-awardees/"
   people: ["Alaa Adel Abdelhamid", "Caroline Riggall", "Adam Vendrasco"]
   honors:
@@ -71,14 +71,14 @@
     - {who: "Adam Vendrasco", year: 2027, prize: "URA Visiting Scholar award"}
 
 - date: "2026-10-01"
-  text: "CMS Breakthrough Prize PhD Award for Johnny Lawless (Lee Group)"
+  text: "CMS Breakthrough Prize PhD Award for Johnny Lawless"
   url: "https://cms.cern/news/2026-cms-breakthrough-prize-phd-awards"
   people: ["Johnny Lawless"]
   honors:
     - {who: "Johnny Lawless", year: 2027, prize: "CMS Breakthrough Prize PhD Award"}
 
 - date: "2026-10-05"
-  text: "DPF poster prizes for Caroline Riggall (Lee Group) and Aidan Gardner-O'Kearny (Holmes Group)"
+  text: "DPF poster prizes for Caroline Riggall and Aidan Gardner-O'Kearny"
   url: "https://physics.utk.edu/poster-prizes-for-particle-physics-students/"
   people: ["Caroline Riggall", "Aidan Gardner-O'Kearny"]
   honors:
@@ -86,7 +86,7 @@
     - {who: "Aidan Gardner-O'Kearny", prize: "Poster prize, APS Division of Particles and Fields meeting"}
 
 - date: "2026-10-27"
-  text: "DOE SCGSR awards for Colby Thompson (Lee Group) and alum Jesse Farr (Holmes Group)"
+  text: "DOE SCGSR awards for Colby Thompson and alum Jesse Farr"
   url: "https://physics.utk.edu/cms-breakthrough-and-doe-scgsr-awards-for-ut-physics/"
   people: ["Colby Thompson"]
   honors:
@@ -94,7 +94,7 @@
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
 
 - date: "2026-10-09"
-  text: "Report out from Tova's AI for muon colliders workshop, co-authored by speakers Larry and JP Dervan (Holmes and Lee Groups)"
+  text: "Report out from Tova's AI for muon colliders workshop, co-authored by speakers Larry and JP Dervan"
   url: "https://arxiv.org/abs/2610.14303"
   people: ["Tova Holmes", "Lawrence Lee", "John (JP) Dervan"]
 
@@ -106,16 +106,16 @@
   image_alt: "Excluded cross section against acceptance times efficiency for a range of LHC searches. Two curves mark the best limit possible with 36 and 139 inverse femtobarns."
 
 - date: "2026-09-09"
-  text: "Summer at Brookhaven for Allie Dabney (Lee Group)"
+  text: "Summer at Brookhaven for Allie Dabney"
   url: "https://physics.utk.edu/a-suli-summer-for-physics-undergraduates/"
   people: ["Allie Dabney"]
 
 - date: "2026-08-15"
-  text: "Micah Hillman (Holmes and Lee Groups) off to a Princeton postbacc"
+  text: "Micah Hillman off to a Princeton postbacc"
   people: ["Micah Hillman"]
 
 - date: "2026-07-15"
-  text: "Huge congrats to Dr. Nimmitha Karunarathna (Spanier Group), who defended his dissertation and is now a postdoc in the group! 🎉🥳🎊"
+  text: "Huge congrats to Dr. Nimmitha Karunarathna, who defended his dissertation and is now a postdoc in the group! 🎉🥳🎊"
   people: ["Nimmitha Karunarathna"]
 
 - date: "2026-07-10"
@@ -125,14 +125,14 @@
   image_alt: "Upper limits on the SUEP cross section against mediator mass, for the new scouting search and the earlier offline search."
 
 - date: "2026-07-16"
-  text: "GATE Fellowship for Brandi Skipworth (Holmes Group)"
+  text: "GATE Fellowship for Brandi Skipworth"
   url: "https://physics.utk.edu/brandi-skipworth-wins-gate-fellowship/"
   people: ["Brandi Skipworth"]
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
 
 - date: "2026-06-29"
-  text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
+  text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy"
   url: "https://cms.cern/news/end-run-3"
   people: ["Andrés G. Delannoy"]
   credit: "A. Delannoy/CERN (Run 3)"
@@ -140,25 +140,25 @@
   image_alt: "People in the CMS control room seen from behind, in matching shirts that say LHC Run3 Finisher."
 
 - date: "2026-05-12"
-  text: "First place at the undergraduate research symposium for Jullian Watts (Holmes Group)"
+  text: "First place at the undergraduate research symposium for Jullian Watts"
   url: "https://physics.utk.edu/excellence-across-the-board/"
   people: ["Jullian Watts"]
   honors:
     - {who: "Jullian Watts", prize: "First place, Arts & Sciences Undergraduate Research Symposium"}
 
 - date: "2026-05-07"
-  text: "Honors Day award for alum Dylan Stewart (Holmes and Lee Groups)"
+  text: "Honors Day award for alum Dylan Stewart"
   url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"
   people: ["Dylan Stewart"]
   honors:
     - {who: "Dylan Stewart", alum: true, prize: "James W. McConnell Award for Academic Excellence"}
 
 - date: "2026-04-15"
-  text: "Huge congrats to Dr. Jesse Harris (Spanier Group): dissertation defended, now a postdoc in the group! 🎉🥳🎊"
+  text: "Huge congrats to Dr. Jesse Harris: dissertation defended, now a postdoc in the group! 🎉🥳🎊"
   people: ["Jesse Harris"]
 
 - date: "2026-03-30"
-  text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry"
+  text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall, and Larry"
   url: "https://arxiv.org/abs/2603.28868"
   people: ["Johnny Lawless", "Caroline Riggall", "Lawrence Lee"]
   plot: "img/papers/higgs-nonlocality.png"
@@ -180,7 +180,7 @@
     - {who: "Lawrence Lee", prize: "LPC Senior Distinguished Researcher"}
 
 - date: "2026-01-15"
-  text: "Mel Month Scholarship for Caroline Riggall (Lee Group)"
+  text: "Mel Month Scholarship for Caroline Riggall"
   url: "https://uspas.fnal.gov/"
   people: ["Caroline Riggall"]
   honors:
@@ -201,7 +201,7 @@
     - {who: "Tova Holmes", prize: "Haslam Family Professorship"}
 
 - date: "2025-08-29"
-  text: "We hosted Vertex 2025! Stefan Spanier on the organizing committee, with help from Jesse Harris (Spanier Group)"
+  text: "We hosted Vertex 2025! Stefan Spanier on the organizing committee, with help from Jesse Harris"
   url: "https://physics.utk.edu/vertex-2025-comes-to-rocky-top/"
   people: ["Stefan Spanier", "Jesse Harris"]
   credit: "UT Physics and Astronomy (Vertex 2025)"
@@ -224,7 +224,7 @@
   people: ["Tova Holmes"]
 
 - date: "2025-08-20"
-  text: "USMCC2025 best poster for Rithika Ganesan (Holmes Group), honorable mention for Caroline Riggall (Lee Group)"
+  text: "USMCC2025 best poster for Rithika Ganesan, honorable mention for Caroline Riggall"
   url: "https://indico.uchicago.edu/event/479/contributions/"
   people: ["Rithika Ganesan", "Caroline Riggall"]
   honors:
@@ -269,7 +269,7 @@
   image_alt: "How many particles carry 90% of a simulated jet’s momentum, against jet momentum. The number is higher for jets from three-jet events than for jets from Z pairs, and the gap widens with momentum."
 
 - date: "2025-04-15"
-  text: "CMS heavy charged particle search in JHEP, with Larry, Emery Nibigira, Colby Thompson, and Adam Vendrasco (Lee Group)"
+  text: "CMS heavy charged particle search in JHEP, with Larry, Emery Nibigira, Colby Thompson, and Adam Vendrasco"
   url: "https://arxiv.org/abs/2410.09164"
   people: ["Lawrence Lee", "Emery Nibigira", "Colby Thompson", "Adam Vendrasco"]
   plot: "img/papers/hscp-ionization.png"
@@ -307,21 +307,21 @@
     - {who: "Lawrence Lee", prize: "Cottrell Scholar Award"}
 
 - date: "2025-01-31"
-  text: "Meet MAIA, a detector concept for a 10 TeV muon collider, with Charles Bell (Lee Group), Micah Hillman, JP Dervan, and Alex Tuna (all Holmes and Lee Groups)"
+  text: "Meet MAIA, a detector concept for a 10 TeV muon collider, with Charles Bell, Micah Hillman, JP Dervan, and Alex Tuna"
   url: "https://arxiv.org/abs/2502.00181"
   people: ["Charles Bell", "Micah Hillman", "John (JP) Dervan", "Alexander Tuna", "Tova Holmes", "Lawrence Lee"]
   image: "img/maia-detector.jpg"
   image_alt: "Cutaway rendering of the MAIA detector, with the tracker at the center and the muon system on the outside."
 
 - date: "2025-01-01"
-  text: "Emery Nibigira (Lee Group) named LPC Distinguished Researcher"
+  text: "Emery Nibigira named LPC Distinguished Researcher"
   url: "https://lpc.fnal.gov/fellows/2025/Emery_Nibigira.shtml"
   people: ["Emery Nibigira"]
   honors:
     - {who: "Emery Nibigira", prize: "LPC Distinguished Researcher"}
 
 - date: "2024-11-26"
-  text: "CPAD poster design honorable mention for Adam Vendrasco (Lee Group)"
+  text: "CPAD poster design honorable mention for Adam Vendrasco"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Adam Vendrasco"]
   honors:
@@ -336,14 +336,14 @@
   image_alt: "A large crowd of CPAD 2024 attendees in front of Ayres Hall on the UT campus."
 
 - date: "2024-06-27"
-  text: "NSF GRFP for Charles Bell (Lee Group), off to Michigan!"
+  text: "NSF GRFP for Charles Bell, off to Michigan!"
   url: "https://physics.utk.edu/four-ut-physics-students-win-doe-scgsr-support/"
   people: ["Charles Bell"]
   honors:
     - {who: "Charles Bell", prize: "NSF Graduate Research Fellowship"}
 
 - date: "2024-05-16"
-  text: "Stelson Fellowship for Johnny Lawless (Lee Group)"
+  text: "Stelson Fellowship for Johnny Lawless"
   url: "https://physics.utk.edu/honors-day-2024-2/"
   people: ["Johnny Lawless"]
   honors:
@@ -355,7 +355,7 @@
     - {who: "Lawrence Lee", prize: "Graduate Physics Society Research Advisor of the Year"}
 
 - date: "2024-05-20"
-  text: "Lindau meeting and URA award for Emery Nibigira (Lee Group)"
+  text: "Lindau meeting and URA award for Emery Nibigira"
   url: "https://engineering.tamu.edu/news/2024/05/texas-am-hosts-promising-young-scientists-ahead-of-prestigious-nobel-laureate-meetings.html"
   people: ["Emery Nibigira"]
   honors:
@@ -363,7 +363,7 @@
     - {who: "Emery Nibigira", prize: "URA Visiting Scholar award"}
 
 - date: "2024-04-03"
-  text: "Cover of *Science* for Charles Bell (Lee Group) and Larry"
+  text: "Cover of *Science* for Charles Bell and Larry"
   url: "https://physics.utk.edu/the-art-of-muon-collisions/"
   people: ["Charles Bell", "Lawrence Lee"]
   honors:
@@ -394,7 +394,7 @@
   image_alt: "Quantum Canvases poster with a large pixelated blue eye and particle tracks for lashes."
 
 - date: "2023-05-16"
-  text: "Honors Day awards for Charles Bell and Taylor Sussmane (both Lee Group)"
+  text: "Honors Day awards for Charles Bell and Taylor Sussmane"
   url: "https://physics.utk.edu/honors-day-2023/"
   people: ["Charles Bell", "Taylor Sussmane"]
   honors:
@@ -419,14 +419,14 @@
     - {who: "Lawrence Lee", year: 2022, prize: "Society of Physics Students Teacher of the Year", url: "https://www.utk.edu/news/2025/02/12/university-of-tennessee-physicist-named-cottrell-scholar/"}
 
 - date: "2023-02-03"
-  text: "Track trigger paper in JHEP from Jesse Farr (Holmes Group) and Tova"
+  text: "Track trigger paper in JHEP from Jesse Farr and Tova"
   url: "https://arxiv.org/abs/2211.05720"
   people: ["Jesse Farr"]
   plot: "img/papers/track-trigger.png"
   image_alt: "Five efficiency curves against scalar mass. The efficiency is highest when the trigger keeps tracks down to 0.5 GeV and close to zero at 10 GeV."
 
 - date: "2022-11-09"
-  text: "Best oral presentation for Jesse Harris (Spanier Group) at the National Society of Black Physicists conference"
+  text: "Best oral presentation for Jesse Harris at the National Society of Black Physicists conference"
   url: "https://physics.utk.edu/explaining-physics-beyond-the-textbooks/"
   people: ["Jesse Harris"]
   credit: "National Society of Black Physicists (Jesse Harris)"
@@ -461,7 +461,7 @@
   url: "https://home.cern/news/news/accelerators/third-run-large-hadron-collider-has-successfully-started"
 
 - date: "2022-06-08"
-  text: "Rare Higgs and Z decay paper from Himal Acharya (Spanier Group)"
+  text: "Rare Higgs and Z decay paper from Himal Acharya"
   url: "https://arxiv.org/abs/2206.03525"
   people: ["Himal Acharya"]
   plot: "img/papers/rare-higgs.png"

@@ -7,7 +7,7 @@
 #          already left the group, and `year: 2027` if the award is for a different year than `date`.
 # image:   optional. A photo in assets/img/ to use instead of portraits, with image_alt.
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
-# feature: true puts it among the five at the top of the home page. Add `lead: true` for the large spot.
+# The five newest items are the ones with pictures at the top of the home page.
 
 - date: "2027-01-01"
   text: "Adam Vendrasco (Lee Group) is a 2027 Narain Graduate Scholar at Fermilab's LHC Physics Center."
@@ -15,7 +15,6 @@
   people: ["Adam Vendrasco"]
   honors:
     - {who: "Adam Vendrasco", prize: "Meenakshi Narain Graduate Scholar, Fermilab LPC"}
-  feature: true
 
 - date: "2026-12-16"
   text: "At least nine of us went to the US Muon Collider meeting at Stanford, which Larry Lee co-chaired, and gave three plenaries, two parallel talks, and four posters."
@@ -31,6 +30,8 @@
   text: "We helped throw a reunion at Stanford for people who left particle physics for industry."
   url: "https://hepalumni.muoncollider.us"
   people: ["Lawrence Lee"]
+  image: "img/alumni-reunion-talk.jpg"
+  image_alt: "A speaker in front of a large screen and rows of people at long tables."
 
 - date: "2026-11-01"
   text: "Daisy Kalra (Holmes and Lee Groups) left us for a job in Fermilab's accelerator division."
@@ -42,7 +43,6 @@
   people: ["Caroline Riggall"]
   honors:
     - {who: "Caroline Riggall", prize: "Winner, Fermilab Physics Slam"}
-  feature: true
 
 - date: "2026-10-06"
   text: "Alaa Adel Abdelhamid (Holmes Group), Caroline Riggall (Lee Group), and Adam Vendrasco (Lee Group) are all going to be URA Visiting Scholars at Fermilab."
@@ -59,8 +59,6 @@
   people: ["Johnny Lawless"]
   honors:
     - {who: "Johnny Lawless", year: 2027, prize: "CMS Breakthrough Prize PhD Award"}
-  feature: true
-  lead: true
 
 - date: "2026-10-05"
   text: "Caroline Riggall (Lee Group) and Aidan Gardner-O'Kearny (Holmes Group) won poster prizes at the DPF meeting at Fermilab."
@@ -77,7 +75,6 @@
   honors:
     - {who: "Colby Thompson", year: 2027, prize: "DOE Office of Science Graduate Student Research award"}
     - {who: "Jesse Farr", alum: true, prize: "DOE Office of Science Graduate Student Research award"}
-  feature: true
 
 - date: "2026-10-09"
   text: "Tova Holmes chaired a workshop on using AI to design muon colliders, and the report is out."
@@ -105,7 +102,6 @@
   people: ["Brandi Skipworth"]
   honors:
     - {who: "Brandi Skipworth", prize: "GATE Fellowship"}
-  feature: true
 
 - date: "2026-05-12"
   text: "Jullian Watts (Holmes Group) won first place at the undergraduate research symposium for a project on finding electrons at a muon collider."
@@ -113,7 +109,6 @@
   people: ["Jullian Watts"]
   honors:
     - {who: "Jullian Watts", prize: "First place, Arts & Sciences Undergraduate Research Symposium"}
-  feature: true
 
 - date: "2026-05-07"
   text: "Dylan Stewart (Holmes and Lee Groups) got an award at Honors Day."
@@ -158,7 +153,6 @@
   honors:
     - {who: "Rithika Ganesan", prize: "Best poster, US Muon Collider Collaboration meeting"}
     - {who: "Caroline Riggall", prize: "Honorable mention, US Muon Collider Collaboration meeting"}
-  feature: true
 
 - date: "2025-05-01"
   text: "Tova Holmes won a Simons grant for muon collider work with Isobel Ojalvo at Princeton and Karri DiPetrillo at Chicago."
@@ -200,7 +194,6 @@
   people: ["Emery Nibigira"]
   honors:
     - {who: "Emery Nibigira", prize: "LPC Distinguished Researcher"}
-  feature: true
 
 - date: "2024-11-26"
   text: "Adam Vendrasco (Lee Group) won a poster prize at CPAD, which we hosted with Oak Ridge."
@@ -215,7 +208,6 @@
   people: ["Charles Bell"]
   honors:
     - {who: "Charles Bell", prize: "NSF Graduate Research Fellowship"}
-  feature: true
 
 - date: "2024-05-16"
   text: "Johnny Lawless (Lee Group) won the Stelson Fellowship, one of seven (!) awards for the group at Honors Day."
@@ -240,7 +232,6 @@
   honors:
     - {who: "Charles Bell", prize: "Cover of Science"}
     - {who: "Lawrence Lee", prize: "Cover of Science"}
-  feature: true
 
 - date: "2024-03-01"
   text: "Tova Holmes is a Cottrell Scholar."

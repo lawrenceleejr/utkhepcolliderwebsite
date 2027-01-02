@@ -72,6 +72,7 @@ Good examples:
 ## Pages
 
 - **Research:** short paragraphs on one page, with no separate page for each topic. The MAIA 3D viewer is at the top of this page.
+- **Publications:** sections by topic, with "Potpourri" last for papers outside our usual physics, like education and outreach.
 - **Outreach:** describe past projects in the past tense. Keep photos small, with no captions.
 - **Resources:** keep the tips for success easy to find.
 - **Home:** the big headline is "HEP Colliders and Accelerators at UTK". The group's name everywhere else is still "UTK High Energy Colliders". The short lists are titled "Recent honors" and "Our alumni went on to". The sponsor logos are titled "Support from".

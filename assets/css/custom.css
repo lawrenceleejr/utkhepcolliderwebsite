@@ -249,7 +249,7 @@ figure.photo.narrow { max-width: 30rem; }
 .prose figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); max-width: 62ch; margin-top: 0.75rem; }
 .program-list .embed { grid-column: 1 / -1; margin: 0.5rem 0 0; }
 .embed iframe { display: block; width: 100%; aspect-ratio: 4 / 3; border: 0; }
-.embed figcaption { font-size: var(--t-small); color: var(--muted); margin-top: 0.5rem; }
+.embed figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); margin-top: 0.5rem; }
 .article-content:has(.calendar), div:has(> .article-content .calendar) { max-width: none; width: 100%; }
 .calendar { width: 100%; height: min(44rem, 80vh); border: 1px solid var(--rule); background: #fff; }
 

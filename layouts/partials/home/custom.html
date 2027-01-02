@@ -1,8 +1,8 @@
-{{/* Home page. Words come from content/_index.md, content/news/, content/research/ and data/*.yaml. */}}
-{{ $news := (where site.RegularPages "Section" "news").ByDate.Reverse }}
-{{/* The newest story marked `lead: true` gets the large spot, then the newest others. */}}
-{{ $top := where $news "Params.feature" true }}
-{{ $lead := first 1 (where $top "Params.lead" true) }}
+{{/* Home page. Words come from content/_index.md, content/research/ and data/*.yaml. */}}
+{{ $news := sort hugo.Data.news "date" "desc" }}
+{{/* The newest item marked `lead: true` gets the large spot, then the newest others. */}}
+{{ $top := where $news "feature" true }}
+{{ $lead := first 1 (where $top "lead" true) }}
 {{ $features := first 5 (append (complement $lead $top) $lead) }}
 <section class="hero">
   {{ with resources.Get .Params.hero }}
@@ -17,14 +17,11 @@
 </section>
 
 <section class="home-section features" aria-label="Top news">
-  {{ range $i, $p := $features }}
+  {{ range $i, $item := $features }}
     <article class="feature{{ if eq $i 0 }} feature-lead{{ end }}">
-      <a class="feature-link" href="{{ .RelPermalink }}">
-        {{ partial "story-image.html" (dict "page" . "size" (cond (eq $i 0) 800 480) "eager" (lt $i 3)) }}
-        <h2>{{ .Title | markdownify }}</h2>
-      </a>
-      {{ if eq $i 0 }}<div class="story-text">{{ .Content }}</div>{{ end }}
-      <p class="label small muted"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
+      {{ partial "story-image.html" (dict "item" . "size" (cond (eq $i 0) 800 480) "eager" (lt $i 3)) }}
+      <p class="feature-text">{{ partial "news-line.html" . }}</p>
+      <p class="label small muted">{{ partial "news-date.html" (dict "item" . "format" "January 2006") }}</p>
     </article>
   {{ end }}
 </section>

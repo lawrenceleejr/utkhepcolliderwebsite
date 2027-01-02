@@ -8,6 +8,7 @@ enableStyledScrollbar = false
 disableImageZoom = true
 highlightCurrentMenuArea = true
 defaultSocialImage = "img/maia-photon-shower.jpg"
+logo = "img/utk-cms-logo.png"
 
 [header]
   layout = "basic"

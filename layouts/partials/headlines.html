@@ -1,3 +1,3 @@
 <ul class="news plain-list">
-  {{ range . }}<li><time class="num" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>{{ end }}
+  {{ range . }}<li><span class="num">{{ partial "news-date.html" (dict "item" . "format" "Jan 2006") }}</span><span>{{ partial "news-line.html" . }}</span></li>{{ end }}
 </ul>

@@ -6,6 +6,7 @@
 # honors:  optional. One line per prize, for the honors list and the People page. Add `alum: true` if they had
 #          already left the group, and `year: 2027` if the award is for a different year than `date`.
 # image:   optional. A photo in assets/img/ to use instead of portraits, with image_alt.
+# credit:  optional. Who took the photo, as it should read in the credits at the end of the News page.
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
 # The five newest items are the ones with pictures at the top of the home page.
 
@@ -116,7 +117,7 @@
   text: "That's a wrap on LHC Run 3! CMS party photos by Andrés G. Delannoy (Spanier Group)"
   url: "https://cms.cern/news/end-run-3"
   people: ["Andrés G. Delannoy"]
-  # Photo: A. Delannoy/CERN, CMS-PHO-COLLAB-2026-013-14
+  credit: "A. Delannoy/CERN (Run 3)"
   image: "img/run3-finishers.jpg"
   image_alt: "People in the CMS control room seen from behind, in matching shirts that say LHC Run3 Finisher."
 
@@ -197,6 +198,9 @@
 - date: "2025-04-05"
   text: "Breakthrough Prize for the LHC experiments, us included"
   url: "https://breakthroughprize.org/Laureates/1/L3994"
+  image: "img/breakthrough-prize-2025.jpg"
+  image_alt: "Former CMS spokesperson Patty McBride holding the Breakthrough Prize trophy at the ceremony."
+  credit: "Ana Jovanovic-Hacon (Breakthrough Prize)"
 
 - date: "2025-02-19"
   text: "Tova Holmes named Sloan Research Fellow"
@@ -230,7 +234,7 @@
   text: "We hosted CPAD 2024! 260 detector physicists in Knoxville, with Tova Holmes and Larry Lee on the organizing committee"
   url: "https://physics.utk.edu/the-particle-detectorists/"
   people: ["Tova Holmes", "Lawrence Lee"]
-  # Photo: UT Department of Physics and Astronomy, from the story linked above
+  credit: "UT Physics and Astronomy (CPAD)"
   image: "img/cpad2024-group.jpg"
   image_alt: "A large crowd of CPAD 2024 attendees in front of Ayres Hall on the UT campus."
 
@@ -269,7 +273,7 @@
   text: "Aspen Winter Conference on the future of high energy physics, co-organized by Larry Lee"
   url: "https://cerncourier.com/a/a-new-generation-a-new-vision/"
   people: ["Lawrence Lee"]
-  # Photo: Aspen Winter Conference, from the CERN Courier story linked above
+  credit: "Aspen Winter Conference, via CERN Courier (Aspen)"
   image: "img/aspen2024-group.jpg"
   image_alt: "Conference attendees in winter coats posing in the snow in front of aspen trees."
 
@@ -310,12 +314,26 @@
   plot: "img/papers/track-trigger.png"
   image_alt: "Five efficiency curves against scalar mass. The efficiency is highest when the trigger keeps tracks down to 0.5 GeV and close to zero at 10 GeV."
 
+- date: "2022-07-23"
+  text: "ColliderScope at Snowmass, live from Seattle's Blue Moon Tavern"
+  url: "https://www.youtube.com/watch?v=OmMH8-9HyEs"
+  people: ["Lawrence Lee"]
+  image: "img/colliderscope-seattle.jpg"
+  image_alt: "Two stacked oscilloscopes with glowing green drawings on their screens, and Larry behind a laptop under purple stage lights."
+
 - date: "2022-07-06"
   text: "The Higgs turns 10! *Particle Fever* screening at Central Cinema, organized by Larry Lee"
   url: "https://www.ornl.gov/news/celebrate-higgs-discovery-anniversary-free-screening-particle-fever-central-cinema/"
   people: ["Lawrence Lee"]
   image: "img/higgs-four-muon-event.jpg"
   image_alt: "CMS event display with four red muon tracks leaving the center of the detector."
+
+- date: "2022-06-28"
+  text: "ColliderScope at Denmark's Roskilde Festival, with CERN"
+  url: "https://www.youtube.com/watch?v=GlLJiWGNVbw"
+  people: ["Lawrence Lee"]
+  image: "img/colliderscope-roskilde.jpg"
+  image_alt: "Larry in a blue lab coat playing electronics on a table in front of a dancing festival crowd."
 
 - date: "2022-06-01"
   text: "LHC Run 3 collisions begin"

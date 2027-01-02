@@ -1,6 +1,7 @@
 {{ define "main" }}
   <h1 class="mt-5">{{ .Title }}</h1>
   {{ with .Content }}<div class="prose dark:prose-invert max-w-full mt-4">{{ . }}</div>{{ end }}
+  <p class="jump-honors"><a class="text-link label" href="#honors">See all honors</a></p>
   <div class="news-layout">
     <div>
       {{ $news := sort hugo.Data.news "date" "desc" }}
@@ -13,7 +14,9 @@
           <p>{{ partial "news-line.html" . }} <span class="small muted">{{ partial "news-date.html" (dict "item" . "format" "January") }}</span></p>
         </article>
       {{ end }}
-      {{ if where $news "plot" "ne" nil }}<p class="small muted">Plots are from the linked papers, CC BY 4.0.</p>{{ end }}
+      {{ if where $news "plot" "ne" nil }}<p class="small muted">Plots are from the linked papers, CC BY 4.0 (Annual Reviews: CC BY-NC-ND 4.0).</p>{{ end }}
+      {{ $credits := slice }}{{ range $news }}{{ with .credit }}{{ $credits = $credits | append . }}{{ end }}{{ end }}
+      {{ with $credits }}<p class="small muted">Photos: {{ delimit . ", " }}.</p>{{ end }}
     </div>
     <aside id="honors">
       <h2 class="aside-title">Honors</h2>

@@ -51,6 +51,7 @@
 - {name: "Colby Thompson", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: colby-thompson.jpg}
 - {name: "Shivam Kakkar", group: graduate, role: "Graduate student", advisors: ["Lee"], photo: shivam.jpg}
 - {name: "Aidan Gardner-O'Kearny", group: graduate, role: "Graduate student", advisors: ["Holmes"], photo: aidan-gardner-okearny.jpg}
+- {name: "Trent Thompson", group: graduate, role: "Graduate student", photo: trent-thompson.jpg}
 
 # --- undergraduate ---
 - {name: "Allie Dabney", group: undergraduate, role: "Undergraduate", advisors: ["Lee"], photo: allie-dabney.jpg}

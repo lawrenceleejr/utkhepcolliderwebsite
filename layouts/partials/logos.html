@@ -1,6 +1,7 @@
 {{/* A grid of logos. Context: dict "file" "supporters" or "conferences", a list in data/; "folder" in assets/img/ with the images.
      Each logo gets about the same area, at most 200 x 80 px, so wide and square ones carry the same weight.
-     `scale` in the data file corrects by eye: above 1 for thin lettering, below 1 for heavy shapes. */}}
+     `scale` in the data file corrects by eye: above 1 for thin lettering, below 1 for heavy shapes.
+     `center: true` centers a narrow logo in its column. */}}
 {{ $folder := .folder }}{{ $file := .file }}
 <ul class="logos {{ $file }} plain-list">
   {{ range index hugo.Data .file }}
@@ -9,7 +10,7 @@
       {{ $ratio := div (float .Width) .Height }}
       {{ $w := math.Min (math.Min 200 (mul 80 $ratio)) (mul (math.Sqrt (mul 7600 $ratio)) (float (default 1 $s.scale))) | math.Round | int }}
       {{ $img := .Resize (printf "%dx webp q90 Lanczos" (math.Min .Width (mul $w 2) | int)) }}
-      <li><a href="{{ $s.url }}"><span class="mark"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $w }}" height="{{ div $w $ratio | math.Round | int }}" alt="{{ $s.name }}" loading="lazy"></span>{{ with $s.label }}<span class="label">{{ . }}</span>{{ end }}</a></li>
+      <li><a href="{{ $s.url }}"><span class="mark{{ if $s.center }} center{{ end }}"><img class="nozoom" src="{{ $img.RelPermalink }}" width="{{ $w }}" height="{{ div $w $ratio | math.Round | int }}" alt="{{ $s.name }}" loading="lazy"></span>{{ with $s.label }}<span class="label">{{ . }}</span>{{ end }}</a></li>
     {{ else }}{{ errorf "data/%s.yaml: no image at assets/img/%s/%s" $file $folder $s.logo }}{{ end }}
   {{ end }}
 </ul>

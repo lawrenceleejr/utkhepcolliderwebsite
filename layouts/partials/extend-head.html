@@ -4,3 +4,6 @@
 {{/* The two fonts every page uses, so the text doesn't shift when they arrive. */}}
 {{ range slice "archivo-500-800-normal-latin" "source-serif-4-400-700-normal-latin" }}<link rel="preload" href="{{ printf "fonts/%s.woff2" . | relURL }}" as="font" type="font/woff2" crossorigin>
 {{ end }}
+{{/* Two small touches of depth: the header turns to frosted glass once you scroll, and the background picture shifts a little with the mouse. */}}
+<script>(()=>{const r=document.documentElement,top=()=>r.classList.toggle("at-top",scrollY<8);top();addEventListener("scroll",top,{passive:true});addEventListener("pageshow",top);
+if(matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches)addEventListener("pointermove",e=>{if(scrollY<innerHeight){r.style.setProperty("--mx",(e.clientX/innerWidth-.5).toFixed(3));r.style.setProperty("--my",(e.clientY/innerHeight-.5).toFixed(3))}},{passive:true})})()</script>

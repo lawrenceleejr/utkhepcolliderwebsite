@@ -5,8 +5,7 @@
 {{ $rest := after 5 $news }}
 <section class="hero">
   {{ with resources.Get .Params.hero }}
-    {{ $s := .Resize "960x webp q78" }}{{ $m := .Resize "1600x webp q78" }}{{ $l := .Resize "2400x webp q76" }}
-    <img src="{{ $m.RelPermalink }}" srcset="{{ $s.RelPermalink }} 960w, {{ $m.RelPermalink }} 1600w, {{ $l.RelPermalink }} 2400w" sizes="(max-width: 1023px) 170vw, 100vw" width="{{ .Width }}" height="{{ .Height }}" alt="" fetchpriority="high">
+    {{ partial "scene.html" (dict "image" . "widths" (slice 960 1600 2400) "sizes" "(max-width: 1023px) 170vw, 100vw" "quality" 78 "loading" "eager") }}
   {{ end }}
   <div class="hero-inner">
     <h1>{{ .Params.headline }}</h1>
@@ -19,8 +18,10 @@
   {{ range $i, $item := $features }}
     <article class="feature{{ if eq $i 0 }} feature-lead{{ end }}">
       {{ partial "story-image.html" (dict "item" . "size" (cond (eq $i 0) 800 480) "eager" (lt $i 3)) }}
-      <p class="feature-text">{{ partial "news-line.html" . }}</p>
-      <p class="label small muted">{{ partial "news-date.html" (dict "item" . "format" "January 2006") }}</p>
+      <div class="feature-body">
+        <p class="feature-text">{{ partial "news-line.html" . }}</p>
+        <p class="label small muted">{{ partial "news-date.html" (dict "item" . "format" "January 2006") }}</p>
+      </div>
     </article>
   {{ end }}
 </section>
@@ -43,9 +44,11 @@
 </div>
 
 <section class="band">
-  {{ with resources.Get "img/banners/publications.jpg" }}{{ $a := .Resize "1000x webp q60" }}{{ $b := .Resize "2000x webp q60" }}<img class="nozoom" src="{{ $b.RelPermalink }}" srcset="{{ $a.RelPermalink }} 1000w, {{ $b.RelPermalink }} 2000w" sizes="100vw" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy">{{ end }}
-  <div class="section-head"><h2 class="section-title">Research</h2></div>
-  {{ partial "programs.html" (dict "viewer" false) }}
+  {{ with resources.Get "img/banners/publications.jpg" }}{{ partial "scene.html" (dict "image" . "widths" (slice 1000 2000) "sizes" "100vw" "quality" 60 "loading" "lazy") }}{{ end }}
+  <div class="glass">
+    <div class="section-head"><h2 class="section-title">Research</h2></div>
+    {{ partial "programs.html" (dict "viewer" false) }}
+  </div>
 </section>
 
 <div class="home-section two-up">

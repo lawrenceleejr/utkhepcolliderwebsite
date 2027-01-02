@@ -1,0 +1,8 @@
+{{/* The render behind the top of every page except home, which has its own. The image comes from `banner` in the front matter
+     of the page or of its section, and falls back to assets/img/banners/research.jpg. */}}
+{{ if not .IsHome }}
+  {{ $name := .Params.banner | default .FirstSection.Params.banner | default "img/banners/research.jpg" }}
+  {{ with resources.Get $name }}
+    <div class="banner">{{ partial "scene.html" (dict "image" . "widths" (slice 1000 2000) "sizes" "(max-width: 640px) 160vw, 100vw" "quality" 60 "loading" "eager") }}</div>
+  {{ else }}{{ errorf "no banner image at assets/%s (%s)" $name .Path }}{{ end }}
+{{ end }}

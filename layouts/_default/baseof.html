@@ -16,6 +16,7 @@
         {{ i18n "nav.skip_to_main" }}
       </a>
     </div>
+    {{ partial "banner.html" . }}
     <header>{{ partial "header/site.html" . }}</header>
     <div class="relative flex flex-col grow">
       <main id="main-content" class="grow">{{ block "main" . }}{{ end }}</main>

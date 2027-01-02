@@ -6,7 +6,6 @@
 # honors:  optional. One line per prize, for the honors list and the People page. Add `alum: true` if they had
 #          already left the group, `year: 2027` if the award is for a different year than `date`, and `url` if it has its own page.
 # image:   optional. A photo in assets/img/ to use instead of portraits, with image_alt.
-# big:     optional. `big: true` shows the item larger on the News page.
 # credit:  optional. Who took the photo, as it should read in the credits at the end of the News page.
 # plot:    optional. For a paper, a plot from its arXiv page in assets/img/papers/, with image_alt. Check the license.
 # The five newest items are the ones with pictures at the top of the home page.
@@ -28,7 +27,6 @@
 - date: "2026-12-10"
   text: "Huge congratulations to Dr. Daniel Ally (Holmes Group) on finishing the PhD!"
   people: ["Daniel Ally"]
-  big: true
 
 - date: "2026-12-05"
   text: "μCATALYST summer for Caroline Riggall and Olivia Clark (both Lee Group), program co-led and report edited by Larry Lee"

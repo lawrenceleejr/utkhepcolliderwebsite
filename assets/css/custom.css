@@ -217,6 +217,13 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 .join-strip p { margin: 0.5rem 0 0; font-size: var(--t-lead); line-height: 1.45; }
 .join-strip .section-title { margin: 0; }
 
+/* ---------- Conference and sponsor logos ---------- */
+.logo-section .section-title { margin: 0 0 1.5rem; }
+.logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 2.25rem 2rem; align-items: center; }
+.logos a { display: block; width: fit-content; }
+.logos img { display: block; margin: 0; max-width: 100%; height: auto; }
+.logos .label { display: block; color: var(--muted); margin-top: 0.4rem; font-size: var(--t-small); line-height: 1.3; }
+
 /* ---------- People ---------- */
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 2rem 1.5rem; margin: 1.5rem 0 0; }
 .people img, .faculty img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin: 0; background: rgb(var(--color-neutral-700)); }
@@ -317,7 +324,7 @@ figure.photo.narrow { max-width: 30rem; }
   #main-content h1 { text-shadow: none; }
   .story, .feature, .people > div, .faculty .person, .pubs li, .honors tr, .photo-row { break-inside: avoid; }
   h2, h3 { break-after: avoid; }
-  .embed, .calendar { display: none; }
+  .embed, .calendar, .logo-section { display: none; }
 }
 
 /* Guide titles on the Resources page look like the other links */

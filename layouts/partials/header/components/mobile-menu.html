@@ -1,0 +1,11 @@
+{{/* Search and menu buttons for narrower screens. The menu is a <dialog>, so the keyboard, Esc, and screen readers work without extra code. */}}
+<div class="flex items-center h-14 gap-4">
+  <button id="search-button-mobile" type="button" aria-label="Search" class="flex items-center justify-center bf-icon-color-hover" title="{{ i18n "search.open_button_title" }}">{{ partial "icon.html" "search" }}</button>
+  <button id="menu-button" type="button" aria-label="Menu" aria-haspopup="dialog" class="flex items-center justify-center bf-icon-color-hover" onclick="document.getElementById('site-menu').showModal()">{{ partial "icon.html" "bars" }}</button>
+  <dialog id="site-menu" aria-label="Menu">
+    <button type="button" class="menu-close bf-icon-color-hover" aria-label="Close menu" onclick="this.closest('dialog').close()">{{ partial "icon.html" "xmark" }}</button>
+    <nav aria-label="Main">
+      {{ range site.Menus.main }}<a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }} onclick="this.closest('dialog').close()">{{ .Name }}</a>{{ end }}
+    </nav>
+  </dialog>
+</div>

@@ -11,15 +11,13 @@ You can make all of these in the GitHub web editor.
 | Add a news item | `data/news.yaml` |
 | Add or change a person | `data/people.yaml`, with a square photo in `assets/img/people/` (optional) |
 | Add a paper | `data/publications.yaml` |
-| Change a research page | `content/research/<name>.md` |
+| Change the research topics | `content/research/_index.md` |
 | Change a resource page | `content/resources/<name>.md` |
 | Change the home page introduction | `content/_index.md` |
 | Change the picture at the top of a page | `banner` at the top of the page's file, with the image in `assets/img/banners/` |
 | Change the menu | `config/_default/menus.en.toml` |
 
 Each data file starts with a comment that explains its fields. A missing photo file or a broken internal link fails the build, so the live site stays as it was.
-
-To add a research page, copy an existing one. Set `program` to one of the headings in `content/research/_index.md`, and use the new file's name as the `area` of its papers.
 
 ## Writing news
 
@@ -40,10 +38,6 @@ cd utkhepcolliderwebsite
 ```
 
 `run.sh` uses Docker. If you have Hugo extended 0.165.0 installed, `FORCE_HOST=1 ./run.sh serve` skips it.
-
-## Figures
-
-`figures/make_figures.py` draws the data figures in Tufte's style. Run it after changing a figure, and commit what it writes to `assets/figures/` and `static/figures/`.
 
 ## First-time setup
 

@@ -138,7 +138,7 @@
   url: "https://physics.utk.edu/physics-celebrates-honors-day-2026/"
   people: ["Dylan Stewart"]
   honors:
-    - {who: "Dylan Stewart", prize: "UT Physics Honors Day undergraduate award"}
+    - {who: "Dylan Stewart", prize: "James W. McConnell Award for Academic Excellence"}
 
 - date: "2026-03-30"
   text: "Higgs boson spookiness! Quantum entanglement paper from Johnny Lawless, Caroline Riggall (both Lee Group), and Larry Lee"
@@ -240,6 +240,9 @@
   honors:
     - {who: "Brandi Skipworth", prize: "Fowler-Marion Award"}
     - {who: "Caroline Riggall", prize: "Outstanding Graduate Teaching Assistant Award"}
+    - {who: "Jordan Ashley", prize: "Douglas V. Roseberry Award"}
+    - {who: "Olivia Clark", prize: "Outstanding First Year Physics Student Award"}
+    - {who: "Nathan Whittington", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2025-05-09"
@@ -329,6 +332,10 @@
   people: ["Johnny Lawless"]
   honors:
     - {who: "Johnny Lawless", prize: "Stelson Fellowship for Outstanding Beginning Research"}
+    - {who: "Taylor Sussmane", prize: "Douglas V. Roseberry Award"}
+    - {who: "Charles Bell", prize: "Robert Talley Award for Undergraduate Research"}
+    - {who: "Jordan Ashley", prize: "Robert Talley Award for Undergraduate Leadership"}
+    - {who: "Jordan Ashley", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Lawrence Lee", prize: "Graduate Physics Society Research Advisor of the Year"}
 
 - date: "2024-05-20"
@@ -377,6 +384,7 @@
   honors:
     - {who: "Charles Bell", prize: "Douglas V. Roseberry Award"}
     - {who: "Taylor Sussmane", prize: "Robert Talley Award for Undergraduate Leadership"}
+    - {who: "Dylan Stewart", prize: "Outstanding First Year Physics Student Award"}
     - {who: "Tova Holmes", prize: "Society of Physics Students Research Advisor of the Year"}
 
 - date: "2023-04-28"
@@ -432,9 +440,9 @@
   image: "img/colliderscope-roskilde.jpg"
   image_alt: "Larry in a blue lab coat playing electronics on a table in front of a dancing festival crowd."
 
-- date: "2022-06-01"
+- date: "2022-07-05"
   text: "LHC Run 3 collisions begin"
-  url: "https://op-webtools.web.cern.ch/vistar/vistars.php?usr=LHCCMS"
+  url: "https://home.cern/news/news/accelerators/third-run-large-hadron-collider-has-successfully-started"
 
 - date: "2022-06-08"
   text: "Rare Higgs and Z decay paper from Himal Acharya (Spanier Group)"

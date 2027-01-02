@@ -1,6 +1,6 @@
 <div class="faculty">
   {{ range where hugo.Data.people "group" "faculty" }}
-    <div class="person">
+    <div class="person" id="{{ anchorize .name }}">
       {{ partial "portrait.html" (dict "person" . "size" 640) }}
       <div>
         <h3 class="name">{{ .name }}</h3>

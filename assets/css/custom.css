@@ -112,7 +112,8 @@ body:has(> .banner) #main-content { padding-top: 7.5rem; }
 .credits { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 
 /* ---------- Depth: frosted glass over pictures, and backgrounds that drift and go out of focus ---------- */
-:root { --past: 12rem; --glass: rgba(var(--color-neutral-800), 0.48); --glass-edge: rgba(var(--color-neutral), 0.13); }
+/* --past and --below: how far glass runs past the top and bottom of the window. The tallest iPhone clock area is 68px. */
+:root { --past: 4.5rem; --below: 12rem; --glass: rgba(var(--color-neutral-800), 0.48); --glass-edge: rgba(var(--color-neutral), 0.13); }
 body > header::before, body > header::after, .glass, .hero-caption, #site-menu, #site-menu::backdrop, #search-modal { background: linear-gradient(180deg, rgba(var(--color-neutral), 0.07), rgba(var(--color-neutral), 0.02)), var(--glass); -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); }
 .glass, .hero-caption, #search-modal { border: 1px solid var(--glass-edge); border-radius: 0.375rem; }
 .glass, #search-modal { box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(var(--color-neutral), 0.08); }
@@ -205,7 +206,7 @@ body > header::after { bottom: 100%; height: var(--past); background: linear-gra
 .no-photo { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--sans); font-size: 2rem; color: rgb(var(--color-neutral-400)); background: rgb(var(--color-neutral-700)); }
 
 /* The menu runs on past the bottom of the window, behind the phone's own bar. Its ::backdrop is the strip behind the clock. */
-#site-menu { position: fixed; inset: 0 0 auto; width: 100vw; height: calc(100dvh + var(--past)); max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem calc(5rem + var(--past)); border: 0; overflow-y: auto; color: inherit; }
+#site-menu { position: fixed; inset: 0 0 auto; width: 100vw; height: calc(100dvh + var(--below)); max-width: none; max-height: none; margin: 0; padding: 5rem 1.5rem calc(5rem + var(--below)); border: 0; overflow-y: auto; color: inherit; }
 /* While the menu is open, the page behind it stays put. Only a very short screen lets the menu itself scroll. */
 html:has(#site-menu[open]) { overflow: hidden; }
 #site-menu { overscroll-behavior: contain; touch-action: none; }
@@ -220,7 +221,7 @@ html:has(#site-menu[open]) { overflow: hidden; }
 #site-menu::backdrop { inset: calc(-1 * var(--past)) 0 auto; height: var(--past); opacity: 0; transition: opacity 140ms ease-in, display 140ms allow-discrete, overlay 140ms allow-discrete; }
 #site-menu[open]::backdrop { opacity: 1; transition-duration: 200ms; }
 /* Browsers can lose the blur along the bottom edge of glass. The menu darkens there, and the header's glass runs on below and is cut back. */
-#site-menu { background: linear-gradient(0deg, rgba(var(--color-neutral-800), 0.95) var(--past), rgba(var(--color-neutral-800), 0.8) calc(1.5rem + var(--past)), rgba(var(--color-neutral-800), 0) calc(4.5rem + var(--past))), var(--glass); }
+#site-menu { background: linear-gradient(0deg, rgba(var(--color-neutral-800), 0.95) var(--below), rgba(var(--color-neutral-800), 0.8) calc(1.5rem + var(--below)), rgba(var(--color-neutral-800), 0) calc(4.5rem + var(--below))), var(--glass); }
 #site-menu[open] { opacity: 1; pointer-events: auto; transition-duration: 200ms; transition-timing-function: ease-out; }
 #site-menu[open] nav { transform: none; transition: transform 260ms cubic-bezier(0.2, 0.7, 0.3, 1); }
 @starting-style { #site-menu[open], #site-menu[open]::backdrop { opacity: 0; } #site-menu[open] nav { transform: translateY(-0.5rem); } }

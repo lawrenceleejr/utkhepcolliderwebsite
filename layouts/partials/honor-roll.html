@@ -2,7 +2,7 @@
 {{ $rows := slice }}
 {{ range $item := sort hugo.Data.news "date" "desc" }}
   {{ range $item.honors }}
-    {{ $rows = $rows | append (dict "year" (string (default ((time.AsTime $item.date).Format "2006") .year)) "who" .who "alum" .alum "prize" .prize "url" $item.url) }}
+    {{ $rows = $rows | append (dict "year" (string (default ((time.AsTime $item.date).Format "2006") .year)) "who" .who "alum" .alum "prize" .prize "url" (default $item.url .url)) }}
   {{ end }}
 {{ end }}
 {{/* Newest award year first; within a year, newest story first */}}

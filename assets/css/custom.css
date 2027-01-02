@@ -240,6 +240,8 @@ figure.photo.narrow { max-width: 30rem; }
 .datafigure svg text { font-family: var(--serif); }
 .datafigure .fig-title { font-family: var(--sans); font-weight: 650; font-size: 1.125rem; line-height: 1.35; max-width: 34rem; margin: 0 0 1rem; }
 .prose figcaption { font-size: var(--t-small); line-height: 1.5; color: var(--muted); max-width: 62ch; margin-top: 0.75rem; }
+.prose figure.embed { margin: 2.25rem 0; }
+.embed iframe { display: block; }
 .calendar { width: 100%; height: min(44rem, 80vh); border: 1px solid var(--rule); background: #fff; }
 
 /* ---------- Phones: smaller type and tighter spacing ---------- */

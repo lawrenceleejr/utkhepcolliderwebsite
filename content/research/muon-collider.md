@@ -15,6 +15,11 @@ The problem is that muons decay, and the decay products hit the detector the who
 
 With collaborators, we designed [MAIA](https://arxiv.org/abs/2502.00181), a detector concept for 10 TeV collisions that has an all-silicon tracker inside a 5 T solenoid. We have also [studied ways](https://arxiv.org/abs/2203.06773) to separate collisions from the background of muon decays. Another paper works out [how often each process would happen](https://arxiv.org/abs/2508.06239), which tells us what the trigger and readout have to handle.
 
+<figure class="embed">
+<iframe src="https://maia.muoncollider.us/vr/?embed" title="MAIA, a muon collider detector, in 3D" loading="lazy" allow="fullscreen *; xr-spatial-tracking *" style="width:100%;max-width:720px;aspect-ratio:4/3;border:0"></iframe>
+<figcaption>The MAIA detector in 3D, with example collisions. It also <a href="https://maia.muoncollider.us/vr/">runs full screen</a> and in a VR headset.</figcaption>
+</figure>
+
 {{< photo src="img/muon-collider-event.jpg" alt="Simulated collision in a muon collider detector, with tracks and calorimeter deposits radiating from the center." narrow=true >}}
 A simulated event in a muon collider detector.
 {{< /photo >}}

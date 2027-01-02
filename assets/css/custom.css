@@ -220,8 +220,7 @@ body:has(.hero) > header { position: relative; z-index: 5; }
 /* ---------- Sponsors ---------- */
 #sponsors .section-title { margin: 0 0 1.5rem; }
 .sponsors { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 2.25rem 2rem; align-items: center; }
-.sponsors a { display: block; width: fit-content; opacity: 0.85; }
-.sponsors a:hover, .sponsors a:focus-visible { opacity: 1; }
+.sponsors a { display: block; width: fit-content; }
 .sponsors img { display: block; margin: 0; max-width: 100%; height: auto; }
 .sponsors .label { display: block; margin-top: 0.4rem; font-size: var(--t-small); line-height: 1.3; }
 

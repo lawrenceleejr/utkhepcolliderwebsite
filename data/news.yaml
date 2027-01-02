@@ -105,7 +105,7 @@
   people: ["Micah Hillman"]
 
 - date: "2026-07-10"
-  text: "New CMS search for soft unclustered energy patterns"
+  text: "New CMS search for soft unclustered energy patterns (SUEPs) from the Holmes Group"
   url: "https://arxiv.org/abs/2607.09621"
   plot: "img/papers/suep-scouting.png"
   image_alt: "Upper limits on the SUEP cross section against mediator mass, for the new scouting search and the earlier offline search."

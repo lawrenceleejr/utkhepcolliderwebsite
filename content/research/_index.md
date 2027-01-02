@@ -1,7 +1,7 @@
 ---
 title: "Research"
 banner: "img/banners/research.jpg"
-description: "What the UTK collider physics group works on: CMS, detector upgrades, and a future muon collider."
+description: "What the UTK High Energy Colliders group works on: CMS, detector upgrades, and a future muon collider."
 # Order of the headings on the home page and here. Each research page names its heading in `program`.
 groups:
   - "New physics at the LHC"

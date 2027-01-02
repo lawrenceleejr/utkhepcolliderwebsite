@@ -1,7 +1,7 @@
 ---
 title: "Outreach"
 banner: "img/banners/outreach.jpg"
-description: "ColliderScope, Cosmic Rayn, Velma, and other outreach from the UTK collider physics group."
+description: "ColliderScope, Cosmic Rayn, Velma, and other outreach from the UTK High Energy Colliders group."
 showBreadcrumbs: false
 ---
 ## ColliderScope
